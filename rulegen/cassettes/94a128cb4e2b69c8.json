@@ -1,0 +1,57 @@
+{
+ "key": "94a128cb4e2b69c88f1cd8017933d4ffd4a437ec7dcd8f90720a2b3406cfe5fd",
+ "model": "claude-code-session:claude-opus-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-02",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@2022-09-07",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v101",
+    "text_sha": "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v101",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v002",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "vic.rent_increase.frequency@2022-09-07",
+  "notes": "s 44(4A) from 2019-06-19 (v086) - not 2021, as is often assumed.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "101"
+    },
+    "unit": "months",
+    "value": "12"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.frequency",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 0
+}

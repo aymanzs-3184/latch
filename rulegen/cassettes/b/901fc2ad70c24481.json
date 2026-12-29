@@ -1,0 +1,129 @@
+{
+ "key": "901fc2ad70c24481f54c8b72691bdf3902ccb560b0756bf33f703fa3a4792e13",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.frequency@current",
+   "notes": "min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded; min_months_between: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "justice_connect_rent",
+      "section_id": "page",
+      "text": "more than once within a twelve-month period",
+      "version_label": "2026-10-05"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "justice_connect_rent",
+     "section_id": "page",
+     "text": "more than once within a six-month period if the renter is on a periodic lease beginning before 19 June 2019",
+     "version_label": "2026-10-05"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 3698,
+    "label": "justice_connect_rent spage v2026-10-05",
+    "param": "min_months_between",
+    "start": 3655,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@current",
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   [
+    "justice_connect_rent spage v2026-10-05",
+    "5c4ad7abdde09008f3846705cd5f59b8c9b3d1a41df500532fb217e13e4b0c27"
+   ]
+  ]
+ }
+}

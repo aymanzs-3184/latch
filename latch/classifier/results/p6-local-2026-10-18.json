@@ -1,0 +1,1614 @@
+{
+  "status": "local_held_out_benchmark_complete",
+  "frozen": {
+    "format": "latch-local-benchmark-v1",
+    "status": "calibrated_test_unseen",
+    "audit": {
+      "training_input_count": 199,
+      "training_retained": 199,
+      "training_excluded_ids": [],
+      "training_unverified": 199,
+      "training_category_counts": {
+        "other": 139,
+        "repairs": 13,
+        "break_lease": 12,
+        "entry": 6,
+        "fees": 19,
+        "bond": 6,
+        "rent_increase": 4
+      },
+      "training_risk_counts": {
+        "ok": 143,
+        "review": 56
+      },
+      "public_count": 70,
+      "development_count": 38,
+      "held_out_count": 32,
+      "near_duplicate_threshold": 0.8,
+      "public_data_sha256": "1e2aafc1938524ed879807e040e86696bd46beaa4e12a5138fd13ecd6b6c02bb",
+      "training_data_sha256": "8be99e3b68475b7d87bb105dd09b5c75ca0fc5fd7838f82adb483b0778ee21fa"
+    },
+    "model_source": {
+      "repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "model_card": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "seed": 13,
+    "training_threshold_method": "5-fold OOF, 2% false-flag budget",
+    "training_oof_threshold": 0.6943661907078321,
+    "deployment_threshold_method": "ONNX public development scores, 2% false-flag budget",
+    "deployment_threshold": 0.6108586486361781,
+    "development_ids": [
+      "pub-0001",
+      "pub-0002",
+      "pub-0005",
+      "pub-0007",
+      "pub-0009",
+      "pub-0011",
+      "pub-0015",
+      "pub-0018",
+      "pub-0019",
+      "pub-0021",
+      "pub-0022",
+      "pub-0023",
+      "pub-0024",
+      "pub-0025",
+      "pub-0027",
+      "pub-0029",
+      "pub-0034",
+      "pub-0035",
+      "pub-0036",
+      "pub-0037",
+      "pub-0039",
+      "pub-0041",
+      "pub-0042",
+      "pub-0046",
+      "pub-0047",
+      "pub-0048",
+      "pub-0050",
+      "pub-0051",
+      "pub-0052",
+      "pub-0054",
+      "pub-0057",
+      "pub-0061",
+      "pub-0062",
+      "pub-0064",
+      "pub-0065",
+      "pub-0066",
+      "pub-0068",
+      "pub-0070"
+    ],
+    "held_out_ids": [
+      "pub-0003",
+      "pub-0004",
+      "pub-0006",
+      "pub-0008",
+      "pub-0010",
+      "pub-0012",
+      "pub-0013",
+      "pub-0014",
+      "pub-0016",
+      "pub-0017",
+      "pub-0020",
+      "pub-0026",
+      "pub-0028",
+      "pub-0030",
+      "pub-0031",
+      "pub-0032",
+      "pub-0033",
+      "pub-0038",
+      "pub-0040",
+      "pub-0043",
+      "pub-0044",
+      "pub-0045",
+      "pub-0049",
+      "pub-0053",
+      "pub-0055",
+      "pub-0056",
+      "pub-0058",
+      "pub-0059",
+      "pub-0060",
+      "pub-0063",
+      "pub-0067",
+      "pub-0069"
+    ],
+    "public_file_sha256": "7fa354ceed70aa1e2ed6a980c196969a340723a927bfd06b2dcf9952f23a6904",
+    "training_file_sha256": "ffd47c0493c9121999483800507664e31e8961ab823ed5b274e693bb23d62556",
+    "joblib_sha256": "0f2dd54d388aa6894108787ee289360639c818bafea3e8e1b817de5958b1cb32",
+    "bundle_sha256": "d76a6680e1ab3f9a7cf487b7de26ca05fb088775ecfd0460d1079c77479575f5",
+    "keyword_model_id": "keywords-v2@e477810e4091",
+    "versions": {
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.14.0",
+      "transformers": "4.57.6",
+      "optimum": "2.1.0",
+      "optimum-onnx": "0.1.0",
+      "onnx": "1.23.0",
+      "onnxruntime": "1.30.0",
+      "tokenizers": "0.22.2"
+    },
+    "calibration": {
+      "status": "development_calibration_only",
+      "labels_sha256": "1e2aafc1938524ed879807e040e86696bd46beaa4e12a5138fd13ecd6b6c02bb",
+      "model_ids": [
+        "onnx-embed@06186d4b2975"
+      ],
+      "review_threshold": 0.6108586486361781,
+      "false_flag_budget": 0.02,
+      "dev_ids": [
+        "pub-0001",
+        "pub-0002",
+        "pub-0005",
+        "pub-0007",
+        "pub-0009",
+        "pub-0011",
+        "pub-0015",
+        "pub-0018",
+        "pub-0019",
+        "pub-0021",
+        "pub-0022",
+        "pub-0023",
+        "pub-0024",
+        "pub-0025",
+        "pub-0027",
+        "pub-0029",
+        "pub-0034",
+        "pub-0035",
+        "pub-0036",
+        "pub-0037",
+        "pub-0039",
+        "pub-0041",
+        "pub-0042",
+        "pub-0046",
+        "pub-0047",
+        "pub-0048",
+        "pub-0050",
+        "pub-0051",
+        "pub-0052",
+        "pub-0054",
+        "pub-0057",
+        "pub-0061",
+        "pub-0062",
+        "pub-0064",
+        "pub-0065",
+        "pub-0066",
+        "pub-0068",
+        "pub-0070"
+      ],
+      "held_out_ids": [
+        "pub-0003",
+        "pub-0004",
+        "pub-0006",
+        "pub-0008",
+        "pub-0010",
+        "pub-0012",
+        "pub-0013",
+        "pub-0014",
+        "pub-0016",
+        "pub-0017",
+        "pub-0020",
+        "pub-0026",
+        "pub-0028",
+        "pub-0030",
+        "pub-0031",
+        "pub-0032",
+        "pub-0033",
+        "pub-0038",
+        "pub-0040",
+        "pub-0043",
+        "pub-0044",
+        "pub-0045",
+        "pub-0049",
+        "pub-0053",
+        "pub-0055",
+        "pub-0056",
+        "pub-0058",
+        "pub-0059",
+        "pub-0060",
+        "pub-0063",
+        "pub-0067",
+        "pub-0069"
+      ],
+      "test_scored": false,
+      "dev_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "auprc": 0.6157844025109516,
+        "false_flag_rate": 0.0,
+        "positives": 18,
+        "negatives": 20
+      }
+    },
+    "export_parity": {
+      "validation_count": 38,
+      "max_probability_error": 2.4170609647100605e-07,
+      "max_logit_error": 8.61732264878512e-07,
+      "threshold_used": 0.6943661907078321
+    },
+    "reference_label_status": "Fubin-approved; independent blind labels not established",
+    "live_llm_evaluated": false
+  },
+  "frozen_sha256": "c870106e6ca1092c2b25b47c19708e5a05c704e014b04652e2465a2f9bf1db67",
+  "test": {
+    "onnx_embed": {
+      "rows": 32,
+      "model_ids": [
+        "onnx-embed@d76a6680e1ab"
+      ],
+      "threshold": 0.6108586486361781,
+      "category_correct": 22,
+      "category_accuracy": 0.6875,
+      "category": {
+        "macro_f1": 0.7,
+        "per_label": {
+          "bond": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "rent_increase": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "repairs": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "support": 7
+          },
+          "entry": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "fees": {
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "support": 4
+          },
+          "break_lease": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "support": 3
+          },
+          "other": {
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666665,
+            "support": 10
+          }
+        },
+        "labels": [
+          "bond",
+          "rent_increase",
+          "repairs",
+          "entry",
+          "fees",
+          "break_lease",
+          "other"
+        ],
+        "confusion": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            1,
+            6
+          ]
+        ]
+      },
+      "macro_f1_ci95": [
+        0.4414002222962764,
+        0.8358815599605073
+      ],
+      "risk": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "auprc": 0.7056289218087783,
+        "false_flag_rate": 0.0,
+        "positives": 14,
+        "negatives": 18
+      },
+      "risk_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 18
+      },
+      "review_recall_ci95": [
+        1.3877787807814457e-17,
+        0.2153108027376358
+      ],
+      "false_flag_rate_ci95": [
+        0.0,
+        0.17587922364665765
+      ],
+      "predictions": [
+        {
+          "clause_id": "pub-0003",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.33048562572674944,
+            "rent_increase": 0.16864793180606744,
+            "repairs": 0.10888145067430607,
+            "entry": 0.02062416874776345,
+            "fees": 0.1954894155893594,
+            "break_lease": 0.05901319474071269,
+            "other": 0.11685821271504147
+          },
+          "risk_score": 0.26356455933599093,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0004",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.4761938969533449,
+            "rent_increase": 0.10327172841776334,
+            "repairs": 0.06313765195985847,
+            "entry": 0.06456972472431659,
+            "fees": 0.09025725186548864,
+            "break_lease": 0.11246234705063726,
+            "other": 0.09010739902859079
+          },
+          "risk_score": 0.35586637653637393,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0006",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.29385664357575053,
+            "rent_increase": 0.11426764824834192,
+            "repairs": 0.1442964326490098,
+            "entry": 0.02566668766997847,
+            "fees": 0.11058273759255192,
+            "break_lease": 0.1351824469015082,
+            "other": 0.17614740336285928
+          },
+          "risk_score": 0.32764541388077684,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0008",
+          "category": "rent_increase",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.04254738275286117,
+            "rent_increase": 0.6355633699424978,
+            "repairs": 0.05600311541229216,
+            "entry": 0.023232841899499253,
+            "fees": 0.0758334814202982,
+            "break_lease": 0.07599201646782432,
+            "other": 0.09082779210472709
+          },
+          "risk_score": 0.3068091751748718,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0010",
+          "category": "rent_increase",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05447473257040466,
+            "rent_increase": 0.6034508215660948,
+            "repairs": 0.06010992745061278,
+            "entry": 0.027308819974574922,
+            "fees": 0.05702604388472778,
+            "break_lease": 0.13534589894984403,
+            "other": 0.0622837556037411
+          },
+          "risk_score": 0.3170896299042698,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0012",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.053701530926006553,
+            "rent_increase": 0.10616693430862693,
+            "repairs": 0.30808878935595424,
+            "entry": 0.04609223802174686,
+            "fees": 0.05150887467786113,
+            "break_lease": 0.2759856718678658,
+            "other": 0.15845596084193844
+          },
+          "risk_score": 0.3715714223555743,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0013",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.056084317395493105,
+            "rent_increase": 0.19972456929995422,
+            "repairs": 0.35619287919500225,
+            "entry": 0.06385640824058479,
+            "fees": 0.15778132642758239,
+            "break_lease": 0.10897178364362572,
+            "other": 0.05738871579775754
+          },
+          "risk_score": 0.5458050521076802,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0014",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05075536929823513,
+            "rent_increase": 0.13247914807625838,
+            "repairs": 0.38441774610702406,
+            "entry": 0.08120227104244349,
+            "fees": 0.09295207677149933,
+            "break_lease": 0.10238156389383841,
+            "other": 0.1558118248107011
+          },
+          "risk_score": 0.47271982336440876,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0016",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.06473042203697311,
+            "rent_increase": 0.10160173123479868,
+            "repairs": 0.3257014015367764,
+            "entry": 0.038643494678640346,
+            "fees": 0.2035595732823315,
+            "break_lease": 0.08540350663618114,
+            "other": 0.18035987059429875
+          },
+          "risk_score": 0.33960084455737827,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0017",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.07882786970296207,
+            "rent_increase": 0.0759758998716644,
+            "repairs": 0.43639293156691633,
+            "entry": 0.02461915460047202,
+            "fees": 0.1808601445691987,
+            "break_lease": 0.10328211377063534,
+            "other": 0.10004188591815112
+          },
+          "risk_score": 0.4251242873647597,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0020",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.04227924591686305,
+            "rent_increase": 0.0708384973175191,
+            "repairs": 0.5925251128474978,
+            "entry": 0.03079505467082623,
+            "fees": 0.043636959924122316,
+            "break_lease": 0.13372735736201044,
+            "other": 0.08619777196116123
+          },
+          "risk_score": 0.44721951594652987,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0026",
+          "category": "entry",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0644206185899117,
+            "rent_increase": 0.15636279405984102,
+            "repairs": 0.13189223365686153,
+            "entry": 0.3173383584278752,
+            "fees": 0.09732312781614445,
+            "break_lease": 0.08713899375979085,
+            "other": 0.1455238736895753
+          },
+          "risk_score": 0.507780698825299,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0028",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05896280826835424,
+            "rent_increase": 0.1707577868092809,
+            "repairs": 0.11774104492137058,
+            "entry": 0.19646206730576174,
+            "fees": 0.08452057394891006,
+            "break_lease": 0.12667892877786596,
+            "other": 0.24487678996845655
+          },
+          "risk_score": 0.48096835173610786,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0030",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05054235700813287,
+            "rent_increase": 0.10309440281627752,
+            "repairs": 0.16259220513980632,
+            "entry": 0.1364836476998643,
+            "fees": 0.06745051841446024,
+            "break_lease": 0.14083919143538534,
+            "other": 0.3389976774860734
+          },
+          "risk_score": 0.40139937950601834,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0031",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.055078902747706375,
+            "rent_increase": 0.07090222723072516,
+            "repairs": 0.5300974213003699,
+            "entry": 0.047834228388863295,
+            "fees": 0.14579582756539006,
+            "break_lease": 0.0705148503480052,
+            "other": 0.07977654241894018
+          },
+          "risk_score": 0.5353209130437115,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0032",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.07895623498650721,
+            "rent_increase": 0.06914401341158591,
+            "repairs": 0.18289043475523709,
+            "entry": 0.18667232101692124,
+            "fees": 0.0811081659430464,
+            "break_lease": 0.05396107645384036,
+            "other": 0.3472677534328618
+          },
+          "risk_score": 0.2801236622205883,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0033",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.08201050993031432,
+            "rent_increase": 0.19286760676163922,
+            "repairs": 0.0890418450973483,
+            "entry": 0.14420782191945045,
+            "fees": 0.12417589458526816,
+            "break_lease": 0.1660804390282144,
+            "other": 0.20161588267776526
+          },
+          "risk_score": 0.5034869407375856,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0038",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.04808763679761376,
+            "rent_increase": 0.06862341781982066,
+            "repairs": 0.31047540647698046,
+            "entry": 0.08751669878697785,
+            "fees": 0.16085783454058467,
+            "break_lease": 0.15204506086720423,
+            "other": 0.17239394471081834
+          },
+          "risk_score": 0.4903059552206033,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0040",
+          "category": "fees",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.08960776994232848,
+            "rent_increase": 0.17070597639519533,
+            "repairs": 0.13999937869859708,
+            "entry": 0.027980143874068504,
+            "fees": 0.35648791660040424,
+            "break_lease": 0.06370409554322834,
+            "other": 0.15151471894617807
+          },
+          "risk_score": 0.30482287344395836,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0043",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.07976629224914791,
+            "rent_increase": 0.169661129634269,
+            "repairs": 0.35923947091963504,
+            "entry": 0.04910806547776807,
+            "fees": 0.14211187483750845,
+            "break_lease": 0.09373449639955021,
+            "other": 0.10637867048212127
+          },
+          "risk_score": 0.4255646015679532,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0044",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05519682487402511,
+            "rent_increase": 0.09984423650256663,
+            "repairs": 0.259793398841296,
+            "entry": 0.07661047100831686,
+            "fees": 0.2168276085668543,
+            "break_lease": 0.055330917130904864,
+            "other": 0.2363965430760362
+          },
+          "risk_score": 0.3400201613055583,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0045",
+          "category": "break_lease",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.06763574007269649,
+            "rent_increase": 0.23315034253114011,
+            "repairs": 0.09771485400347019,
+            "entry": 0.03440630827816648,
+            "fees": 0.18736798036625646,
+            "break_lease": 0.2866649209434944,
+            "other": 0.09305985380477588
+          },
+          "risk_score": 0.5067999090637054,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0049",
+          "category": "break_lease",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.08287476543444323,
+            "rent_increase": 0.16731642841385358,
+            "repairs": 0.132421843341789,
+            "entry": 0.04002220816337354,
+            "fees": 0.11089069278963616,
+            "break_lease": 0.365973733019684,
+            "other": 0.10050032883722049
+          },
+          "risk_score": 0.4827429634678669,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0053",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.09583176230073324,
+            "rent_increase": 0.13065175625265285,
+            "repairs": 0.2348891262527044,
+            "entry": 0.0693690620293526,
+            "fees": 0.15702622223540466,
+            "break_lease": 0.15472842595008263,
+            "other": 0.1575036449790697
+          },
+          "risk_score": 0.463713766636705,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0055",
+          "category": "break_lease",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.08070919335097647,
+            "rent_increase": 0.09384042102621297,
+            "repairs": 0.11477914405352055,
+            "entry": 0.11233444591984806,
+            "fees": 0.10290118475544932,
+            "break_lease": 0.2715891929593139,
+            "other": 0.22384641793467874
+          },
+          "risk_score": 0.5333263719709507,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0056",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.06989161668485502,
+            "rent_increase": 0.0716086909346963,
+            "repairs": 0.3424037765886992,
+            "entry": 0.03814197934609993,
+            "fees": 0.09503669734114532,
+            "break_lease": 0.23573888942042828,
+            "other": 0.14717834968407603
+          },
+          "risk_score": 0.39397121822760267,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0058",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05313926883027924,
+            "rent_increase": 0.07608831854445094,
+            "repairs": 0.15472682317169595,
+            "entry": 0.07360568199607838,
+            "fees": 0.11435104826062577,
+            "break_lease": 0.08946944945464948,
+            "other": 0.4386194097422204
+          },
+          "risk_score": 0.43125765784766085,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0059",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.06538333233354833,
+            "rent_increase": 0.07546047359905278,
+            "repairs": 0.18024107180138674,
+            "entry": 0.06202475988488335,
+            "fees": 0.07595793402326678,
+            "break_lease": 0.18685802012510724,
+            "other": 0.35407440823275493
+          },
+          "risk_score": 0.4685596277752777,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0060",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.038684591010414174,
+            "rent_increase": 0.13190234704398296,
+            "repairs": 0.10465149023094593,
+            "entry": 0.0907097715547413,
+            "fees": 0.13724601874111333,
+            "break_lease": 0.16917186886236713,
+            "other": 0.3276339125564353
+          },
+          "risk_score": 0.6057558259760865,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0063",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.05519705158435641,
+            "rent_increase": 0.06976353686778893,
+            "repairs": 0.15450873772416293,
+            "entry": 0.06739788783750321,
+            "fees": 0.1555535738133555,
+            "break_lease": 0.11972879008426938,
+            "other": 0.3778504220885636
+          },
+          "risk_score": 0.2669337356828858,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0067",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.10232278564099999,
+            "rent_increase": 0.06528372316848746,
+            "repairs": 0.26665011183624016,
+            "entry": 0.08704027624626258,
+            "fees": 0.12164598073752647,
+            "break_lease": 0.09494163944718029,
+            "other": 0.26211548292330306
+          },
+          "risk_score": 0.37083505974056336,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        },
+        {
+          "clause_id": "pub-0069",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0641786686669715,
+            "rent_increase": 0.0623140776714222,
+            "repairs": 0.46004571995745724,
+            "entry": 0.05051444424247411,
+            "fees": 0.05624097178139991,
+            "break_lease": 0.10368609988988496,
+            "other": 0.20302001779039003
+          },
+          "risk_score": 0.3366676229366746,
+          "model_id": "onnx-embed@d76a6680e1ab"
+        }
+      ],
+      "seconds_total": 0.2838587999867741,
+      "seconds_per_clause": 0.00887058749958669
+    },
+    "keywords": {
+      "rows": 32,
+      "model_ids": [
+        "keywords-v2@e477810e4091"
+      ],
+      "threshold": 0.5,
+      "category_correct": 27,
+      "category_accuracy": 0.84375,
+      "category": {
+        "macro_f1": 0.8130952380952381,
+        "per_label": {
+          "bond": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "rent_increase": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "repairs": {
+            "precision": 0.7777777777777778,
+            "recall": 1.0,
+            "f1": 0.8750000000000001,
+            "support": 7
+          },
+          "entry": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.7499999999999999,
+            "support": 3
+          },
+          "fees": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 4
+          },
+          "break_lease": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "support": 3
+          },
+          "other": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 10
+          }
+        },
+        "labels": [
+          "bond",
+          "rent_increase",
+          "repairs",
+          "entry",
+          "fees",
+          "break_lease",
+          "other"
+        ],
+        "confusion": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            9
+          ]
+        ]
+      },
+      "macro_f1_ci95": [
+        0.5631732958917832,
+        0.9510544217687076
+      ],
+      "risk": {
+        "precision": 1.0,
+        "recall": 0.35714285714285715,
+        "auprc": 0.6383928571428572,
+        "false_flag_rate": 0.0,
+        "positives": 14,
+        "negatives": 18
+      },
+      "risk_counts": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 9,
+        "tn": 18
+      },
+      "review_recall_ci95": [
+        0.1634473175355414,
+        0.612355768960926
+      ],
+      "false_flag_rate_ci95": [
+        0.0,
+        0.17587922364665765
+      ],
+      "predictions": [
+        {
+          "clause_id": "pub-0003",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 1.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0004",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 1.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0006",
+          "category": "bond",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 1.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0008",
+          "category": "rent_increase",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 1.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0010",
+          "category": "rent_increase",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 1.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0012",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0013",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0014",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0016",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0017",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0020",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0026",
+          "category": "entry",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 1.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0028",
+          "category": "entry",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 1.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0030",
+          "category": "entry",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 1.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0031",
+          "category": "entry",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.25,
+            "entry": 0.5,
+            "fees": 0.25,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0032",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0033",
+          "category": "other",
+          "risk": "review",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.9,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0038",
+          "category": "fees",
+          "risk": "review",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 1.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.9,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0040",
+          "category": "fees",
+          "risk": "review",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 1.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.9,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0043",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0044",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0045",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.6666666666666666,
+            "entry": 0.0,
+            "fees": 0.1111111111111111,
+            "break_lease": 0.2222222222222222,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0049",
+          "category": "break_lease",
+          "risk": "review",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.5,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.5,
+            "other": 0.0
+          },
+          "risk_score": 0.9,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0053",
+          "category": "entry",
+          "risk": "review",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.5,
+            "entry": 0.5,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.9,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0055",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0056",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0058",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0059",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0060",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0063",
+          "category": "other",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 0.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 1.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0067",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        },
+        {
+          "clause_id": "pub-0069",
+          "category": "repairs",
+          "risk": "ok",
+          "category_scores": {
+            "bond": 0.0,
+            "rent_increase": 0.0,
+            "repairs": 1.0,
+            "entry": 0.0,
+            "fees": 0.0,
+            "break_lease": 0.0,
+            "other": 0.0
+          },
+          "risk_score": 0.05,
+          "model_id": "keywords-v2@e477810e4091"
+        }
+      ],
+      "seconds_total": 0.006848399993032217,
+      "seconds_per_clause": 0.00021401249978225678
+    }
+  },
+  "paired_bootstrap_macro_f1_delta": [
+    -0.1204947483769872,
+    -0.3056032939491586,
+    0.06453915417841773
+  ],
+  "live_llm_evaluated": false,
+  "historical_split_audit": {
+    "original_public_data_sha256": "a30c12778849e20c1e5c440f5cf26b4802e78e4b87206624a07884fbb731cbaf",
+    "current_public_data_sha256": "1e2aafc1938524ed879807e040e86696bd46beaa4e12a5138fd13ecd6b6c02bb",
+    "historical_development_ids_in_current_test": [
+      "pub-0013",
+      "pub-0016",
+      "pub-0017",
+      "pub-0020",
+      "pub-0033",
+      "pub-0038",
+      "pub-0040",
+      "pub-0045",
+      "pub-0049",
+      "pub-0053",
+      "pub-0055",
+      "pub-0056",
+      "pub-0058"
+    ],
+    "count": 13,
+    "interpretation": "The current split is disjoint from this embed training run, but the keyword patterns were previously tuned on a different public development split. The keyword result is descriptive, not a clean independent baseline comparison."
+  },
+  "acceptance": {
+    "local_calibration_executed": true,
+    "local_test_scoring_executed": true,
+    "learned_review_detection_acceptable": false,
+    "live_llm_evaluated": false,
+    "complete_p6": false
+  }
+}

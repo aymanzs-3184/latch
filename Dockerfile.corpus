@@ -1,0 +1,22 @@
+# Dockerfile.corpus — LibreOffice for rendering the prescribed-form leases (corpus/forms.py).
+# Owner: corpus. docs/plans/corpus.md K5, IMPLEMENTATION_PHASES P4.3.
+#
+#   docker build -f Dockerfile.corpus -t latch-corpus .
+#   python -m corpus.generate --forms        # finds soffice on PATH, else runs this image
+#
+# Fonts change layout, and layout changes every word box and every document hash, so the image
+# pins its fonts: DejaVu (the tick-box glyphs) and Liberation (metric-compatible with Arial and
+# Times New Roman, which the Regulations' DOCX files name). The LibreOffice version is recorded
+# in each forms manifest record's generator_version (`corpus.forms.libreoffice_version`).
+FROM debian:bookworm-slim
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      libreoffice-writer-nogui \
+      fonts-dejavu-core \
+      fonts-liberation2 \
+ && rm -rf /var/lib/apt/lists/*
+
+# LibreOffice writes a profile under $HOME; /tmp is writable for any --user.
+ENV HOME=/tmp
+WORKDIR /work

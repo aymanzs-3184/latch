@@ -1,0 +1,94 @@
+{
+ "key": "9ee665267ee30b1ec3aa36506818abf5aa96d5dbfd5603e39e51aff514f459f5",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2021-03-29",
+  "params": [
+   [
+    "min_notice_days",
+    "days"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v098",
+    "text_sha": "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v098",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v001",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2021-03-29 to 2022-09-07",
+  "notes": "The 60-day minimum notice is stated directly in s44(1). This is flagged as a structural change because the rule's description covers only the notice period. s44 also requires: the notice to be in the prescribed form (Form 5 in Schedule 1, under rtr2021vic s21); one notice may cover only one increase; and the notice must contain certain things (the amount, how it was calculated, and a statement of the s45 right). On top of that, s44 limits increases during a fixed term (s4), bars increases at intervals of less than 12 months (s4A), excludes rental rebate adjustments by the Director of Housing or a registered agency (s4B), and makes any non-compliant increase invalid (s5). Some of these may be meant for separate rules; a reviewer should confirm how they relate to this rule. s45 gives a 30-day period for the renter to complain to the Director. That is a different rule and was not used for this slot.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_notice_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider must give a renter at least 60 days notice in the prescribed form of a proposed rent increase.",
+     "version_label": "098"
+    },
+    "unit": "days",
+    "value": "60"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_notice",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "at least 60 days notice in the prescribed form of a proposed rent increase",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rtr2021vic",
+    "section_id": "21",
+    "text": "For the purposes of section 44(1) of the Act, the prescribed form is Form 5 in Schedule 1.",
+    "version_label": "001"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "The notice of a proposed rent increase must include-",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A rent increase in contravention of this section is invalid.",
+    "version_label": "098"
+   }
+  ]
+ },
+ "sample_ix": 1
+}

@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond must be paid to the Authority within 10 business days.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+ "probabilities": {
+  "contradiction": 8.4e-05,
+  "entailment": 0.99703,
+  "neutral": 0.002886
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "lease_weekly_3page.pdf": {
+    "is_lease": true,
+    "fields": {
+      "rent_amount": "620.00",
+      "rent_period": "week",
+      "bond_amount": "3000.00",
+      "agreement_date": "2025-07-01",
+      "start_date": "2025-07-15",
+      "end_date": "2026-07-14"
+    },
+    "pages": 3
+  },
+  "lease_weekly_scan.pdf": {
+    "is_lease": true,
+    "fields": {
+      "rent_amount": "620.00",
+      "rent_period": "week",
+      "bond_amount": "3000.00",
+      "agreement_date": "2025-07-01",
+      "start_date": "2025-07-15",
+      "end_date": "2026-07-14"
+    },
+    "pages": 3
+  },
+  "lease_weekly_photo.jpg": {
+    "is_lease": true,
+    "fields": {
+      "rent_amount": "620.00",
+      "rent_period": "week",
+      "bond_amount": "3000.00",
+      "agreement_date": "2025-07-01",
+      "start_date": "2025-07-15",
+      "end_date": "2026-07-14"
+    },
+    "pages": 1
+  },
+  "not_a_lease.pdf": {
+    "is_lease": false,
+    "fields": null,
+    "pages": 1
+  },
+  "_note": "Weekly rent 620.00 -> bond cap is one month's rent (2686.67), so the 3000.00 bond is a vic.bond.maximum breach. A1 (cleaning) and A3 (increase) are review clauses."
+}

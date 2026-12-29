@@ -1,0 +1,101 @@
+{
+ "key": "7816af2db78b9bf3ed4ba811506a3645b84e2924331f7449d305d262f1533182",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@2011-01-01",
+  "params": [
+   [
+    "advance_months",
+    "months"
+   ],
+   [
+    "weekly_advance_weeks",
+    "weeks"
+   ],
+   [
+    "rent_threshold",
+    "AUD_per_week"
+   ]
+  ],
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   {
+    "heading": "What is the maximum bond?",
+    "label": "rta1997vic s31 v055",
+    "text_sha": "be2aa0ca04d013a597a8813f0b6ead49fccc0c1bd578404557a3bd00c1fa214c"
+   },
+   {
+    "heading": "Tribunal may determine maximum bond",
+    "label": "rta1997vic s33 v055",
+    "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   },
+   {
+    "heading": "Limit on rent in advance",
+    "label": "rta1997vic s40 v055",
+    "text_sha": "21a0107456d530fe69b2a2a2e0f7b83cafdbbdbee69b9c93ec251cc11454ad36"
+   },
+   {
+    "heading": "Rent in advance under weekly tenancy agreement",
+    "label": "rta1997vic s41 v055",
+    "text_sha": "47b5d8f2c29dcdb525f131130a3ebe493d12b978b1c71e97058d10828b22bf26"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2011-01-01/2011-09-01",
+  "notes": "The rent_threshold of $350 is printed in s40(2)(a). Under s40(2)(b), a greater amount prescribed for the purposes of section 31 replaces it. The regulations were not supplied, so I can't check whether a greater amount was prescribed for this interval. The threshold may therefore depend on the regulations, which the rule description doesn't mention. Flagged as a structural change for review. Section 41 applies \"Despite section 40\", so the weekly limit applies even when the rent is above the threshold. Sections 31 and 33 cover bonds, not rent in advance, so I took no values from them.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "advance_months",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "40",
+     "text": "A landlord must not require a tenant to pay rent under a tenancy agreement more than 1 month in advance.",
+     "version_label": "055"
+    },
+    "unit": "months",
+    "value": "1"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "weekly_advance_weeks",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "41",
+     "text": "a landlord must not require a tenant to pay rent under a tenancy agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+     "version_label": "055"
+    },
+    "unit": "weeks",
+    "value": "2"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "rent_threshold",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "40",
+     "text": "(a) $350; or",
+     "version_label": "055"
+    },
+    "unit": "AUD_per_week",
+    "value": "350.00"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent.advance",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "40",
+    "text": "(b) if a greater amount is prescribed for the purposes of section 31, that greater amount.",
+    "version_label": "055"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

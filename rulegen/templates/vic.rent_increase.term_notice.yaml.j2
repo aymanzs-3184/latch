@@ -1,0 +1,31 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: assessment_date
+inputs:
+  required: []
+  stated: [increase_notice]
+  derived: [increase_notice_days]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}compute: {}
+compute_note: >-
+  A lease term promising less notice of a rent increase than s 44(1) requires is tested against
+  the law in force on the day the lease is checked, the law any notice under it would have to
+  meet (s 27). Weeks are 7 days and a month 365/12 days (latch/rules/derive.py), so "2 months"
+  is 60.83 days and never less than 60. PENDING_LEGAL_REVIEW as an assumption, not as a value.
+tolerance: "0.00"
+breach_when: "increase_notice_days < min_notice_days"
+severity: medium
+params: [increase_notice, increase_notice_days, min_notice_days]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

@@ -1,0 +1,40 @@
+{
+ "key": "ecc51e836c5f95252de79728a42704339969cd598c8dbe915dfbde06e79a8498",
+ "model": "gpt-5",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_notice@current",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": null,
+     "unit": "days",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@current",
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   [
+    "cav_rent_increase spage v2026-10-07",
+    "fdc1d54441a528f236d0016de94fb00ef2a0908ccabd6f50ffe7611f20429323"
+   ]
+  ]
+ },
+ "spans": []
+}

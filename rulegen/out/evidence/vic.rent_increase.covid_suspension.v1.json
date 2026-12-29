@@ -1,0 +1,243 @@
+{
+ "act_version": 90,
+ "boundary": null,
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "not_applicable",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "not_applicable",
+  "V3": "not_applicable",
+  "V4": "not_applicable",
+  "V5": "not_applicable",
+  "V6": "not_applicable",
+  "V7": "not_applicable",
+  "V8": "passed",
+  "V9": "not_applicable"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "parameter-less rule: no value",
+   "name": "quote is verbatim",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V3",
+   "detail": "parameter-less rule: no value",
+   "name": "value appears in its quote",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V4",
+   "detail": "parameter-less rule: no value",
+   "name": "self-consistency across samples",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V5",
+   "detail": "parameter-less rule: no value",
+   "name": "a second model family agrees",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V6",
+   "detail": "parameter-less rule: no value",
+   "name": "official guidance agrees",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V7",
+   "detail": "parameter-less rule: no value",
+   "name": "a second copy of the text agrees",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V9",
+   "detail": "parameter-less rule: no value",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "parameter-less rule: no value",
+   "name": "the quote entails the claim",
+   "outcome": "not_applicable",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "start 2020-03-29 stated in rta1997vic s535 v092: '29 March 2020'",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2021-03-28 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "start 2020-03-29 is stated in the law, not commenced; no boundary to name",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.covid_suspension: 1 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.covid_suspension: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.covid_suspension: 6 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.covid_suspension v1 effective_from 2020-03-29->2020-03-30 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.covid_suspension v1 effective_to 2021-03-28->2021-03-29 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2020-03-29",
+ "effective_to": "2021-03-28",
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=none:parameter-less",
+ "intervals_covered": [
+  {
+   "boundary": null,
+   "dates": [
+    "2020-04-25",
+    "2020-07-01",
+    "2020-08-31",
+    "2020-09-23",
+    "2021-03-10"
+   ],
+   "end": "2021-03-28",
+   "interval_id": "vic.rent_increase.covid_suspension@2020-04-25",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2020-03-29",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "3bcdcebeb8bf1d9a46c7471c2d2c848c070ef574112806d7f82e7c8396d3844d",
+     "version_label": "092",
+     "via": [
+      "ref:rta1997vic/539"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "539",
+     "text_sha": "9773a44e7ae698518dfeb64113bb0cc398c6b4a94baf547366c3415be9be62fb",
+     "version_label": "092",
+     "via": [
+      "seed"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "parameter-less rule (targets.yaml params: {}): there is no value to read, so no model read this text; the version comes from discovery and the rule's recorded in-force window",
+ "parameterless": true,
+ "resolutions": {
+  "displaced_periods": [],
+  "in_force": {
+   "from": "2020-03-29",
+   "grounding": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "535",
+     "text": "This Part has effect and is taken always to have had effect on and after 29 March 2020.",
+     "version_label": "092"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "615",
+     "text": "This Part is repealed on- (a) 28 March 2021",
+     "version_label": "096"
+    }
+   ],
+   "principle": "lex specialis and lex posterior (as for the displaced period above), with s 535's retrospective commencement: Part 16 \"is taken always to have had effect on and after 29 March 2020\", although it was inserted in v092 (2020-04-25); s 615 repealed it on 28 March 2021 (no later date was fixed under s 616: Part 16 is absent from v097). IOLA s 14(2) keeps a liability incurred in the window after the repeal.",
+   "reason": "s 539 operated only while Part 16 had effect, so the rule has a version only for notices dated 29 March 2020 to 27 March 2021. Its first version starts on the date s 535 states, which is not a commencement date; the grounding passages are checked verbatim against the Act (grounding_problems) and V8 accepts the date only with them. s 539(2) is absolute: s 542 (no breach for a COVID-19 reason) covers lease terms and the duties in s 89 and Division 5 of Part 2 only, not s 539.",
+   "to": "2021-03-28"
+  },
+  "neighbours_acknowledged": {
+   "rta1997vic/34A": "additional bond after a rent increase on a 5+ year standard-form fixed term; about bond, not the suspension of increases",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": []
+ },
+ "route_a": {
+  "agreement": {},
+  "model": "none:parameter-less",
+  "prompt_version": "none",
+  "samples": []
+ },
+ "route_b": {
+  "missing": "parameter-less rule: nothing for route B to read"
+ },
+ "route_c": [],
+ "rule_id": "vic.rent_increase.covid_suspension",
+ "rule_status": "machine_verified",
+ "structural_change": false,
+ "structural_quotes": [],
+ "values": {},
+ "version": 1
+}

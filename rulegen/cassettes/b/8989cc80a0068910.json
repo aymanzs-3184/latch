@@ -1,0 +1,94 @@
+{
+ "key": "8989cc80a0068910c5aed25e3cfc5961a7f93dcfd9696ad775332e7256f1af00",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.maximum@2011-09-01",
+   "notes": "rent_threshold: span did not align exactly; value discarded; cap_months: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under the tenancy agreement for one month",
+      "version_label": "057"
+     },
+     "unit": "months",
+     "value": "1"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+     "version_label": "057"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text": "A landlord who wishes to demand a bond in relation to a tenancy agreement or proposed tenancy agreement which exceeds the limit set under section 31 may apply to the Tribunal for an order determining the maximum amount of the bond.",
+     "version_label": "057"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "cap_months",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 250,
+    "label": "rta1997vic s31 v057",
+    "param": "cap_months",
+    "start": 182,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.maximum@2011-09-01",
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   [
+    "rta1997vic s31 v057",
+    "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3"
+   ],
+   [
+    "rta1997vic s32 v057",
+    "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   ],
+   [
+    "rta1997vic s33 v057",
+    "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   ]
+  ]
+ }
+}

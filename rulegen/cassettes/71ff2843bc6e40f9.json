@@ -1,0 +1,92 @@
+{
+ "key": "71ff2843bc6e40f9c585c1a913dae641cbc6005ce5c30528fa16ab0c968dad9c",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.maximum@2011-01-01",
+  "params": [
+   [
+    "rent_threshold",
+    "AUD_per_week"
+   ],
+   [
+    "cap_months",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   {
+    "heading": "What is the maximum bond?",
+    "label": "rta1997vic s31 v055",
+    "text_sha": "be2aa0ca04d013a597a8813f0b6ead49fccc0c1bd578404557a3bd00c1fa214c"
+   },
+   {
+    "heading": "Application to increase maximum amount of bond",
+    "label": "rta1997vic s32 v055",
+    "text_sha": "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   },
+   {
+    "heading": "Tribunal may determine maximum bond",
+    "label": "rta1997vic s33 v055",
+    "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2011-01-01_to_2011-09-01",
+  "notes": "The weekly-rent threshold is printed as $350, with a further reference to a greater prescribed amount. The section also contains a Tribunal-order mechanism and a landlord-principal-place-of-residence exemption not captured by the one-line description.",
+  "params": [
+   {
+    "defined_by_reference": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+    "name": "rent_threshold",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "$350",
+     "version_label": "055"
+    },
+    "unit": "AUD_per_week",
+    "value": "350.00"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "cap_months",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "one month",
+     "version_label": "055"
+    },
+    "unit": "months",
+    "value": "1"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.maximum",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+    "version_label": "055"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+    "version_label": "055"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+    "version_label": "055"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

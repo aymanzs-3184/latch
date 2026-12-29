@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $900.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(3) Subsection (1) does not apply to a residential rental agreement if the weekly amount of rent payable under the agreement exceeds the prescribed amount.\nAmount of rent for which maximum bond does not apply\nFor the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+ "probabilities": {
+  "contradiction": 5.8e-05,
+  "entailment": 0.997441,
+  "neutral": 0.002501
+ }
+}

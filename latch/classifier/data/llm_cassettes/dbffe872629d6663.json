@@ -1,0 +1,39 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "c0000",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0001",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "c0002",
+   "risk": "review"
+  },
+  {
+   "category": "bond",
+   "id": "c0003",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "c0004",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "c0005",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "c0006",
+   "risk": "review"
+  }
+ ]
+}

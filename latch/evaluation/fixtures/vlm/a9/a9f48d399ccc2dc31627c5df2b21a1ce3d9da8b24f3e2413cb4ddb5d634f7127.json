@@ -1,0 +1,28 @@
+{
+  "model_id": "claude-cli:claude-opus-5-5",
+  "prompt_version": "extract_v1",
+  "response": {
+    "agreement_date": {
+      "as_printed": "04/11/2023",
+      "page": 1
+    },
+    "bond_amount": {
+      "as_printed": "$4,064.67",
+      "page": 1
+    },
+    "end_date": {
+      "as_printed": "06/05/2024",
+      "page": 1
+    },
+    "is_residential_rental_agreement": true,
+    "rent_amount": {
+      "as_printed": "$938.00",
+      "page": 1
+    },
+    "rent_period": "week",
+    "start_date": {
+      "as_printed": "07/11/2023",
+      "page": 1
+    }
+  }
+}

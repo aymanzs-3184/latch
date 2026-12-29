@@ -1,0 +1,19 @@
+# TEST PACK: exercises engine mechanics only. Values are illustrative, NOT legal advice.
+id: vic.rent_increase.notice_period
+version: 2
+effective_from: 2025-11-25
+effective_to: null
+act_version: 111
+temporal_anchor: notice_date
+inputs:
+  required: [increase_effective_date]
+constants:
+  min_notice_days: { value: "90", status: PENDING_LEGAL_REVIEW }
+compute:
+  notice_days: "days_between(notice_date, increase_effective_date)"
+compute_note: Test pack. Days from notice to increase, counting the increase day only.
+breach_when: "notice_days < min_notice_days"
+severity: high
+params: [notice_days, min_notice_days]
+citation: { act_id: rta1997vic, section_id: "44", status: PENDING_LEGAL_REVIEW }
+enabled: false

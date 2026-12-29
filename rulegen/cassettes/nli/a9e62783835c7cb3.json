@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $900.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+ "probabilities": {
+  "contradiction": 0.00253,
+  "entailment": 0.000214,
+  "neutral": 0.997256
+ }
+}

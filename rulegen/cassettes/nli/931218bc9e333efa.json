@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $350.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) A landlord must not require a tenant to pay rent under a tenancy agreement more than 1 month in advance.\n(2) Subsection (1) does not apply if the amount of rent payable for each week under the tenancy agreement exceeds-\n(a) $350; or\n(b) if a greater amount is prescribed for the purposes of section 31, that greater amount.",
+ "probabilities": {
+  "contradiction": 0.000446,
+  "entailment": 0.005408,
+  "neutral": 0.994146
+ }
+}

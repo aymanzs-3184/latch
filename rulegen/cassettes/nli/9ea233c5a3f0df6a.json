@@ -1,0 +1,10 @@
+{
+ "hypothesis": "Where rent is payable weekly, a renter cannot be asked to pay rent more than 2 weeks in advance.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "Rent in advance under weekly residential rental agreement\nDespite section 40, a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+ "probabilities": {
+  "contradiction": 0.000118,
+  "entailment": 0.997358,
+  "neutral": 0.002525
+ }
+}

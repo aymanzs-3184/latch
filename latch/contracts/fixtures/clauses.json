@@ -1,0 +1,146 @@
+[
+  {
+    "clause_id": "c0000",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 0,
+    "text": "Rental provider: [PERSON_1], 1 Example Street, Melbourne VIC 3000",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.1496,
+      "x1": 0.6555,
+      "y1": 0.1615
+    },
+    "item_ref": "1",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0001",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 1,
+    "text": "Renter: [PERSON_2]",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.1758,
+      "x1": 0.2773,
+      "y1": 0.1876
+    },
+    "item_ref": "2",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0002",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 2,
+    "text": "Premises: Unit 4, 10 Fictional Road, Carlton VIC 3053",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.2019,
+      "x1": 0.5546,
+      "y1": 0.2138
+    },
+    "item_ref": "3",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0003",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 3,
+    "text": "Fixed term agreement. Start date: 2024-03-15 End date: 2025-03-14",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.228,
+      "x1": 0.6555,
+      "y1": 0.2399
+    },
+    "item_ref": "4",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0004",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 4,
+    "text": "Rent: $2,686.67 per calendar month, payable in advance",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.2542,
+      "x1": 0.563,
+      "y1": 0.266
+    },
+    "item_ref": "5",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0005",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 5,
+    "text": "Bond: $3,500.00 to be lodged with the RTBA",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.2803,
+      "x1": 0.4622,
+      "y1": 0.2922
+    },
+    "item_ref": "6",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0006",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 6,
+    "text": "Urgent repairs: contact the rental provider on [PHONE_1]",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.3064,
+      "x1": 0.605,
+      "y1": 0.3183
+    },
+    "item_ref": "7",
+    "section": "standard"
+  },
+  {
+    "clause_id": "c0007",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 7,
+    "text": "The renter must pay a $150.00 professional carpet cleaning fee at the end of the tenancy.",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.3587,
+      "x1": 0.8655,
+      "y1": 0.3705
+    },
+    "item_ref": "additional-1",
+    "section": "additional_terms"
+  },
+  {
+    "clause_id": "c0008",
+    "document_id": "00000000-0000-4000-8000-000000000001",
+    "ordinal": 8,
+    "text": "The renter must not keep pets without the written consent of the rental provider.",
+    "page": 1,
+    "bbox": {
+      "page": 1,
+      "x0": 0.084,
+      "y0": 0.3848,
+      "x1": 0.7983,
+      "y1": 0.3967
+    },
+    "item_ref": "additional-2",
+    "section": "additional_terms"
+  }
+]

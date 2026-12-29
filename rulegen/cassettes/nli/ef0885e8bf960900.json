@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond must be paid to the Authority within 10 business days.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "A landlord who receives a bond from a tenant must at the time the bond is paid-",
+ "probabilities": {
+  "contradiction": 0.000241,
+  "entailment": 0.000119,
+  "neutral": 0.999641
+ }
+}

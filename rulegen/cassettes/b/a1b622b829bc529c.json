@@ -1,0 +1,61 @@
+{
+ "key": "a1b622b829bc529cebf9c48a8df0d675d73e84b73552475e163e9d7599fb9154",
+ "model": "gpt-5",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_notice@current",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "justice_connect_rent",
+      "section_id": "page",
+      "text": "the rental provider did not give the renter at least 90 days’ notice before the rent increase is set to begin.",
+      "version_label": "2026-10-07"
+     },
+     "unit": "days",
+     "value": "90"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": 4840,
+    "label": "justice_connect_rent spage v2026-10-07",
+    "param": "min_notice_days",
+    "start": 4730,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@current",
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   [
+    "justice_connect_rent spage v2026-10-07",
+    "5c4ad7abdde09008f3846705cd5f59b8c9b3d1a41df500532fb217e13e4b0c27"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 4840,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "the rental provider did not give the renter at least 90 days’ notice before the rent increase is set to begin.",
+   "start": 4730,
+   "value": "90"
+  }
+ ]
+}

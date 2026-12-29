@@ -1,0 +1,57 @@
+{
+  "document_id": "00000000-0000-4000-8000-000000000001",
+  "locale": "en",
+  "verdict": "issues_found",
+  "headline": "We found 1 issue and 1 clause worth asking about",
+  "summary": "Your bond looks higher than the legal maximum for your rent. One additional term charges a fee you may not have to pay.",
+  "items": [
+    {
+      "flag_id": "rule:vic.bond.maximum@1",
+      "outcome": "breach",
+      "severity": "high",
+      "title": "Bond is above the maximum",
+      "body": "Your bond is $3,500.00. For your rent, the maximum bond is usually one month's rent: $2,686.67.",
+      "quoted_clause": null,
+      "citation_label": "s 31, Residential Tenancies Act 1997 (Vic) — pending review",
+      "citation_excerpt": null,
+      "next_action": "Ask your rental provider to refund the difference, or contact Consumer Affairs Victoria."
+    },
+    {
+      "flag_id": "clause:c0007",
+      "outcome": "review",
+      "severity": "medium",
+      "title": "A cleaning fee in the additional terms",
+      "body": "A term requiring professional cleaning may not be enforceable. It is worth asking about before you sign.",
+      "quoted_clause": "The renter must pay a $150.00 professional carpet cleaning fee at the end of the tenancy.",
+      "citation_label": null,
+      "citation_excerpt": null,
+      "next_action": "Ask your rental provider whether this term can be removed."
+    }
+  ],
+  "checked": [
+    "Whether your bond is within the legal maximum",
+    "Additional terms that may be worth asking about"
+  ],
+  "not_checked": [
+    "Rent increase notices",
+    "Repairs and entry rules",
+    "Anything outside the six fields we read from your lease"
+  ],
+  "referrals": [
+    {
+      "key": "cav",
+      "name": "Consumer Affairs Victoria",
+      "url": "https://www.consumer.vic.gov.au/housing",
+      "reason": "Free information and help with bond disputes."
+    },
+    {
+      "key": "tenants_vic",
+      "name": "Tenants Victoria",
+      "url": "https://tenantsvic.org.au",
+      "reason": "Free advice for renters."
+    }
+  ],
+  "disclaimer": "Latch is not legal advice. It checks a small number of rules and can make mistakes. Talk to Tenants Victoria or CAV before acting.",
+  "rule_pack_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+  "engine_version": "0.0.0-fixture"
+}

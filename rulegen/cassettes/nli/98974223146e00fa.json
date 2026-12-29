@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond cannot be more than 1 month's rent.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) Subject to this Act, a person must not demand or accept in relation to a tenancy agreement a bond the total of which exceeds-\n(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+ "probabilities": {
+  "contradiction": 0.000167,
+  "entailment": 0.994536,
+  "neutral": 0.005298
+ }
+}

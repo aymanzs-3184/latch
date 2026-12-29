@@ -1,0 +1,57 @@
+{
+ "key": "627a110c136bba6143215b98d87fb231a5213bfce51e3b03d4b66003d0b39aa2",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2012-01-01",
+  "params": [
+   [
+    "min_notice_days",
+    "days"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   {
+    "heading": "How much notice of rent increase is required?",
+    "label": "rta1997vic s44 v061",
+    "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   },
+   {
+    "heading": "Tenant may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v061",
+    "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   },
+   {
+    "heading": "Form of notice of rent increase to a tenant of rented premises",
+    "label": "rtr2008vic s30 v006",
+    "text_sha": "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2012-01-01/2012-05-11",
+  "notes": "The 60-day minimum in s44(1) applies with no conditions. A reviewer may want to model some nearby requirements separately. These don't change the notice period. (a) The notice must be in the prescribed form, which reg 30 of rtr2008vic sets as Form 16. (b) Under s44(2), a notice may only provide for one increase. (c) Under s44(3), the notice must tell the tenant about their right under s45 to apply to the Director within 30 days. (d) Under s44(4), an increase isn't allowed during a fixed term unless the agreement provides for one. (e) Under s44(4A), increases must be at least 6 months apart. (f) Under s44(5), an increase that breaks s44 is invalid. The Act uses the terms 'landlord'/'tenant', not 'rental provider'/'renter'.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_notice_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+     "version_label": "061"
+    },
+    "unit": "days",
+    "value": "60"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_notice",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 1
+}

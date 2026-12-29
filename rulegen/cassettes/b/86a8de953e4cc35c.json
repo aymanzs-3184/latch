@@ -1,0 +1,59 @@
+{
+ "key": "86a8de953e4cc35c6288f91d6d784f3528d3df6b08652f5911b16cd9479bcce5",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@current",
+   "notes": "min_notice_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "justice_connect_rent",
+      "section_id": "page",
+      "text": "the rental provider will be required to provide 90 days’ notice for any rent increase",
+      "version_label": "2026-10-05"
+     },
+     "unit": "days",
+     "value": "90"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_notice_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 2333,
+    "label": "justice_connect_rent spage v2026-10-05",
+    "param": "min_notice_days",
+    "start": 2248,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@current",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "justice_connect_rent spage v2026-10-05",
+    "5c4ad7abdde09008f3846705cd5f59b8c9b3d1a41df500532fb217e13e4b0c27"
+   ]
+  ]
+ }
+}

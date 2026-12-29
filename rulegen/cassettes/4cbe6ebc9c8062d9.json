@@ -1,0 +1,76 @@
+{
+ "key": "4cbe6ebc9c8062d9d89ce346ba634593a397f09ae0440db7bf32a4b99fc6d412",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2022-09-07",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v101",
+    "text_sha": "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v101",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v002",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2022-09-07 to 2025-11-25",
+  "notes": "The value 12 comes from s44(4A). I flagged a structural change because s44(4B) adds an exception the rule's one-line description doesn't cover: applying, adjusting or cancelling a rental rebate doesn't count as a rent increase when the provider is Homes Victoria, a registered agency or an affordable-housing provider. Separately, s44(4) bars rent increases during a fixed term unless the agreement provides for them. That is a related restriction, not part of the frequency rule. s45 and rtr2021vic s21 (the prescribed form) don't affect this value.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "101"
+    },
+    "unit": "months",
+    "value": "12"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_frequency",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4B) For the purposes of this section, rent is not increased merely because-",
+    "version_label": "101"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs; and",
+    "version_label": "101"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4) A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-",
+    "version_label": "101"
+   }
+  ]
+ },
+ "sample_ix": 1
+}

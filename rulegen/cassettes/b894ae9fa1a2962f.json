@@ -1,0 +1,52 @@
+{
+ "key": "b894ae9fa1a2962f868d8c54b00a4680377493aebda0b5eae889bcb51590630f",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2011-01-01",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   {
+    "heading": "How much notice of rent increase is required?",
+    "label": "rta1997vic s44 v055",
+    "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   },
+   {
+    "heading": "Tenant may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v055",
+    "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2011-01-01/2011-09-01",
+  "notes": "The value comes from s44(4A). s44(4) adds a separate limit for fixed term agreements: no increase before the term ends unless the agreement provides for one. That limit does not change the 6-month interval test, so it is not flagged as a structural change, but a reviewer may want to model it as its own rule. s44(5) says an increase that breaks this section is invalid. s45 is about tenant complaints to the Director and has nothing to do with this rule.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+     "version_label": "055"
+    },
+    "unit": "months",
+    "value": "6"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_frequency",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 2
+}

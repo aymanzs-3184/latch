@@ -1,0 +1,140 @@
+{
+ "key": "312e2fd32124f007924d7325dcc4216138d20b2695246c1eb92cb83eda918de7",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.maximum@2024-07-01",
+   "notes": "cap_months: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under the residential rental agreement for one month",
+      "version_label": "106"
+     },
+     "unit": "months",
+     "value": "1"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text": "A residential rental provider who wishes to demand a bond in relation to a residential rental agreement or proposed residential rental agreement which exceeds the limit set under section 31 may apply to the Tribunal for an order determining the maximum amount of the bond.",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "33",
+     "text": "On an application under section 32, the Tribunal may make an order determining the maximum amount of bond payable",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "34",
+     "text": "Not more than 1 bond is payable in respect of continuous occupation",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "34",
+     "text": "a residential rental agreement for a fixed term of more than 5 years in the form referred to in section 26(1A)(b)",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "34",
+     "text": "an additional bond payable in respect of a renter's obligation to restore any modification the renter has made to the rented premises under section 64",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "64",
+     "text": "the amount of bond is less than $500",
+     "version_label": "106"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "64",
+     "text": "The Tribunal must hear an application under subsection (5) within 5 days after the application is made.",
+     "version_label": "106"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "cap_months",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 272,
+    "label": "rta1997vic s31 v106",
+    "param": "cap_months",
+    "start": 193,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.maximum@2024-07-01",
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   [
+    "rta1997vic s26 v106",
+    "c01a0236a608afd777ed2c4c61fb140a2ce4a122a12022853ddc86ad27e76aeb"
+   ],
+   [
+    "rta1997vic s31 v106",
+    "627aaad17b5bbad9841651fd2f1cbb194f048d0b2c547ed5931bca585eb6de3e"
+   ],
+   [
+    "rta1997vic s32 v106",
+    "2bcbb46b187f66fa8a01074709bf4148d4efaf51e43d860dd5f66185d2fa3255"
+   ],
+   [
+    "rta1997vic s33 v106",
+    "ca08b3c984b5f1ebdd7de5ec183805cd88175d12edb87e8d3ffe938af652d1d7"
+   ],
+   [
+    "rta1997vic s34 v106",
+    "44207b4a04cceecb1b404735b6f87ea01fd7b0e59002d460916a9382752f8aa8"
+   ],
+   [
+    "rta1997vic s64 v106",
+    "dffc041083c2d9fb0fa0cefa6dd99e0de819c3899d7c2e11e4de7152c42daf55"
+   ],
+   [
+    "rtr2021vic s17 v002",
+    "864014d47c1764b8a2cbb0c10bf23b97567be9a114a22b5435bbdf45a02cd70b"
+   ]
+  ]
+ }
+}

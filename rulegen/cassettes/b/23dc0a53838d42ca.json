@@ -1,0 +1,69 @@
+{
+ "key": "23dc0a53838d42caff782ae062a2e96ec5fc9277f3104d750c9a1dcaa1bc6a97",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_frequency@2019-06-19",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+      "version_label": "086"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": 808,
+    "label": "rta1997vic s44 v086",
+    "param": "min_months_between",
+    "start": 700,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2019-06-19",
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v086",
+    "3bcdcebeb8bf1d9a46c7471c2d2c848c070ef574112806d7f82e7c8396d3844d"
+   ],
+   [
+    "rta1997vic s45 v086",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ],
+   [
+    "rtr2019vic s11 v002",
+    "b45f4b0ada15d0ab60f02aca67f6e0f8e27d8f5bbc60873a4185bb46b04b05c2"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 808,
+   "extraction_class": "min_months_between",
+   "extraction_text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+   "start": 700,
+   "value": "12"
+  }
+ ]
+}

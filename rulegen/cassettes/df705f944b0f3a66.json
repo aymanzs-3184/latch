@@ -1,0 +1,86 @@
+{
+ "key": "df705f944b0f3a665466371a573e60a580d5cf676681dadf592c9d20f499366f",
+ "model": "claude-code-session:claude-opus-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-02",
+ "request": {
+  "interval_id": "vic.bond.maximum@2011-09-01",
+  "params": [
+   [
+    "rent_threshold",
+    "AUD_per_week"
+   ],
+   [
+    "cap_months",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   {
+    "heading": "What is the maximum bond?",
+    "label": "rta1997vic s31 v057",
+    "text_sha": "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3"
+   },
+   {
+    "heading": "Application to increase maximum amount of bond",
+    "label": "rta1997vic s32 v057",
+    "text_sha": "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   },
+   {
+    "heading": "Tribunal may determine maximum bond",
+    "label": "rta1997vic s33 v057",
+    "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "vic.bond.maximum@2011-09-01",
+  "notes": "Pre-2021: s 31(3)(a) states $350/week in the Act itself. The 2019 Regulations reg 9 prescribes $760, but only for a standard-form agreement with a fixed term of more than 5 years - a narrow class, not the general threshold. s 31(1)(a): the bond may not exceed one month's rent. structural: s 31(2) (repealed at v098) exempts an agreement over premises that were the landlord's own home. The template's only escape is the rent threshold, so a pre-2021 lease of that kind would be assessed against a cap that did not apply to it. structural: Pre-2021 s 31(3)(b) lets the Regulations raise the threshold above the Act's $350. The compiled rule carries one threshold, so a prescribed increase would not be picked up.",
+  "params": [
+   {
+    "defined_by_reference": "if a greater amount is prescribed for the purposes of this section",
+    "name": "rent_threshold",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "(a) $350;",
+     "version_label": "057"
+    },
+    "unit": "AUD_per_week",
+    "value": "350.00"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "cap_months",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33;",
+     "version_label": "057"
+    },
+    "unit": "months",
+    "value": "1"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.maximum",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence;",
+    "version_label": "057"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+    "version_label": "057"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

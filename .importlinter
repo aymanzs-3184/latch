@@ -1,0 +1,71 @@
+# Shared surface (2 approvals). Lists are one module per line.
+[importlinter]
+root_package = latch
+include_external_packages = True
+
+[importlinter:contract:contracts-are-leaves]
+name = contracts import nothing from latch
+type = forbidden
+source_modules =
+    latch.contracts
+forbidden_modules =
+    latch.rules
+    latch.extraction
+    latch.api
+    latch.jobs
+    latch.db
+    latch.legal
+    latch.retrieval
+    latch.privacy
+    latch.classifier
+    latch.report
+    latch.evaluation
+    latch.config
+
+[importlinter:contract:engine-is-pure]
+name = rule engine does no I/O and calls no model
+type = forbidden
+# latch.rules.store (the DB writer) is deliberately not listed.
+source_modules =
+    latch.rules.engine
+    latch.rules.expr
+    latch.rules.resolve
+    latch.rules.derive
+    latch.rules.review
+    latch.rules.loader
+forbidden_modules =
+    httpx
+    requests
+    anthropic
+    openai
+    sqlalchemy
+    asyncpg
+    boto3
+    latch.extraction
+    latch.classifier
+    latch.retrieval
+    latch.db
+    latch.api
+    latch.jobs
+allow_indirect_imports = False
+
+[importlinter:contract:packages-talk-through-contracts]
+name = feature packages do not import each other
+type = independence
+modules =
+    latch.rules
+    latch.extraction
+    latch.legal
+    latch.retrieval
+    latch.privacy
+    latch.classifier
+    latch.report
+ignore_imports =
+    latch.report.** -> latch.legal.eras
+    latch.classifier.** -> latch.legal.eras
+    latch.retrieval.** -> latch.legal.eras
+    latch.privacy.** -> latch.legal.eras
+    # Retrieval's DB tests and offline eval script load sections through legal's store.
+    latch.retrieval.tests.** -> latch.legal.**
+    latch.retrieval.eval.** -> latch.legal.store
+unmatched_ignore_imports_alerting = none

@@ -1,0 +1,43 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 637 >>
+stream
+BT /F1 11 Tf
+1 0 0 1 50 800 Tm (SPARKY POWER CO. - TAX INVOICE \(SYNTHETIC TEST DOCUMENT\)) Tj
+1 0 0 1 50 786 Tm () Tj
+1 0 0 1 50 772 Tm (Account: 0000 1234 5678    Issued: 3/9/2025) Tj
+1 0 0 1 50 758 Tm (Supply address: Apartment 7, 5 Imaginary Lane, Clayton VIC 3168) Tj
+1 0 0 1 50 744 Tm () Tj
+1 0 0 1 50 730 Tm (Usage 1/6/2025 - 31/8/2025: 412 kWh at $0.31     $127.72) Tj
+1 0 0 1 50 716 Tm (Daily supply charge 92 days at $1.10             $101.20) Tj
+1 0 0 1 50 702 Tm (Total due by 24/9/2025                           $228.92) Tj
+1 0 0 1 50 688 Tm () Tj
+1 0 0 1 50 674 Tm (Pay by BPAY: biller code 0000, reference 1234 5678) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R /Annots [] >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000873 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1010
+%%EOF

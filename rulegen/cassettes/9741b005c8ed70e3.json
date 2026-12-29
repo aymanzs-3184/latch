@@ -1,0 +1,64 @@
+{
+ "key": "9741b005c8ed70e317a4f89ebc7b4a7037522ffcc127ec02ff8c228c6d8106a8",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@2025-11-25",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v111",
+    "text_sha": "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v111",
+    "text_sha": "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v005",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2025-11-25 to still in force (end exclusive)",
+  "notes": "Subsection 44(4B) qualifies when rent is not increased for the purposes of this section.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "111"
+    },
+    "unit": "months",
+    "value": "12"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.frequency",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4B) For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs; and\n(b) the application, adjustment or cancellation of that rental sub",
+    "version_label": "111"
+   }
+  ]
+ },
+ "sample_ix": 1
+}

@@ -1,0 +1,32 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: notice_date
+inputs:
+  required: [start_date, increase_effective_date]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}compute:
+  earliest_increase: "add_months(start_date, min_months_between)"
+compute_note: >-
+  s 44(4A) forbids an increase "at intervals of less than N months". The interval is measured
+  from the start of the current rent, so start_date is the date the rent being increased began
+  to apply, not necessarily the start of the agreement. add_months works in calendar months and
+  clamps to the end of a short month (31 Jan + 1 -> 28/29 Feb), which is how a calendar month is
+  normally reckoned; the Interpretation of Legislation Act 1984 does not settle it, so it is
+  pinned here.
+tolerance: "0.00"
+breach_when: "increase_effective_date < earliest_increase"
+severity: high
+params: [increase_effective_date, earliest_increase, min_months_between]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

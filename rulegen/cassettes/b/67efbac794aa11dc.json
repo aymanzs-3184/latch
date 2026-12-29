@@ -1,0 +1,40 @@
+{
+ "key": "67efbac794aa11dc52d04008269d71d8287cc08a555117f3426857086df05b71",
+ "model": "gpt-5",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_frequency@current",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@current",
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   [
+    "justice_connect_rent spage v2026-10-07",
+    "5c4ad7abdde09008f3846705cd5f59b8c9b3d1a41df500532fb217e13e4b0c27"
+   ]
+  ]
+ },
+ "spans": []
+}

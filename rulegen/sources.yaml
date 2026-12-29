@@ -1,0 +1,97 @@
+# rulegen/sources.yaml — the legal instruments every rule value is built from.
+# Inventory and tiers: docs/plans/rule_authoring.md §1. Owner: bundle B.
+#
+# Tier 1 = primary law; the ONLY place a YAML rule value may come from.
+# Tier 2 = amending instruments, used to check dates, never as a value source.
+# Tier 3 = official guidance, cross-check only.
+#
+# `index_url` is the version-history page. Version numbers, commencement dates and the
+# download links are discovered from it — never constructed (see acquire.py).
+#
+# Two keys matter to `rulegen.discover`, not to acquisition:
+#   principal_act  what "section 31 of the Act" means inside a regulation. Without it, a
+#                  reference out of the Regulations resolves against every Act in the corpus
+#                  and drags in, say, Interpretation of Legislation Act s 31.
+#   revoked_by     the instrument whose commencement revoked this one. A revoked set of
+#                  Regulations must stop being "in force", or the bond threshold would be
+#                  read out of three generations of Regulations at once.
+# Both are checked against the revoking instrument's own revocation provision by
+# `rulegen/verify/dates.py` — they are claims about the law, so they are verified, not trusted.
+
+sources:
+  - instrument_id: rta1997vic
+    kind: act
+    tier: 1
+    title: Residential Tenancies Act 1997
+    index_url: https://www.legislation.vic.gov.au/in-force/acts/residential-tenancies-act-1997
+    notes: >-
+      s 31 bond maximum; s 44 rent increases; s 405-406 bond lodgement; s 3 definitions.
+      89 versions, numbered 010-114 with gaps and one lettered version (079A).
+      v010-v054 are PDF-only; the DOCX record starts at v055.
+
+  - instrument_id: rtr2021vic
+    kind: regulation
+    tier: 1
+    title: Residential Tenancies Regulations 2021
+    index_url: https://www.legislation.vic.gov.au/in-force/statutory-rules/residential-tenancies-regulations-2021
+    principal_act: rta1997vic
+    notes: >-
+      reg 17, the weekly-rent threshold above which the bond cap does not apply.
+      v001 commences 2021-03-29, the same day as RTA v098.
+
+  - instrument_id: rtr2019vic
+    kind: regulation
+    tier: 1
+    title: Residential Tenancies Regulations 2019
+    index_url: https://www.legislation.vic.gov.au/repealed-revoked/statutory-rules/residential-tenancies-regulations-2019
+    principal_act: rta1997vic
+    revoked_by: rtr2021vic # reg 4 of the 2021 Regulations: "The Residential Tenancies
+    # Regulations 2019 are revoked."
+    notes: pre-2021 prescribed amounts and forms.
+
+  - instrument_id: rtr2008vic
+    kind: regulation
+    tier: 1
+    title: Residential Tenancies Regulations 2008
+    index_url: https://www.legislation.vic.gov.au/repealed-revoked/statutory-rules/residential-tenancies-regulations-2008
+    principal_act: rta1997vic
+    revoked_by: rtr2019vic # reg 4(a) of the 2019 Regulations
+    notes: pre-2021 prescribed amounts and forms.
+
+  - instrument_id: rtr1998vic
+    kind: regulation
+    tier: 1
+    title: Residential Tenancies Regulations 1998
+    index_url: https://www.legislation.vic.gov.au/repealed-revoked/statutory-rules/residential-tenancies-regulations-1998
+    principal_act: rta1997vic
+    revoked_by: rtr2008vic # the 2008 Regulations replaced the 1998 set
+    notes: entirely PDF; no version has a DOCX.
+
+  - instrument_id: rttr2021vic
+    kind: regulation
+    tier: 1
+    title: Residential Tenancies (Residential Tenancies Amendment Act 2018) Transitional Regulations 2021
+    index_url: https://www.legislation.vic.gov.au/as-made/statutory-rules/residential-tenancies-residential-tenancies-amendment-act-2018-transitional
+    principal_act: rta1997vic
+    notes: >-
+      Published as-made, so the page carries no version history; treated as a single
+      version 001. Decides which regime governs an agreement made before 29 Mar 2021.
+      Reg 3: "These Regulations come into operation on 29 March 2021" (effective_from in
+      sources.csv, P9.3). Reg 8: "These Regulations expire on 19 June 2021" - not modelled:
+      the version index models no cessation, and no rule reads this instrument.
+
+  - instrument_id: iola1984vic
+    kind: act
+    tier: 1
+    title: Interpretation of Legislation Act 1984
+    index_url: https://www.legislation.vic.gov.au/in-force/acts/interpretation-legislation-act-1984
+    notes: >-
+      Computation of time. 25 older versions offer only an "Information Notice" DOCX;
+      the Act itself is PDF-only for those — acquire.py excludes notices.
+
+  - instrument_id: pha1993vic
+    kind: act
+    tier: 1
+    title: Public Holidays Act 1993
+    index_url: https://www.legislation.vic.gov.au/in-force/acts/public-holidays-act-1993
+    notes: which days are not business days; cross-checks the `holidays` library.

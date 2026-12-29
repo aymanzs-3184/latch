@@ -1,0 +1,70 @@
+{
+ "key": "57ed7cb52c55c376b95e43ac1ad6e5eef2683814a6cd8fb376cd1bad7dc76ffe",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2021-03-29",
+  "params": [
+   [
+    "min_notice_days",
+    "days"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v098",
+    "text_sha": "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v098",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v001",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+  "notes": "The minimum notice period is stated in section 44(1). The same subsection also requires the notice to be in the prescribed form.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_notice_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(1) A residential rental provider must give a renter at least 60 days notice in the prescribed form of a proposed rent increase.",
+     "version_label": "098"
+    },
+    "unit": "days",
+    "value": "60"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.notice_period",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "in the prescribed form",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rtr2021vic",
+    "section_id": "21",
+    "text": "For the purposes of section 44(1) of the Act, the prescribed form is Form 5 in Schedule 1.",
+    "version_label": "001"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

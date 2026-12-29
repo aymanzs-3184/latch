@@ -1,0 +1,57 @@
+{
+ "key": "9eba95d4b7de5cab998f4a5c8019267d9c2009f079aaff78195225cac3bd0858",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2022-09-07",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form",
+    "label": "rta1997vic s405 v101",
+    "text_sha": "a655a15fd26bdb5b9fc34ff384a8946e561252209fdd24d4944b90a5cc08051f"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v101",
+    "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9"
+   },
+   {
+    "heading": "Service of documents",
+    "label": "rta1997vic s506 v101",
+    "text_sha": "19ca9ab87fc9017cdf4ac6d5fb0c17e567a8d44609ca556b19fd557f3ed85d26"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2022-09-07 to 2024-07-01 (end exclusive)",
+  "notes": "",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "within 10 business days after the amount of bond is received",
+     "version_label": "101"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 1
+}

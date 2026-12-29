@@ -1,0 +1,43 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: agreement_date
+{% set long_lease = "long_lease_threshold" in constants %}
+inputs:
+  required: [rent_period]
+  stated: [advance_rent_amount, advance_rent_period]
+  derived: [weekly_rent, advance_rent{% if long_lease %}, fixed_term_over_5_years{% endif %}]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}# s 41 (rent payable weekly) applies "despite section 40", so the rent threshold of s 40(2)
+# only lifts the monthly limit for rent paid fortnightly or monthly.
+{% if long_lease %}# The threshold s 40(2) borrows from s 31 is reg 9's for a 5-year-plus fixed term in the
+# long-term standard form only (as vic.bond.maximum); the form is not a lease field, so between
+# the two thresholds the answer is undetermined, never a breach.
+not_applicable_when: 'rent_period != "week" and weekly_rent > (long_lease_threshold if fixed_term_over_5_years else rent_threshold)'
+undetermined_when: 'rent_period != "week" and fixed_term_over_5_years and weekly_rent > rent_threshold'
+{% else %}not_applicable_when: 'rent_period != "week" and weekly_rent > rent_threshold'
+{% endif %}compute:
+  max_advance: 'round(weekly_rent * weekly_advance_weeks, 2) if rent_period == "week" else round(weekly_rent * 52 / {{ weeks_divisor }} * advance_months, 2)'
+compute_note: >-
+  s 40(1) limits rent required in advance to advance_months months' rent and s 41 to
+  weekly_advance_weeks weeks' rent where rent is payable weekly. The lease states the advance
+  as an amount or as a period; a period is converted to dollars from the weekly rent
+  (latch/rules/derive.py), a month as 52/12 weeks, the method vic.bond.maximum pins.
+  PENDING_LEGAL_REVIEW as an assumption, not as a value.
+rounding: half_up
+tolerance: "{{ tolerance }}"
+breach_when: "advance_rent > max_advance + tolerance"
+severity: high
+params: [advance_rent, max_advance, weekly_rent, advance_months, weekly_advance_weeks, rent_threshold]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

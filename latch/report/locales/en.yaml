@@ -1,0 +1,402 @@
+_meta:
+  locale: en
+  # P7.4: reviewed by an AI against docs/plans/report.md (no legal conclusion, plain words,
+  # banned phrases, typed placeholders). A person still has to read it before launch.
+  review_status: ai_reviewed
+  reviewer: claude-opus-5-5 (AI review; not a person and not a lawyer)
+  review_date: 2026-10-18
+  human_review: pending
+verdict.issues_found.headline: Some items need attention
+verdict.issues_found.summary: '{count:int} item(s) need attention or a follow-up question. Read the details
+  and references below.'
+verdict.worth_asking.headline: A few things are worth asking about
+verdict.worth_asking.summary: '{count:int} clause(s) were flagged for a question. A flag is not a finding
+  of a breach.'
+verdict.no_issues_in_scope.headline: No issues found in the checks completed
+verdict.no_issues_in_scope.summary: This covers only the checks listed below. Other parts of the agreement
+  have not been assessed.
+verdict.could_not_assess.headline: We could not complete an assessment
+verdict.could_not_assess.summary: No rule check had enough information and an enabled rule to complete
+  an assessment. See what was not checked below.
+citation.label: Provision {section_id:text}, {instrument:text}, as in force on {on:date}
+citation.label_retrospective: Provision {section_id:text}, {instrument:text}, as inserted with effect from
+  {on:date}
+citation.pending: Legal reference pending review
+citation.machine_verified: Automatically checked against the legislation; not reviewed by a lawyer.
+citation.certified: Checked against the legislation by a member of the Latch team, not by a
+  lawyer.
+citation.unknown: Review status is unavailable; lawyer review has not been confirmed.
+citation.unavailable: Section text is unavailable for this date.
+instrument.rta1997vic: Residential Tenancies Act 1997 (Vic)
+instrument.rtr2021vic: Residential Tenancies Regulations 2021 (Vic)
+scope.not_checked.general: 'The rest of the agreement: this report covers a limited set of checks and
+  does not assess every term.'
+scope.not_checked.keyword_classifier: 'Clauses worth asking about: this check ran in a reduced
+  mode that looks for a short list of words, so it may have missed some. Read the extra terms
+  yourself, or try again later.'
+scope.reason.disabled: rule not enabled
+scope.reason.insufficient_data: information missing or not confirmed
+scope.reason.not_assessed: no assessment completed for this rule
+scope.reason.no_version_in_force: this law was not in force on the date that matters
+disclaimer: General information, not legal advice. Automated checks can miss information. Check the references
+  and seek help before making a decision.
+referral.cav.name: Consumer Affairs Victoria
+referral.cav.reason: Find information about renting and getting help.
+referral.rtba.name: Residential Tenancies Bond Authority
+referral.rtba.reason: Check your bond receipt or bond record.
+referral.tenants_vic.name: Tenants Victoria
+referral.tenants_vic.reason: Ask for help understanding a clause or your next steps.
+rule.vic.bond.maximum.scope: Bond amount
+rule.vic.bond.maximum.breach.title: The bond needs a closer look
+rule.vic.bond.maximum.breach.body: The bond is {bond_amount:money}. Any other deposit the agreement asks
+  for as security counts towards the limit. The limit worked out for this check is {cap:money}.
+rule.vic.bond.maximum.breach.next_action: Ask the person managing your rental how the bond was worked
+  out. Check the reference before deciding what to do.
+rule.vic.bond.maximum.compliant.title: No issue found in this check
+rule.vic.bond.maximum.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.bond.maximum.compliant.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.maximum.not_applicable.title: This check does not apply
+rule.vic.bond.maximum.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.bond.maximum.not_applicable.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.maximum.insufficient_data.title: More information is needed
+rule.vic.bond.maximum.insufficient_data.body: This check could not be completed because information is
+  missing or unconfirmed.
+rule.vic.bond.maximum.insufficient_data.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.maximum.not_assessed.title: This check was not completed
+rule.vic.bond.maximum.not_assessed.body: No assessment was completed for this rule.
+rule.vic.bond.maximum.not_assessed.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.maximum.v1.disclosure: A different limit can apply if VCAT has made an order about the
+  bond (section 33), or if the agreement says the home was the landlord's own home and they plan to move
+  back in (section 31(2)). This check assumes neither applies.
+rule.vic.bond.maximum.v2.disclosure: A different limit can apply if VCAT has made an order about the
+  bond (section 33), or if the agreement says the home was the landlord's own home and they plan to move
+  back in (section 31(2)). This check assumes neither applies. For a fixed term of more than 5 years,
+  a higher rent level ($760 a week) applies only to the long-term standard form agreement; if the rent
+  is between $350 and $760 a week, the result depends on which form was used, which this check cannot
+  see.
+rule.vic.bond.maximum.v3.disclosure: A higher limit can apply if VCAT has made an order about the bond
+  (section 33). This check assumes there is no such order.
+rule.vic.rent_increase.frequency.v4.disclosure: Changes to a social housing rental rebate are not rent
+  increases (section 44(4B)). This check looks only at the increase dates provided.
+rule.vic.rent_increase.notice_period.v3.disclosure: Changes to a social housing rental rebate are not
+  rent increases (section 44(4B)). This check looks only at the notice dates provided.
+rule.vic.rent_increase.notice_period.scope: Rent increase notice period
+rule.vic.rent_increase.notice_period.breach.title: The notice period needs a closer look
+rule.vic.rent_increase.notice_period.breach.body: The notice gave {notice_days:int} days before the increase.
+  The minimum for this check is {min_notice_days:int} days.
+rule.vic.rent_increase.notice_period.breach.next_action: Check the notice and its dates. Ask how the increase
+  date was chosen.
+rule.vic.rent_increase.notice_period.compliant.title: No issue found in this check
+rule.vic.rent_increase.notice_period.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.rent_increase.notice_period.compliant.next_action: Check the information used and ask for help
+  if needed.
+rule.vic.rent_increase.notice_period.not_applicable.title: This check does not apply
+rule.vic.rent_increase.notice_period.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.rent_increase.notice_period.not_applicable.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.notice_period.insufficient_data.title: More information is needed
+rule.vic.rent_increase.notice_period.insufficient_data.body: This check could not be completed because
+  information is missing or unconfirmed.
+rule.vic.rent_increase.notice_period.insufficient_data.next_action: Check the information used and ask
+  for help if needed.
+rule.vic.rent_increase.notice_period.not_assessed.title: This check was not completed
+rule.vic.rent_increase.notice_period.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent_increase.notice_period.not_assessed.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.frequency.scope: Time between rent increases
+rule.vic.rent_increase.frequency.breach.title: The increase date needs a closer look
+rule.vic.rent_increase.frequency.breach.body: The proposed increase starts on {increase_effective_date:date}.
+  The earliest date worked out for this check is {earliest_increase:date}.
+rule.vic.rent_increase.frequency.breach.next_action: Check the agreement and any earlier increases. Ask
+  about the timing before agreeing to the increase.
+rule.vic.rent_increase.frequency.compliant.title: No issue found in this check
+rule.vic.rent_increase.frequency.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.rent_increase.frequency.compliant.next_action: Check the information used and ask for help if
+  needed.
+rule.vic.rent_increase.frequency.not_applicable.title: This check does not apply
+rule.vic.rent_increase.frequency.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.rent_increase.frequency.not_applicable.next_action: Check the information used and ask for help
+  if needed.
+rule.vic.rent_increase.frequency.insufficient_data.title: More information is needed
+rule.vic.rent_increase.frequency.insufficient_data.body: This check could not be completed because information
+  is missing or unconfirmed.
+rule.vic.rent_increase.frequency.insufficient_data.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.frequency.not_assessed.title: This check was not completed
+rule.vic.rent_increase.frequency.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent_increase.frequency.not_assessed.next_action: Check the information used and ask for help
+  if needed.
+rule.vic.rent_increase.covid_suspension.scope: Rent increase notices during the COVID-19 rent freeze
+rule.vic.rent_increase.covid_suspension.breach.title: A rent increase notice during the COVID-19 rent freeze
+rule.vic.rent_increase.covid_suspension.breach.body: The notice is dated {notice_date:date}. From 29 March
+  2020 to 27 March 2021 a temporary law stopped rental providers from giving notices of rent increases,
+  and from increasing the rent.
+rule.vic.rent_increase.covid_suspension.breach.next_action: If you paid more rent because of this notice,
+  ask the person managing your rental about it, or contact Consumer Affairs Victoria or Tenants Victoria
+  for help. Check the reference before deciding what to do.
+rule.vic.rent_increase.covid_suspension.compliant.title: No issue found in this check
+rule.vic.rent_increase.covid_suspension.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.rent_increase.covid_suspension.compliant.next_action: Check the information used and ask for help
+  if needed.
+rule.vic.rent_increase.covid_suspension.not_applicable.title: This check does not apply
+rule.vic.rent_increase.covid_suspension.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.rent_increase.covid_suspension.not_applicable.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.covid_suspension.insufficient_data.title: More information is needed
+rule.vic.rent_increase.covid_suspension.insufficient_data.body: This check could not be completed because
+  information is missing or unconfirmed.
+rule.vic.rent_increase.covid_suspension.insufficient_data.next_action: Check the information used and ask
+  for help if needed.
+rule.vic.rent_increase.covid_suspension.not_assessed.title: This check was not completed
+rule.vic.rent_increase.covid_suspension.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent_increase.covid_suspension.not_assessed.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.bond.lodgement.scope: Bond lodgement date
+rule.vic.bond.lodgement.breach.title: The bond receipt date needs a closer look
+rule.vic.bond.lodgement.breach.body: The RTBA receipt date is {bond_lodged_date:date}. The deadline worked
+  out for this check is {lodge_by:date}.
+rule.vic.bond.lodgement.breach.next_action: Check the dates on your payment record and RTBA receipt. Ask
+  for the bond record if you do not have it.
+rule.vic.bond.lodgement.compliant.title: No issue found in this check
+rule.vic.bond.lodgement.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.bond.lodgement.compliant.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.lodgement.not_applicable.title: This check does not apply
+rule.vic.bond.lodgement.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.bond.lodgement.not_applicable.next_action: Check the information used and ask for help if needed.
+rule.vic.bond.lodgement.insufficient_data.title: More information is needed
+rule.vic.bond.lodgement.insufficient_data.body: This check could not be completed because information
+  is missing or unconfirmed.
+rule.vic.bond.lodgement.insufficient_data.next_action: Check the information used and ask for help if
+  needed.
+rule.vic.bond.lodgement.not_assessed.title: This check was not completed
+rule.vic.bond.lodgement.not_assessed.body: No assessment was completed for this rule.
+rule.vic.bond.lodgement.not_assessed.next_action: Check the information used and ask for help if needed.
+# D32 (2026-10-21): checks on what the agreement's own terms say. AI-written, human review
+# pending like the rest of this file.
+rule.vic.bond.not_lodged.scope: Where the bond is held
+rule.vic.bond.not_lodged.breach.title: The bond may not be going to the bond authority
+rule.vic.bond.not_lodged.breach.body: The agreement says the bond will not be lodged with the Residential
+  Tenancies Bond Authority (RTBA), or will be kept by the rental provider, agent or another person.
+  A bond is normally lodged with the RTBA.
+rule.vic.bond.not_lodged.breach.next_action: Ask how the bond will be lodged with the RTBA and ask for
+  the RTBA receipt. Check the reference before deciding what to do.
+rule.vic.bond.not_lodged.compliant.title: No issue found in this check
+rule.vic.bond.not_lodged.compliant.body: The agreement says the bond is lodged with the bond authority.
+  This does not cover other terms.
+rule.vic.bond.not_lodged.compliant.next_action: Keep your RTBA receipt when it arrives.
+rule.vic.bond.not_lodged.not_applicable.title: This check does not apply
+rule.vic.bond.not_lodged.not_applicable.body: The agreement does not say where the bond is held.
+rule.vic.bond.not_lodged.not_applicable.next_action: Ask for the RTBA receipt once the bond is paid.
+rule.vic.bond.not_lodged.insufficient_data.title: More information is needed
+rule.vic.bond.not_lodged.insufficient_data.body: This check could not be completed because information
+  is missing or unconfirmed.
+rule.vic.bond.not_lodged.insufficient_data.next_action: Check the information used and ask for help if
+  needed.
+rule.vic.bond.not_lodged.not_assessed.title: This check was not completed
+rule.vic.bond.not_lodged.not_assessed.body: No assessment was completed for this rule.
+rule.vic.bond.not_lodged.not_assessed.next_action: Check the information used and ask for help if needed.
+rule.vic.rent.advance.scope: Rent paid in advance
+rule.vic.rent.advance.breach.title: The rent asked for in advance needs a closer look
+rule.vic.rent.advance.breach.body: The agreement asks for {advance_rent:money} of rent in advance. The
+  limit worked out for this check is {max_advance:money}.
+rule.vic.rent.advance.breach.next_action: Ask the person managing your rental how the amount was worked
+  out before you pay it. Check the reference before deciding what to do.
+rule.vic.rent.advance.compliant.title: No issue found in this check
+rule.vic.rent.advance.compliant.body: No issue was found in this check. This does not cover other terms.
+rule.vic.rent.advance.compliant.next_action: Check the information used and ask for help if needed.
+rule.vic.rent.advance.not_applicable.title: This check does not apply
+rule.vic.rent.advance.not_applicable.body: Based on the information used, this check does not apply.
+rule.vic.rent.advance.not_applicable.next_action: Check the information used and ask for help if needed.
+rule.vic.rent.advance.insufficient_data.title: More information is needed
+rule.vic.rent.advance.insufficient_data.body: This check could not be completed because information is
+  missing or unconfirmed.
+rule.vic.rent.advance.insufficient_data.next_action: Check the information used and ask for help if needed.
+rule.vic.rent.advance.not_assessed.title: This check was not completed
+rule.vic.rent.advance.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent.advance.not_assessed.next_action: Check the information used and ask for help if needed.
+rule.vic.rent_increase.term_frequency.scope: How often the agreement lets rent go up
+rule.vic.rent_increase.term_frequency.breach.title: The rent increase term needs a closer look
+rule.vic.rent_increase.term_frequency.breach.body: The agreement lets the rent go up {increase_interval:text}
+  apart. Rent increases need at least {min_months_between:int} months between them.
+rule.vic.rent_increase.term_frequency.breach.next_action: Ask about this term before you sign, and check
+  any increase notice you get against the reference.
+rule.vic.rent_increase.term_frequency.compliant.title: No issue found in this check
+rule.vic.rent_increase.term_frequency.compliant.body: No issue was found in this check. This does not
+  cover other terms.
+rule.vic.rent_increase.term_frequency.compliant.next_action: Check the information used and ask for help
+  if needed.
+rule.vic.rent_increase.term_frequency.not_applicable.title: This check does not apply
+rule.vic.rent_increase.term_frequency.not_applicable.body: The agreement does not say how often the rent
+  can go up.
+rule.vic.rent_increase.term_frequency.not_applicable.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.term_frequency.insufficient_data.title: More information is needed
+rule.vic.rent_increase.term_frequency.insufficient_data.body: This check could not be completed because
+  information is missing or unconfirmed.
+rule.vic.rent_increase.term_frequency.insufficient_data.next_action: Check the information used and ask
+  for help if needed.
+rule.vic.rent_increase.term_frequency.not_assessed.title: This check was not completed
+rule.vic.rent_increase.term_frequency.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent_increase.term_frequency.not_assessed.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.term_notice.v5.disclosure: Changes to a social housing rental rebate are not
+  rent increases (section 44(4B)). This check looks only at the notice the agreement promises.
+rule.vic.rent_increase.term_notice.scope: Notice of a rent increase promised by the agreement
+rule.vic.rent_increase.term_notice.breach.title: The rent increase notice term needs a closer look
+rule.vic.rent_increase.term_notice.breach.body: The agreement promises {increase_notice:text} notice of
+  a rent increase. A rent increase needs at least {min_notice_days:int} days' notice.
+rule.vic.rent_increase.term_notice.breach.next_action: Ask about this term before you sign, and check any
+  increase notice you get against the reference.
+rule.vic.rent_increase.term_notice.compliant.title: No issue found in this check
+rule.vic.rent_increase.term_notice.compliant.body: No issue was found in this check. This does not cover
+  other terms.
+rule.vic.rent_increase.term_notice.compliant.next_action: Check the information used and ask for help if
+  needed.
+rule.vic.rent_increase.term_notice.not_applicable.title: This check does not apply
+rule.vic.rent_increase.term_notice.not_applicable.body: The agreement does not say how much notice of a
+  rent increase will be given.
+rule.vic.rent_increase.term_notice.not_applicable.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.term_notice.insufficient_data.title: More information is needed
+rule.vic.rent_increase.term_notice.insufficient_data.body: This check could not be completed because
+  information is missing or unconfirmed.
+rule.vic.rent_increase.term_notice.insufficient_data.next_action: Check the information used and ask for
+  help if needed.
+rule.vic.rent_increase.term_notice.not_assessed.title: This check was not completed
+rule.vic.rent_increase.term_notice.not_assessed.body: No assessment was completed for this rule.
+rule.vic.rent_increase.term_notice.not_assessed.next_action: Check the information used and ask for help
+  if needed.
+clause.bond.review.title: A bond clause worth asking about
+clause.bond.review.body: This clause discusses the bond. Ask how it will be paid, held or returned.
+clause.bond.review.next_action: Ask what this term means in practice and whether it is required.
+clause.rent_increase.review.title: A rent increase clause worth asking about
+clause.rent_increase.review.body: This clause discusses a rent increase. Ask about the notice and timing.
+clause.rent_increase.review.next_action: Ask what this term means in practice and whether it is required.
+clause.repairs.review.title: A repairs clause worth asking about
+clause.repairs.review.body: This clause discusses repairs. Ask who arranges and pays for them.
+clause.repairs.review.next_action: Ask what this term means in practice and whether it is required.
+clause.entry.review.title: An entry clause worth asking about
+clause.entry.review.body: This clause discusses access to the property. Ask when entry may happen and
+  what notice is given.
+clause.entry.review.next_action: Ask what this term means in practice and whether it is required.
+clause.fees.review.title: A fee worth asking about
+clause.fees.review.body: This clause mentions a charge other than rent or bond.
+clause.fees.review.next_action: Ask what this term means in practice and whether it is required.
+clause.break_lease.review.title: An ending-the-agreement clause worth asking about
+clause.break_lease.review.body: This clause discusses ending the agreement. Ask about notice, costs and
+  options.
+clause.break_lease.review.next_action: Ask what this term means in practice and whether it is required.
+clause.other.review.title: A clause worth asking about
+clause.other.review.body: This clause was flagged for a question. The label is not a finding of a breach.
+clause.other.review.next_action: Ask what this term means in practice and whether it is required.
+# Concern codes (contract 1.4.0): why a clause is worth asking about. The classifier names the
+# concern; nothing here says whether the term is allowed. AI-written 2026-10-20, human review
+# pending like the rest of this file.
+clause.concern.advance_rent.review.title: A large payment due before you move in
+clause.concern.advance_rent.review.body: This clause asks for more than one rent payment, or another
+  large sum, before or at the start of the tenancy.
+clause.concern.advance_rent.review.next_action: Ask how much is due up front and why, and check it with
+  a tenancy service before you pay.
+clause.concern.extra_security.review.title: A deposit on top of the bond
+clause.concern.extra_security.review.body: This clause asks for a deposit or security amount in addition
+  to the bond.
+clause.concern.extra_security.review.next_action: Ask whether this amount is lodged with the bond authority
+  and when it is returned.
+clause.concern.bond_non_refundable.review.title: Part of the bond may not come back
+clause.concern.bond_non_refundable.review.body: This clause says some or all of the bond is kept, whatever
+  the condition of the property at the end.
+clause.concern.bond_non_refundable.review.next_action: Ask why any of the bond would be kept, and check
+  how bond claims work with a tenancy service.
+clause.concern.bond_holdback.review.title: Bond deductions decided in advance
+clause.concern.bond_holdback.review.body: This clause lets money be taken from the bond by default or
+  at the rental provider's choice.
+clause.concern.bond_holdback.review.next_action: Ask how a deduction would be decided and how you could
+  dispute it.
+clause.concern.payment_method_fee.review.title: A fee or limit on how you pay rent
+clause.concern.payment_method_fee.review.body: This clause charges a fee to pay rent, or allows only one
+  way of paying.
+clause.concern.payment_method_fee.review.next_action: Ask whether a free way to pay the rent is available.
+clause.concern.late_fee_penalty.review.title: A penalty for paying late
+clause.concern.late_fee_penalty.review.body: This clause adds a fee, interest or other penalty when rent
+  or another amount is late.
+clause.concern.late_fee_penalty.review.next_action: Ask how the amount is worked out and when it would
+  apply.
+clause.concern.tribunal_costs.review.title: You may pay the rental provider's legal costs
+clause.concern.tribunal_costs.review.body: This clause makes you pay legal, tribunal or debt collection
+  costs of the rental provider.
+clause.concern.tribunal_costs.review.next_action: Ask when these costs would apply, and check it with a
+  tenancy service.
+clause.concern.compulsory_insurance.review.title: Insurance you must take out
+clause.concern.compulsory_insurance.review.body: This clause requires you to buy insurance, such as contents
+  or liability cover.
+clause.concern.compulsory_insurance.review.next_action: Ask whether the insurance is required or only
+  recommended, and what it must cover.
+clause.concern.exit_cleaning.review.title: Professional cleaning required when you leave
+clause.concern.exit_cleaning.review.body: This clause requires professional cleaning, carpet cleaning or
+  pest treatment at the end of the tenancy.
+clause.concern.exit_cleaning.review.next_action: Ask whether leaving the property reasonably clean would
+  be enough.
+clause.concern.wear_charge.review.title: Charges for normal wear and tear
+clause.concern.wear_charge.review.body: This clause makes you pay for the ordinary ageing or wear of the
+  property.
+clause.concern.wear_charge.review.next_action: Ask how wear and tear is told apart from damage, and keep
+  a record of the condition when you move in.
+clause.concern.utility_charge.review.title: Costs that usually sit with the rental provider
+clause.concern.utility_charge.review.body: This clause passes on costs such as rates, the owner's
+  insurance, call-out fees or services not metered to you.
+clause.concern.utility_charge.review.next_action: Ask which costs you would pay and how they are worked
+  out.
+clause.concern.pet_deposit.review.title: An extra payment for a pet
+clause.concern.pet_deposit.review.body: This clause asks for a deposit or fee because you keep a pet.
+clause.concern.pet_deposit.review.next_action: Ask what the payment is for and whether it is returned.
+clause.concern.repair_shift.review.title: Repairs or upkeep moved onto you
+clause.concern.repair_shift.review.body: This clause makes you responsible for repairs, maintenance or
+  safety work that the rental provider would usually arrange.
+clause.concern.repair_shift.review.next_action: Ask who arranges and pays for repairs, including urgent
+  ones.
+clause.concern.entry_without_notice.review.title: Entry with little or no notice
+clause.concern.entry_without_notice.review.body: This clause allows the rental provider or agent to enter
+  at any time, with short notice or without a stated reason.
+clause.concern.entry_without_notice.review.next_action: Ask how much written notice you will get before
+  anyone enters, and check it with a tenancy service.
+clause.concern.inspection_frequency.review.title: Frequent inspections
+clause.concern.inspection_frequency.review.body: This clause allows inspections more often than is usual.
+clause.concern.inspection_frequency.review.next_action: Ask how often inspections will happen and how
+  you will be told.
+clause.concern.surveillance_privacy.review.title: Cameras or monitoring
+clause.concern.surveillance_privacy.review.body: This clause allows cameras, monitoring or other limits on
+  your privacy at home.
+clause.concern.surveillance_privacy.review.next_action: Ask where any cameras are and what they record.
+clause.concern.lockout.review.title: You could be locked out or removed
+clause.concern.lockout.review.body: This clause lets the locks be changed, your belongings be removed or
+  you be put out of the property without a tribunal order.
+clause.concern.lockout.review.next_action: Get advice from a tenancy service before you sign.
+clause.concern.rights_waiver.review.title: You are asked to give up a right
+clause.concern.rights_waiver.review.body: This clause asks you to give up a right, such as going to VCAT,
+  complaining to Consumer Affairs Victoria or joining a claim.
+clause.concern.rights_waiver.review.next_action: Get advice from a tenancy service before you sign.
+clause.concern.termination_restriction.review.title: Limits on ending the agreement
+clause.concern.termination_restriction.review.body: This clause stops you ending the agreement, or adds
+  costs or conditions if you do.
+clause.concern.termination_restriction.review.next_action: Ask how you could end the agreement and what
+  it would cost.
+clause.concern.rent_increase_term.review.title: Rent increases set in the agreement
+clause.concern.rent_increase_term.review.body: This clause sets when or by how much the rent can go up, or
+  how much notice you get.
+clause.concern.rent_increase_term.review.next_action: Ask how often the rent can rise and how much notice
+  you will get, and check it with a tenancy service.
+clause.concern.governing_law.review.title: Another place's law or forum
+clause.concern.governing_law.review.body: This clause says the law, court or dispute process of another
+  state or country applies.
+clause.concern.governing_law.review.next_action: Ask why, and where a dispute would be heard.
+clause.concern.pet_refusal.review.title: Pets refused
+clause.concern.pet_refusal.review.body: This clause refuses pets outright or without considering a request.
+clause.concern.pet_refusal.review.next_action: Ask how a request to keep a pet would be considered.
+clause.concern.occupant_restriction.review.title: Limits on guests or daily life
+clause.concern.occupant_restriction.review.body: This clause limits guests, visitors, children, curfews or
+  time away from home.
+clause.concern.occupant_restriction.review.next_action: Ask how the rule would apply to you in practice.
+clause.concern.discrimination.review.title: A term about who you are
+clause.concern.discrimination.review.body: This clause treats people differently because of who they are,
+  for example children, disability or family.
+clause.concern.discrimination.review.next_action: Get advice from a tenancy service before you sign.

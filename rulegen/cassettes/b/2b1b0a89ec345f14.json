@@ -1,0 +1,66 @@
+{
+ "key": "2b1b0a89ec345f1440510b24250d313a86e8a4280f72ab1e762c552a109be840",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent.advance@2011-09-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "advance_months",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "weekly_advance_weeks",
+     "quote": null,
+     "unit": "weeks",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent.advance",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@2011-09-01",
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   [
+    "rta1997vic s31 v057",
+    "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3"
+   ],
+   [
+    "rta1997vic s33 v057",
+    "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   ],
+   [
+    "rta1997vic s40 v057",
+    "5dced285e5c1ca5f6ef973da1a19b0f029f0c10477abe82ddd403b64238a5d44"
+   ],
+   [
+    "rta1997vic s41 v057",
+    "b41c1eef1d65293bd07c5243ccfd113cf9e9892d0bfd9ad00a81979535227a6d"
+   ]
+  ]
+ },
+ "spans": []
+}

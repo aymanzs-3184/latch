@@ -1,0 +1,120 @@
+{
+ "key": "708cb05ec120460e159a5e41380168dea4661186e9a964a609def1195a9b3fae",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent.advance@2011-01-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "advance_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "A landlord must not require a tenant to pay rent under a tenancy agreement more than 1 month in advance.",
+      "version_label": "055"
+     },
+     "unit": "months",
+     "value": "1"
+    },
+    {
+     "defined_by_reference": null,
+     "name": "weekly_advance_weeks",
+     "quote": null,
+     "unit": "weeks",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "Subsection (1) does not apply if the amount of rent payable for each week under the tenancy agreement exceeds-\n(a) $350; or",
+      "version_label": "055"
+     },
+     "unit": "AUD_per_week",
+     "value": "350.00"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent.advance",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "40",
+     "text": "(b) if a greater amount is prescribed for the purposes of section 31, that greater amount.",
+     "version_label": "055"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 155,
+    "label": "rta1997vic s40 v055",
+    "param": "advance_months",
+    "start": 51,
+    "status": "exact"
+   },
+   {
+    "end": 301,
+    "label": "rta1997vic s40 v055",
+    "param": "rent_threshold",
+    "start": 178,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@2011-01-01",
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   [
+    "rta1997vic s31 v055",
+    "be2aa0ca04d013a597a8813f0b6ead49fccc0c1bd578404557a3bd00c1fa214c"
+   ],
+   [
+    "rta1997vic s33 v055",
+    "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   ],
+   [
+    "rta1997vic s40 v055",
+    "21a0107456d530fe69b2a2a2e0f7b83cafdbbdbee69b9c93ec251cc11454ad36"
+   ],
+   [
+    "rta1997vic s41 v055",
+    "47b5d8f2c29dcdb525f131130a3ebe493d12b978b1c71e97058d10828b22bf26"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 1618,
+   "extraction_class": "advance_months",
+   "extraction_text": "A landlord must not require a tenant to pay rent under a tenancy agreement more than 1 month in advance.",
+   "start": 1514,
+   "value": "1"
+  },
+  {
+   "end": 1764,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "Subsection (1) does not apply if the amount of rent payable for each week under the tenancy agreement exceeds-\n(a) $350; or",
+   "start": 1641,
+   "value": "350.00"
+  },
+  {
+   "end": 1855,
+   "extraction_class": "structural_change",
+   "extraction_text": "(b) if a greater amount is prescribed for the purposes of section 31, that greater amount.",
+   "start": 1765,
+   "value": ""
+  }
+ ]
+}

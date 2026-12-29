@@ -1,0 +1,10 @@
+{
+ "hypothesis": "Rent cannot be increased more than once every 12 months.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+ "probabilities": {
+  "contradiction": 0.00104,
+  "entailment": 0.993053,
+  "neutral": 0.005908
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0000",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0001",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0002",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0003",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0004",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "concern": "none",
+   "id": "c0005",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "concern": "none",
+   "id": "c0006",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "concern": "none",
+   "id": "c0007",
+   "risk": "ok"
+  }
+ ]
+}

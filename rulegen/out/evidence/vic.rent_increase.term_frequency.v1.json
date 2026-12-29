@@ -1,0 +1,475 @@
+{
+ "act_version": 55,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "055",
+  "version_no": 55
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "not_applicable",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "not_applicable"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v055",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V3",
+   "detail": "6 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 6 (gpt-5)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2011-01-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2011-09-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'Rent cannot be increased more than once every 6 months.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V9",
+   "detail": "first version",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "not_applicable",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_frequency: 5 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_frequency: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.term_frequency: 33 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v1 min_months_between 6->7 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v1 effective_to 2011-09-01->2011-09-02 caught by V8, V1",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2011-01-01",
+ "effective_to": "2011-09-01",
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=claude-cli:claude-opus-5-5",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "055",
+    "version_no": 55
+   },
+   "dates": [
+    "2011-01-01",
+    "2011-06-01",
+    "2011-06-08"
+   ],
+   "end": "2011-09-01",
+   "interval_id": "vic.rent_increase.term_frequency@2011-01-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2011-01-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "055",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "055",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "The value comes from s44(4A), which applies to tenancy agreements generally. s44(4) is a separate limit: under a fixed term agreement, rent cannot go up before the term ends unless the agreement allows it. I treated that as its own rule, not part of this rule's shape, so structural_change is false. A reviewer may want to check whether it should be modelled alongside this rule. The section also includes a 60-day notice requirement (s44(1)) and makes any increase that breaks s44 invalid (s44(5)); neither changes this slot.; s44(4A) applies to all tenancy agreements without conditions. s44(4) is a separate limit for fixed term agreements: no increase before the term ends unless the agreement provides for one. It does not change the minimum interval, so structural_change is false, but a reviewer may want to check whether another rule covers it. s44(5) makes a rent increase that breaks this section invalid.; The value comes from s44(4A). s44(4) adds a separate limit for fixed term agreements: no increase before the term ends unless the agreement provides for one. That limit does not change the 6-month interval test, so it is not flagged as a structural change, but a reviewer may want to model it as its own rule. s44(5) says an increase that breaks this section is invalid. s45 is about tenant complaints to the Director and has nothing to do with this rule.",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/34A": "additional bond on a 5+ year standard-form fixed term; about bond, not how often rent rises",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": []
+ },
+ "route_a": {
+  "agreement": {
+   "min_months_between": 3
+  },
+  "model": "claude-cli:claude-opus-5-5",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2011-01-01/2011-09-01",
+    "notes": "The value comes from s44(4A), which applies to tenancy agreements generally. s44(4) is a separate limit: under a fixed term agreement, rent cannot go up before the term ends unless the agreement allows it. I treated that as its own rule, not part of this rule's shape, so structural_change is false. A reviewer may want to check whether it should be modelled alongside this rule. The section also includes a 60-day notice requirement (s44(1)) and makes any increase that breaks s44 invalid (s44(5)); neither changes this slot.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2011-01-01/2011-09-01",
+    "notes": "s44(4A) applies to all tenancy agreements without conditions. s44(4) is a separate limit for fixed term agreements: no increase before the term ends unless the agreement provides for one. It does not change the minimum interval, so structural_change is false, but a reviewer may want to check whether another rule covers it. s44(5) makes a rent increase that breaks this section invalid.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2011-01-01/2011-09-01",
+    "notes": "The value comes from s44(4A). s44(4) adds a separate limit for fixed term agreements: no increase before the term ends unless the agreement provides for one. That limit does not change the 6-month interval test, so it is not flagged as a structural change, but a reviewer may want to model it as its own rule. s44(5) says an increase that breaks this section is invalid. s45 is about tenant complaints to the Director and has nothing to do with this rule.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   }
+  ]
+ },
+ "route_b": {
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.term_frequency@2011-01-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+      "version_label": "055"
+     },
+     "unit": "months",
+     "value": "6"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [],
+ "rule_id": "vic.rent_increase.term_frequency",
+ "structural_change": false,
+ "structural_quotes": [],
+ "values": {
+  "min_months_between": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v055",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V3",
+     "detail": "6 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 6 (gpt-5)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2011-01-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2011-09-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'Rent cannot be increased more than once every 6 months.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V9",
+     "detail": "first version",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "not_applicable",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_frequency: 5 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_frequency: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.term_frequency: 33 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v1 min_months_between 6->7 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v1 effective_to 2011-09-01->2011-09-02 caught by V8, V1",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+    "version_label": "055"
+   },
+   "status": "machine_verified",
+   "unit": "months",
+   "value": "6"
+  }
+ },
+ "version": 1
+}

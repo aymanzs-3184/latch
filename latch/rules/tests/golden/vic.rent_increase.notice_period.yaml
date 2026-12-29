@@ -1,0 +1,48 @@
+# Engine-mechanics cases for vic.rent_increase.notice_period, run against tests/fixtures/pack/.
+# Test pack: v1 [2021-03-29, 2025-11-25) needs 60 days; v2 from 2025-11-25 needs 90 days.
+# Anchor = notice_date (the day the notice was served picks the version).
+
+- name: v1_exactly_60_days
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-01-10, increase_effective_date: 2025-03-11 }
+  expect: { outcome: compliant, rule_version: 1, computed: { notice_days: "60.00" } }
+
+- name: v1_59_days
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-01-10, increase_effective_date: 2025-03-10 }
+  expect: { outcome: breach, rule_version: 1, params: { notice_days: "59.00", min_notice_days: "60.00" } }
+
+- name: first_day_of_v1
+  timeline: { agreement_date: 2021-01-01, assessment_date: 2026-09-28, notice_date: 2021-03-29, increase_effective_date: 2021-05-28 }
+  expect: { outcome: compliant, rule_version: 1, computed: { notice_days: "60.00" } }
+
+- name: day_before_v1
+  timeline: { agreement_date: 2021-01-01, assessment_date: 2026-09-28, notice_date: 2021-03-28, increase_effective_date: 2021-12-01 }
+  expect: { outcome: not_assessed, reason_code: no_version_in_force }
+
+- name: last_day_of_v1_uses_60
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-11-24, increase_effective_date: 2026-01-23 }
+  expect: { outcome: compliant, rule_version: 1, computed: { notice_days: "60.00" } }
+
+- name: first_day_of_v2_uses_90
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-11-25, increase_effective_date: 2026-01-24 }
+  expect: { outcome: breach, rule_version: 2, params: { notice_days: "60.00", min_notice_days: "90.00" } }
+
+- name: v2_exactly_90_days
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-11-25, increase_effective_date: 2026-02-23 }
+  expect: { outcome: compliant, rule_version: 2, computed: { notice_days: "90.00" } }
+
+- name: v2_89_days
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-11-25, increase_effective_date: 2026-02-22 }
+  expect: { outcome: breach, rule_version: 2 }
+
+- name: no_notice_date
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: insufficient_data, reason_code: "missing_anchor:notice_date" }
+
+- name: missing_increase_effective_date
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-01-10 }
+  expect: { outcome: insufficient_data, reason_code: "missing_input:increase_effective_date" }
+
+- name: production_mode_disabled
+  mode: production
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28, notice_date: 2025-01-10, increase_effective_date: 2025-01-11 }
+  expect: { outcome: not_assessed, reason_code: disabled, flagged: false }

@@ -1,0 +1,39 @@
+# rulegen/prompts/route_b_examples.yaml — route B's few-shot examples (route_b_v1).
+#
+# IMMUTABLE once used: hashed into every route B cassette key together with route_b_v1.md.
+#
+# Every example is written against a FICTIONAL instrument (the "Lodging Houses Act 2001") with
+# deliberately different numbers from the real law, so no example can hand the model the answer
+# for a real provision. They teach the output shape: exact spans, plain-digit values, no
+# extraction when the number is "prescribed" elsewhere, and a structural_change span.
+examples:
+  - text: |
+      [lha2001 s12 v004]
+      Maximum deposit
+      (1) A keeper must not require a deposit exceeding the amount of rent payable for 3 weeks.
+      (2) Subsection (1) does not apply if the rent payable for one week exceeds $640.
+    extractions:
+      - class: cap_weeks
+        text: "the amount of rent payable for 3 weeks"
+        value: "3"
+      - class: rent_threshold
+        text: "the rent payable for one week exceeds $640"
+        value: "640.00"
+  - text: |
+      [lha2001 s20 v004]
+      Notice of increase
+      (1) A keeper must give a lodger at least forty-five days notice of an increase in charges.
+      (2) A notice under subsection (1) must be in the prescribed form.
+    extractions:
+      - class: min_notice_days
+        text: "at least forty-five days notice"
+        value: "45"
+  - text: |
+      [lha2001 s31 v005]
+      Payment of deposits
+      (1) A keeper must pay a deposit to the Registrar within the prescribed period.
+      (2) A keeper who is a body corporate may pay the deposit within 20 business days.
+    extractions:
+      - class: structural_change
+        text: "A keeper who is a body corporate may pay the deposit within 20 business days."
+        value: ""

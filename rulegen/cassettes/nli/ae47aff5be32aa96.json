@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond must be paid to the Authority within 10 business days.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "within 10 business days after the bond is received",
+ "probabilities": {
+  "contradiction": 0.004407,
+  "entailment": 0.025403,
+  "neutral": 0.97019
+ }
+}

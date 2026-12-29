@@ -1,0 +1,97 @@
+{
+ "key": "563e5a4aae7dd3bdb56877acdbbba61dde32e1c58e3bbd611a35a3ff0f95841f",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_notice@2025-11-25",
+   "notes": "min_notice_days: span did not align exactly; value discarded; min_notice_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 90 days notice",
+      "version_label": "111"
+     },
+     "unit": "days",
+     "value": "90"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_notice_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_notice_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 113,
+    "label": "rta1997vic s44 v111",
+    "param": "min_notice_days",
+    "start": 90,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2025-11-25",
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   [
+    "rta1997vic s44 v111",
+    "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85"
+   ],
+   [
+    "rta1997vic s45 v111",
+    "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1"
+   ],
+   [
+    "rtr2021vic s21 v005",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 113,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "at least 90 days notice",
+   "start": 90,
+   "value": "90"
+  },
+  {
+   "end": null,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "at least 60 days before the rent increase is to take effect",
+   "start": null,
+   "value": "60"
+  },
+  {
+   "end": null,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "at least 60 days' notice",
+   "start": null,
+   "value": "60"
+  }
+ ]
+}

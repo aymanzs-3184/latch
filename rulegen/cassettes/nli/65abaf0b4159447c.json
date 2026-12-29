@@ -1,0 +1,10 @@
+{
+ "hypothesis": "A renter cannot be asked to pay rent more than 1 month in advance.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) A landlord must not require a tenant to pay rent under a tenancy agreement more than 1 month in advance.",
+ "probabilities": {
+  "contradiction": 0.000246,
+  "entailment": 0.995304,
+  "neutral": 0.00445
+ }
+}

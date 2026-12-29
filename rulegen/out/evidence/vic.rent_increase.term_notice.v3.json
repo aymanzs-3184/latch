@@ -1,0 +1,656 @@
+{
+ "act_version": 86,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "086",
+  "version_no": 86
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "failed",
+  "V6": "not_applicable",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v086",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V3",
+   "detail": "60 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V5",
+   "detail": "route A read '60'; route B returned no grounded value",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "failed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v086 body found in an independent raw-XML read of the authorised DOCX (v086.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2019-06-19 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2020-03-29 stated in rta1997vic s535 v092: '29 March 2020'",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v086 commenced 2019-06-19",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=0.90 for 'Notice of a rent increase must be given at least 60 days before it takes effect.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (60)",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_notice: 5 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_notice: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.term_notice: 33 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v3 min_notice_days 60->61 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v3 effective_from 2019-06-19->2019-06-20 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v3 effective_to 2020-03-29->2020-03-30 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2019-06-19",
+ "effective_to": "2020-03-29",
+ "enabled": false,
+ "enabled_blocked_by": [
+  "min_notice_days: V5:failed"
+ ],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=claude-cli:claude-opus-5-5",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "086",
+    "version_no": 86
+   },
+   "dates": [
+    "2019-06-19",
+    "2019-07-01",
+    "2019-07-02",
+    "2019-09-11",
+    "2019-12-04",
+    "2020-03-02",
+    "2020-04-06",
+    "2020-04-25",
+    "2020-07-01",
+    "2020-08-31",
+    "2020-09-23",
+    "2021-03-10",
+    "2021-03-28"
+   ],
+   "end": "2020-03-29",
+   "interval_id": "vic.rent_increase.term_notice@2019-06-19",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2019-06-19",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "3bcdcebeb8bf1d9a46c7471c2d2c848c070ef574112806d7f82e7c8396d3844d",
+     "version_label": "086",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "086",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2019vic",
+     "section_id": "11",
+     "text_sha": "b45f4b0ada15d0ab60f02aca67f6e0f8e27d8f5bbc60873a4185bb46b04b05c2",
+     "version_label": "002",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "This version of the Act uses the words \"landlord\" and \"tenant\", not \"rental provider\" and \"renter\". Section 44 also has other requirements beyond the number of days. The notice must be \"in the prescribed form\": regulations s11 says this is Form 3 in Schedule 1. A notice may provide for only one rent increase (s44(2)). It must also say the tenant can ask the Director to investigate within 30 days (s44(3)). Rent must not go up during a fixed term unless the agreement allows it (s44(4)). Increases must be at least 12 months apart (s44(4A)). An increase that breaks this section is invalid (s44(5)). I have not marked any of these as a structural change, on the assumption that the rule pack covers them under separate rules. If this rule is supposed to cover them, a reviewer should check whether its shape still fits.; The text in this version says \"landlord\" and \"tenant\", not \"rental provider\" and \"renter\". The meaning is the same. s44(1) also says the notice must be \"in the prescribed form\". rtr2019vic s11 names that form as Form 3 in Schedule 1. That is a form requirement, not a number, so it does not affect the slot. s44 also contains other limits that may be modelled as separate rules: one increase per notice (s44(2)); no increase during a fixed term unless the agreement allows it (s44(4)); increases no more often than every 12 months (s44(4A)); and an increase that breaks the section is invalid (s44(5)). These were not treated as structural changes to the notice-period rule. A reviewer should confirm they are covered somewhere else. The text measures notice relative to the notice of a \"proposed rent increase\"; it does not say \"before a rent increase takes effect\" word for word.; The 60-day minimum is printed directly in s44(1), so no other instrument is needed for the number. The section uses the older wording 'landlord' and 'tenant' rather than 'rental provider' and 'renter'. I set structural_change to true because s44 adds conditions that the one-line rule description doesn't cover. The notice must be in the prescribed form: s44(1), and rtr2019vic s11 names it as Form 3 in Schedule 1. Each notice may provide for only one increase (s44(2)). The notice must include a statement about the renter's right to apply to the Director within 30 days (s44(3)). The rent can't be increased during a fixed term unless the agreement allows it (s44(4)). Increases must be at least 12 months apart (s44(4A)). An increase that breaks any of these is invalid (s44(5)). The fixed-term and 12-month limits may already be handled by other rules; a reviewer should confirm. s45 is about the renter's right to complain and doesn't change the notice period.",
+ "resolutions": {
+  "displaced_periods": [
+   {
+    "by": "rta1997vic s539",
+    "from": "2020-03-29",
+    "grounding": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "535",
+      "text": "This Part has effect and is taken always to have had effect on and after 29 March 2020.",
+      "version_label": "092"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "615",
+      "text": "This Part is repealed on- (a) 28 March 2021",
+      "version_label": "096"
+     }
+    ],
+    "principle": "lex specialis and lex posterior: s 539 is the special, later and temporary provision on rent increases for tenancy agreements and, while Part 16 operated, it governs instead of s 44's notice and frequency tests (every increase, and every s 44(1) notice, was prohibited). Its start is the retrospective date s 535 states; IOLA s 14(2) keeps a liability incurred in the window after the repeal.",
+    "reason": "For a notice dated 29 March 2020 to 27 March 2021 the s 44 test this rule applies was not the operative law, so the rule has no version in force and the engine answers not_assessed / no_version_in_force rather than a \"compliant\" the law did not support. The s 539 prohibition that did apply is its own rule, vic.rent_increase.covid_suspension (below).",
+    "to": "2021-03-28"
+   }
+  ],
+  "neighbours_acknowledged": {
+   "rta1997vic/265": "notice to vacate while an excessive-rent order is in force; termination, not a rent-increase notice",
+   "rta1997vic/275": "rooming houses: rent owed on leaving without notice; other tenancy type, termination",
+   "rta1997vic/287": "rooming houses: no re-renting after a notice; other tenancy type",
+   "rta1997vic/298": "caravan parks: rent owed on leaving without notice; other tenancy type",
+   "rta1997vic/313": "caravan parks: no re-hiring after a notice; other tenancy type",
+   "rta1997vic/34A": "120 days' notice to require additional bond on a 5+ year fixed term; a bond notice, not a rent-increase notice",
+   "rta1997vic/425": "notice to the Authority of an assignment or transfer; not a rent-increase notice",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)",
+   "rta1997vic/78": "rental provider's repair notice for damage; not a rent-increase notice",
+   "rta1997vic/91ZZU": "renter's challenge to a notice to vacate on family or personal violence grounds; not a rent-increase notice",
+   "rtr2008vic/13": "form of tenant's statement of rights (s 336(3)(c)), possession for arrears",
+   "rtr2008vic/18": "form of notice to vacate (s 319(a)) after renumbering; termination, not rent increase",
+   "rtr2008vic/23": "form of tenant's statement of rights (s 336(3)(c)) after renumbering; possession for arrears",
+   "rtr2008vic/9": "form of notice to vacate (s 319(a)); termination, not rent increase",
+   "rtr2019vic/28": "form of notice to vacate (s 319(a)); termination, not rent increase",
+   "rtr2019vic/33": "form of tenant's statement of rights (s 336(3)(c)); possession for arrears"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "days notice in the prescribed form of a proposed rent increase",
+    "principle": "IOLA s 35(a); IOLA s 44(1)-(2) (reckoning the period)",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(1) is this rule: the minimum number of days' notice, which the rule tests. The words \"in the prescribed form\" add a separate formal requirement (next resolution); they do not change the number of days.",
+    "section_id": "44",
+    "treatment": "modelled"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "may only provide for one rent increase",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(2): one increase per notice; a different requirement from the length of notice.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "The notice of a proposed rent increase must include",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(3): what the notice must contain (amount, method, the s 45 statement); not the period.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "must not increase the rent before the term ends unless the agreement",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(4): limits on increases during a fixed term (the agreement must provide for them, and from 2021 state the amount or method). A distinct restriction, not assessed by this rule.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "at intervals of less than",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(4A): how often rent may rise; modelled separately as vic.rent_increase.frequency.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "A rent increase in contravention of this section is invalid",
+    "principle": "Project Blue Sky; s 27 (a term inconsistent with the Act has no effect)",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(5) is the consequence of a breach (the increase is invalid), not a further condition on it. The rule reports that the lease term falls short of s 44; it does not need to say what follows.",
+    "section_id": "44",
+    "treatment": "modelled"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "min_notice_days": 3
+  },
+  "model": "claude-cli:claude-opus-5-5",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2019-06-19/2021-03-29",
+    "notes": "This version of the Act uses the words \"landlord\" and \"tenant\", not \"rental provider\" and \"renter\". Section 44 also has other requirements beyond the number of days. The notice must be \"in the prescribed form\": regulations s11 says this is Form 3 in Schedule 1. A notice may provide for only one rent increase (s44(2)). It must also say the tenant can ask the Director to investigate within 30 days (s44(3)). Rent must not go up during a fixed term unless the agreement allows it (s44(4)). Increases must be at least 12 months apart (s44(4A)). An increase that breaks this section is invalid (s44(5)). I have not marked any of these as a structural change, on the assumption that the rule pack covers them under separate rules. If this rule is supposed to cover them, a reviewer should check whether its shape still fits.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "086"
+      },
+      "unit": "days",
+      "value": "60"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2019-06-19 to 2021-03-29",
+    "notes": "The text in this version says \"landlord\" and \"tenant\", not \"rental provider\" and \"renter\". The meaning is the same. s44(1) also says the notice must be \"in the prescribed form\". rtr2019vic s11 names that form as Form 3 in Schedule 1. That is a form requirement, not a number, so it does not affect the slot. s44 also contains other limits that may be modelled as separate rules: one increase per notice (s44(2)); no increase during a fixed term unless the agreement allows it (s44(4)); increases no more often than every 12 months (s44(4A)); and an increase that breaks the section is invalid (s44(5)). These were not treated as structural changes to the notice-period rule. A reviewer should confirm they are covered somewhere else. The text measures notice relative to the notice of a \"proposed rent increase\"; it does not say \"before a rent increase takes effect\" word for word.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "086"
+      },
+      "unit": "days",
+      "value": "60"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2019-06-19/2021-03-29",
+    "notes": "The 60-day minimum is printed directly in s44(1), so no other instrument is needed for the number. The section uses the older wording 'landlord' and 'tenant' rather than 'rental provider' and 'renter'. I set structural_change to true because s44 adds conditions that the one-line rule description doesn't cover. The notice must be in the prescribed form: s44(1), and rtr2019vic s11 names it as Form 3 in Schedule 1. Each notice may provide for only one increase (s44(2)). The notice must include a statement about the renter's right to apply to the Director within 30 days (s44(3)). The rent can't be increased during a fixed term unless the agreement allows it (s44(4)). Increases must be at least 12 months apart (s44(4A)). An increase that breaks any of these is invalid (s44(5)). The fixed-term and 12-month limits may already be handled by other rules; a reviewer should confirm. s45 is about the renter's right to complain and doesn't change the notice period.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "086"
+      },
+      "unit": "days",
+      "value": "60"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice in the prescribed form of a proposed rent increase",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "The notice of a proposed rent increase must include a statement informing the tenant of the tenant's right under section 45 to apply within 30 days after the notice is given to the Director to investigate and report on the proposed rent.",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A rent increase in contravention of this section is invalid.",
+      "version_label": "086"
+     }
+    ]
+   }
+  ]
+ },
+ "route_b": {
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.term_notice@2019-06-19",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": null,
+     "unit": "days",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [],
+ "rule_id": "vic.rent_increase.term_notice",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "at least 60 days notice in the prescribed form of a proposed rent increase",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "The notice of a proposed rent increase must include a statement informing the tenant of the tenant's right under section 45 to apply within 30 days after the notice is given to the Director to investigate and report on the proposed rent.",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A rent increase in contravention of this section is invalid.",
+   "version_label": "086"
+  }
+ ],
+ "values": {
+  "min_notice_days": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v086",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V3",
+     "detail": "60 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V5",
+     "detail": "route A read '60'; route B returned no grounded value",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "failed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v086 body found in an independent raw-XML read of the authorised DOCX (v086.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2019-06-19 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2020-03-29 stated in rta1997vic s535 v092: '29 March 2020'",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v086 commenced 2019-06-19",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=0.90 for 'Notice of a rent increase must be given at least 60 days before it takes effect.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (60)",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_notice: 5 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_notice: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.term_notice: 33 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v3 min_notice_days 60->61 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v3 effective_from 2019-06-19->2019-06-20 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v3 effective_to 2020-03-29->2020-03-30 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+    "version_label": "086"
+   },
+   "status": "PENDING_LEGAL_REVIEW",
+   "unit": "days",
+   "value": "60"
+  }
+ },
+ "version": 3
+}

@@ -1,0 +1,64 @@
+{
+ "key": "1e54cf8bce77db300a65ebb1d755e66d13dbbdf6d44e725a9fd9a224fadbcc44",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_notice@2012-01-01",
+   "notes": "min_notice_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": null,
+     "unit": "days",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_notice_days",
+    "start": -1,
+    "status": "misaligned"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2012-01-01",
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   [
+    "rta1997vic s44 v061",
+    "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   ],
+   [
+    "rta1997vic s45 v061",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ],
+   [
+    "rtr2008vic s30 v006",
+    "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": null,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "at least 60 days before the date on which the rent increase is to take effect",
+   "start": null,
+   "value": "60"
+  }
+ ]
+}

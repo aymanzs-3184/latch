@@ -1,0 +1,19 @@
+# TEST PACK: exercises engine mechanics only. Values are illustrative, NOT legal advice.
+id: vic.bond.lodgement
+version: 1
+effective_from: 2021-03-29
+effective_to: null
+act_version: 98
+temporal_anchor: bond_paid_date
+inputs:
+  required: [bond_lodged_date]
+constants:
+  lodge_within_business_days: { value: "10", status: PENDING_LEGAL_REVIEW }
+compute:
+  lodge_by: "business_days_after(bond_paid_date, lodge_within_business_days)"
+compute_note: Test pack. Victorian business days after payment (weekends + VIC holidays skipped).
+breach_when: "bond_lodged_date > lodge_by"
+severity: medium
+params: [bond_lodged_date, lodge_by]
+citation: { act_id: rta1997vic, section_id: "405", status: PENDING_LEGAL_REVIEW }
+enabled: false

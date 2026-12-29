@@ -1,0 +1,76 @@
+{
+ "key": "5fc3fa8ea94a85611d0042ab6e141ef285c4b874b3eadfc9612b0e176cb58a0b",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2022-09-07",
+  "params": [
+   [
+    "min_notice_days",
+    "days"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v101",
+    "text_sha": "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v101",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v002",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2022-09-07 to 2025-11-25 (end exclusive)",
+  "notes": "The prescribed-form requirement is stated in section 44(1), and section 21 of the regulations identifies Form 5 in Schedule 1 as the prescribed form. Section 44 also states fixed-term and interval qualifications for rent increases.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_notice_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider must give a renter at least 60 days notice in the prescribed form of a proposed rent increase.",
+     "version_label": "101"
+    },
+    "unit": "days",
+    "value": "60"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.notice_period",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider must give a renter at least 60 days notice in the prescribed form of a proposed rent increase.",
+    "version_label": "101"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more than",
+    "version_label": "101"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+    "version_label": "101"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

@@ -1,0 +1,49 @@
+# Additional-term clauses for synthetic leases, with (category, risk) labels.
+#
+# AI-written illustrations (source: synthetic). Per latch/classifier/ANNOTATION.md they may be
+# used for TRAINING only, never as classifier validation or test data, and they say nothing
+# about how the classifier does on real leases. Written in modern vocabulary; inject.py
+# rewrites them with latch.legal.eras.to_era for pre-2021 leases.
+#
+# risk: review = "a renter should ask about this before signing", never "unlawful".
+clauses:
+  # ---- bond ----
+  - { id: bond-01, category: bond, risk: ok, text: "The rental provider will lodge the bond with the RTBA and give the renter a copy of the bond lodgement form." }
+  - { id: bond-02, category: bond, risk: ok, text: "The renter may apply to the RTBA for the return of the bond at the end of the agreement." }
+  - { id: bond-03, category: bond, risk: review, text: "The whole bond will be retained if the renter leaves before the end of the fixed term." }
+  - { id: bond-04, category: bond, risk: review, text: "The bond is non-refundable if the premises are not returned in their original condition." }
+  - { id: bond-05, category: bond, risk: ok, text: "Any claim on the bond will be made through the RTBA in the usual way." }
+  # ---- rent increase ----
+  - { id: rent-01, category: rent_increase, risk: ok, text: "Any rent increase will be notified in writing on the prescribed form." }
+  - { id: rent-02, category: rent_increase, risk: ok, text: "The rent will be reviewed once a year in line with the market." }
+  - { id: rent-03, category: rent_increase, risk: review, text: "The rental provider may increase the rent whenever they choose during the agreement." }
+  - { id: rent-04, category: rent_increase, risk: ok, text: "The renter will be told of any rent increase before it applies." }
+  # ---- repairs ----
+  - { id: rep-01, category: repairs, risk: ok, text: "The renter should report any repairs to the agent as soon as practicable." }
+  - { id: rep-02, category: repairs, risk: ok, text: "Urgent repairs can be reported to the emergency contact listed in this agreement." }
+  - { id: rep-03, category: repairs, risk: review, text: "The renter must pay for every repair to the premises regardless of the cause." }
+  - { id: rep-04, category: repairs, risk: ok, text: "The rental provider will arrange maintenance of the hot water system." }
+  - { id: rep-05, category: repairs, risk: review, text: "All repairs under $500 are at the renter's cost." }
+  # ---- entry ----
+  - { id: ent-01, category: entry, risk: ok, text: "The parties will agree a time for access to carry out a repair." }
+  - { id: ent-02, category: entry, risk: ok, text: "Routine inspections will be arranged with written notice to the renter." }
+  - { id: ent-03, category: entry, risk: review, text: "The agent may enter the premises at any time to check on the property." }
+  - { id: ent-04, category: entry, risk: review, text: "The rental provider may inspect the premises without notice." }
+  # ---- fees ----
+  - { id: fee-01, category: fees, risk: ok, text: "There is no administration charge for paying rent by bank transfer." }
+  - { id: fee-02, category: fees, risk: review, text: "The renter must pay $150 for professional carpet cleaning at the end of the tenancy." }
+  - { id: fee-03, category: fees, risk: review, text: "A monthly administration fee of $25 is payable in addition to rent." }
+  - { id: fee-04, category: fees, risk: review, text: "The premises must be professionally steam cleaned before the renter vacates." }
+  - { id: fee-05, category: fees, risk: ok, text: "Replacement keys can be ordered from the agent at the locksmith's price." }
+  # ---- break lease ----
+  - { id: brk-01, category: break_lease, risk: ok, text: "A renter who wants to end the agreement early should contact the agent to discuss options." }
+  - { id: brk-02, category: break_lease, risk: review, text: "A lease break fee of $800 applies if the renter ends the agreement early." }
+  - { id: brk-03, category: break_lease, risk: review, text: "Leaving early requires payment of all remaining rent in one lump sum." }
+  - { id: brk-04, category: break_lease, risk: ok, text: "If the renter needs to end the agreement early, the agent will help to find a new renter." }
+  # ---- other ----
+  - { id: oth-01, category: other, risk: ok, text: "One car space is included with the premises." }
+  - { id: oth-02, category: other, risk: ok, text: "The renter is responsible for connecting electricity and gas accounts." }
+  - { id: oth-03, category: other, risk: ok, text: "Smoking is not permitted inside the premises." }
+  - { id: oth-04, category: other, risk: ok, text: "Garden beds are to be kept tidy and watered in summer." }
+  - { id: oth-05, category: other, risk: review, text: "The rental provider may change all additional terms without discussion." }
+  - { id: oth-06, category: other, risk: ok, text: "Rubbish and recycling bins are to be put out on the scheduled collection day." }

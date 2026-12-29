@@ -1,0 +1,59 @@
+{
+ "key": "d2e47761dead5182ff39873f05042130e4fc37491077ac238094f77b0e97963f",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.maximum@current",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": {
+      "act_id": "justice_connect_bond",
+      "section_id": "page",
+      "text": "If the weekly rent is less than $900",
+      "version_label": "2026-10-05"
+     },
+     "unit": "AUD_per_week",
+     "value": "900.00"
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": 3071,
+    "label": "justice_connect_bond spage v2026-10-05",
+    "param": "rent_threshold",
+    "start": 3035,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.maximum@current",
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   [
+    "justice_connect_bond spage v2026-10-05",
+    "7ab73cac059d1d7fd033585246b48e47d8834bad1ccca2e83e05ae06a85a79e6"
+   ]
+  ]
+ }
+}

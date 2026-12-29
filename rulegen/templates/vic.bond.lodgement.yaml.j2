@@ -1,0 +1,32 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: bond_paid_date
+inputs:
+  required: [bond_lodged_date]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}compute:
+  lodge_by: "business_days_after(bond_paid_date, lodge_within_business_days)"
+compute_note: >-
+  s 406 requires the bond to reach the Authority within N business days after it is received.
+  Business days skip weekends and Victorian public holidays, from the `holidays` library pinned
+  in pyproject.toml and cross-checked against the Public Holidays Act 1993. The count starts the
+  day after payment, so a bond paid on a Monday and lodged on the tenth following business day
+  complies. bond_lodged_date is the date on the renter's RTBA receipt, typed by the student; if
+  it is missing the rule returns INSUFFICIENT_DATA rather than assuming the bond was never lodged.
+tolerance: "0.00"
+breach_when: "bond_lodged_date > lodge_by"
+severity: medium
+params: [bond_lodged_date, lodge_by, lodge_within_business_days]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

@@ -1,0 +1,31 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: notice_date
+inputs:
+  required: []
+constants: {}
+compute: {}
+compute_note: >-
+  Parameter-less: s 539(2) prohibited giving a notice of a proposed rent increase under s 44(1)
+  at all while Part 16 operated, so a notice dated in this version's window breaches whatever
+  the increase, its amount or the day it was to take effect, and the rule needs no other input.
+  The window is the period s 535 (taken to have effect on and after 29 March 2020) and s 615
+  (repeal on 28 March 2021) give Part 16. s 539(1) (no increase of the rent itself) is not
+  assessed separately: an increase noticed before the window but taking effect inside it is
+  not detected by a rule anchored on the notice date.
+tolerance: "0.00"
+breach_when: "True"
+severity: high
+params: [notice_date]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

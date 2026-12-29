@@ -1,0 +1,682 @@
+# rulegen/targets.yaml — per-rule source map. Spec: docs/plans/rule_authoring.md §1.
+# Owner: bundle B.
+#
+# Section numbers here are SEEDS, not truth. Provisions get renumbered across 28 years of
+# amendment, so discover.py re-finds each seed in every version (§3 stage 3) and records the
+# mapping. A seed that cannot be re-found marks the rule `no_source` for that period.
+#
+# Keys per rule:
+#   seeds          provisions to start from, as (act_id, section_id)
+#   keywords       words the keyword sweep looks for when checking the source set is complete
+#   follow_refs    how many hops of "section N" / "the prescribed amount" to follow
+#   exclude_parts  substrings of the Part heading for the Parts that carry a parallel regime
+#                  for a different kind of tenancy. Matched case-insensitively against the
+#                  Part heading only (never the Division). The Act's own Part titles, read off
+#                  v114 on 2026-10-02:
+#                    Part 3   Rooming houses-Residency rights and duties
+#                    Part 4   Caravan parks and movable dwellings-Residency rights and duties
+#                    Part 4A  Site agreements and site-tenant owned dwellings
+#                    Part 12A Specialist disability accommodation
+#                    Part 14  Regulation of caravan parks and movable dwellings
+#                  "SDA" is NOT a substring of "Specialist disability accommodation", so the
+#                  words have to be spelled out or Part 12A's parallel s 498ZB "Notice of
+#                  increase in rent" leaks into the rent-increase rules.
+#   params         the values the extractor must fill, with the unit each is measured in
+#   template       the jinja2 template that gives the rule its shape
+#   secondary      Tier-3 snapshot ids used for the cross-source check (V6, Phase 4)
+
+# The Parts carrying a parallel regime, declared once and shared by every rule.
+parallel_regimes: &parallel_regimes
+  - rooming house
+  - caravan park
+  - site agreement
+  - specialist disability accommodation
+
+# ---- Legal resolutions (rulegen/resolutions.py, D21) ---------------------------------
+# `acknowledged`, `structural_resolutions`, `displaced_periods` and `split_at` record how each
+# flagged provision or condition was settled, the interpretive principle relied on, and why.
+# They are copied into every affected evidence file under `resolutions`. Principles cited:
+#   IOLA s 35(a)      purposive construction (Interpretation of Legislation Act 1984 (Vic))
+#   IOLA s 14(2)      repeal/amendment does not affect what accrued under the earlier law
+#   IOLA s 44         reckoning of time; "month" means calendar month
+#   Project Blue Sky  harmonious construction: read provisions together, give every word effect
+#                     (Project Blue Sky v ABA (1998) 194 CLR 355 at [69]-[70])
+#   lex specialis     a special provision governs over a general one on its subject
+#                     (generalia specialibus non derogant; Commissioner of Police v Eaton
+#                     [2013] HCA 2), and a later one over an earlier one where they conflict
+#   hierarchy         a regulation "prescribed for the purposes of" a section fills that
+#                     section in, within the scope the regulation states; it cannot widen the Act
+#   onus              the party relying on an exception bears the burden of establishing it,
+#                     particularly on matters within its own knowledge (Judicial College of
+#                     Victoria, Onus and Standard of Proof; Evidence Act 2008 (Vic) s 141)
+#   conflict policy   (D27, 2026-10-19) two instruments that are built differently but deal with
+#                     the same matter (an Act section and a regulation; two sections; two Parts)
+#                     are reconciled the way Australian courts reconcile them, in this order,
+#                     stopping at the first step that settles it:
+#                     1. hierarchy: the Act prevails; a regulation operates only within the power
+#                        and the scope it is given ("if a greater amount is prescribed for the
+#                        purposes of this section") and cannot widen the Act;
+#                     2. harmonious construction: read them together so both operate, deciding
+#                        which is leading and which subordinate; a conflict is found only if no
+#                        such reading exists (Project Blue Sky at [69]-[70]);
+#                     3. generalia specialibus non derogant: the specific provision governs the
+#                        class it names and the general one keeps everything else (Eaton);
+#                     4. lex posterior: the later prevails only where 1-3 leave an irreconcilable
+#                        conflict; implied repeal is not lightly found (Ferdinands v Commissioner
+#                        for Public Employment (2006) 225 CLR 130; Goodwin v Phillips (1908)
+#                        7 CLR 1);
+#                     5. purpose (IOLA s 35(a)), and for this protective Act the reading that
+#                        protects the renter, as a tie-breaker only;
+#                     6. if what decides which provision governs is a fact no lease field shows,
+#                        the rule says it cannot tell (undetermined) instead of choosing.
+#                     s 109 of the Constitution (Commonwealth v State) does not arise: every
+#                     instrument here is Victorian.
+# These were settled by AI analysis of the statutory text, not by a lawyer or a person:
+resolved_by: "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)"
+
+# The COVID-19 suspension of rent increases (RTA Part 16, s 539), shared by both rent-increase
+# rules. s 539: "(1) A landlord must not increase rent payable under a tenancy agreement. (2) A
+# landlord must not give a notice of a proposed rent increase under section 44(1) to a tenant."
+# Part 16 was inserted by the COVID-19 Omnibus (Emergency Measures) Act 2020 in v092
+# (2020-04-25) but s 535 makes it take effect retrospectively from 29 March 2020, and s 615
+# repealed it on 28 March 2021 (no extension order was made: Part 16 is absent from v097).
+covid_rent_freeze: &covid_rent_freeze
+  from: 2020-03-29
+  to: 2021-03-28
+  by: { act_id: rta1997vic, section_id: "539" }
+  grounding:
+    - act_id: rta1997vic
+      section_id: "535"
+      version_label: "092"
+      text: "This Part has effect and is taken always to have had effect on and after 29 March 2020."
+    - act_id: rta1997vic
+      section_id: "615"
+      version_label: "096"
+      text: "This Part is repealed on- (a) 28 March 2021"
+  principle: >-
+    lex specialis and lex posterior: s 539 is the special, later and temporary provision on rent
+    increases for tenancy agreements and, while Part 16 operated, it governs instead of s 44's
+    notice and frequency tests (every increase, and every s 44(1) notice, was prohibited). Its
+    start is the retrospective date s 535 states; IOLA s 14(2) keeps a liability incurred in the
+    window after the repeal.
+  reason: >-
+    For a notice dated 29 March 2020 to 27 March 2021 the s 44 test this rule applies was not the
+    operative law, so the rule has no version in force and the engine answers not_assessed /
+    no_version_in_force rather than a "compliant" the law did not support. The s 539 prohibition
+    that did apply is its own rule, vic.rent_increase.covid_suspension (below).
+
+rules:
+  vic.bond.maximum:
+    seeds:
+      - { act_id: rta1997vic, section_id: "31" }
+      - { act_id: rtr2021vic, section_id: "17" }
+    keywords: ["bond", "prescribed amount", "one month", "rent"]
+    follow_refs: 2 # follow "the prescribed amount" into the Regulations
+    exclude_parts: *parallel_regimes
+    params:
+      rent_threshold: { unit: AUD_per_week, required: true }
+      cap_months: { unit: months, required: true }
+      # reg 9 RTR 2019: the threshold for a 5-year-plus lease in the long-term standard form.
+      # Read only where reg 9 is a source (2019-04-03 -> 2021-03-29); no other interval asks.
+      long_lease_threshold: { unit: AUD_per_week, required: true, only_with: [rtr2019vic/9] }
+    template: templates/vic.bond.maximum.yaml.j2
+    secondary: [cav_bond, justice_connect_bond]
+    # 2019-04-03: reg 9 of the RT Regulations 2019 commenced, prescribing $760 under s 31(3)(b)
+    # for standard-form fixed terms of more than 5 years only. The number read for every other
+    # lease ($350) did not change, but the law's meaning did, so the version is split there and
+    # that version's evidence carries the reg 9 resolution below. (Answers the open question in
+    # docs/LEGAL_REVIEW.md about bond.maximum v1.)
+    split_at: ["2019-04-03"]
+    structural_resolutions:
+      - act_id: rta1997vic
+        section_id: "31"
+        contains: "unless an order is in force under section 33"
+        treatment: exception_outside_lease
+        principle: onus; Project Blue Sky (s 31(1)(a) and (b) read with ss 32-33)
+        reason: >-
+          A higher maximum applies only if VCAT has made an order under s 33 on the rental
+          provider's application (s 32). Whether an order exists cannot be read from the lease;
+          the rental provider relies on it and is the one who would hold it. The rule applies the
+          one-month cap, which is the law absent an order.
+      - act_id: rta1997vic
+        section_id: "31"
+        contains: "the maximum amount of the bond determined under an order in force under section 33"
+        treatment: exception_outside_lease
+        principle: onus; Project Blue Sky (s 31(1)(b) is the alternative limit an order sets)
+        reason: >-
+          s 31(1)(b) is the limit that replaces one month's rent when a s 33 order exists; same
+          analysis as the "unless an order" words of s 31(1)(a).
+      - act_id: rta1997vic
+        section_id: "33"
+        contains: "the Tribunal may make an order determining the maximum amount of bond payable"
+        treatment: exception_outside_lease
+        principle: onus
+        reason: >-
+          s 33 is the power behind the s 31(1) exception: an order on the rental provider's
+          application, a fact outside the lease.
+      - act_id: rta1997vic
+        section_id: "31"
+        contains: "were the landlord's principal place of residence"
+        treatment: exception_outside_lease
+        principle: onus; IOLA s 35(a)
+        reason: >-
+          s 31(2) (pre-2021) disapplies the cap only for a former principal residence of the
+          landlord, and only if the agreement itself states that fact and the landlord's intention
+          to resume occupancy. It is the landlord's exception to establish, the six lease fields
+          cannot show it, and the protective purpose of s 31 favours applying the cap unless it is
+          made out.
+      - act_id: rta1997vic
+        section_id: "31"
+        contains: "that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement"
+        treatment: exception_outside_lease
+        principle: onus; IOLA s 35(a); Project Blue Sky (s 31(2)(a)-(c) are one cumulative exception)
+        reason: >-
+          s 31(2)(c) is the third of the three cumulative conditions of the s 31(2) exception
+          ("and" after (a) and (b)); quoted on its own (2019-04-03 reading, 2026-10-19), it is the
+          same exception as the entry above and is settled the same way: the six lease fields
+          cannot show it, the landlord who relies on it must make it out, and without all three
+          conditions the cap applies.
+      - act_id: rta1997vic
+        section_id: "31"
+        contains: "if a greater amount is prescribed for the purposes of this section, that greater amount"
+        treatment: modelled
+        principle: hierarchy; Project Blue Sky (s 31(3)(a) and (b) read with the Regulations)
+        reason: >-
+          s 31(3)(b) substitutes a prescribed amount for $350 only where one is prescribed. No
+          amount was prescribed for s 31 by the Residential Tenancies Regulations 2008 (checked
+          in every version: the DOCX versions 004-014 and the text of the PDF-only version 003 in
+          force from 2010-08-17), so $350 is the operative threshold to 2019-04-03. From
+          2019-04-03 reg 9 of the 2019 Regulations prescribes an amount for one class of lease
+          only (next resolution); from 2021-03-29 reg 17 of the 2021 Regulations prescribes $900,
+          which the rule reads.
+      - act_id: rtr2019vic
+        section_id: "9"
+        contains: "the prescribed amount for a tenancy agreement for a fixed term of more than 5 years"
+        treatment: modelled
+        principle: >-
+          conflict policy (D27) steps 1-3 and 6: hierarchy (reg 9 fills s 31(3)(b) only within its
+          stated scope); Project Blue Sky (s 31(3)(a) and reg 9 both operate); generalia specialibus
+          non derogant (reg 9 governs its class, s 31(3)(a) the rest); IOLA s 35(a); onus
+        reason: >-
+          Reg 9 prescribes long_lease_threshold ($760) only for a tenancy agreement for a fixed term
+          of more than 5 years in the standard form prescribed for s 26(1A)(b)(ii); every other
+          agreement keeps the s 31(3)(a) threshold (rent_threshold, $350). s 26(1A)(b) lets a
+          5-year-plus lease use either standard form, and the form is not one of the lease fields
+          Latch reads. Modelled (P5.1, 2026-10-17, replacing the D21 narrower_case_conservative
+          treatment, which answered "not applicable" in the band where a long-form lease is
+          capped): the derived fact fixed_term_over_5_years (latch/rules/derive.py) picks the
+          threshold; for a 5-year-plus fixed term the cap applies at or below rent_threshold under
+          either form, does not apply above long_lease_threshold under either form, and between
+          the two the answer turns on the form, so the rule answers insufficient_data /
+          undetermined (undetermined_when). It never reports a breach the law may not support, and
+          never says "does not apply" where it may. Under the conflict policy (D27, 2026-10-19):
+          (1) reg 9 is valid, being made "for the purposes of section 31(3)(b)", the Act's own
+          invitation to prescribe a greater amount; (2) s 31(3)(a) and reg 9 read together both
+          operate, s 31(3) leading and reg 9 filling its paragraph (b); (3) reg 9 is the specific
+          provision for its class and $350 stays the threshold for every other agreement; (4) lex
+          posterior is not reached, so reg 9 does not displace $350 generally; (6) which class a
+          5-year-plus lease is in turns on the form, which no lease field shows.
+    acknowledged:
+      rta1997vic/213A: "VCAT may order unpaid rent paid from the bond in arrears proceedings; using the bond, not its maximum"
+      rta1997vic/34A: "additional bond after a rent increase on a 5+ year standard-form fixed term; a later top-up, not the cap on the bond demanded at the start"
+      rta1997vic/34B: "renter may apply to VCAT to vary a s 34A additional bond; procedure, not the cap"
+      rta1997vic/405: "bond lodgment form; how a bond is lodged (vic.bond.lodgement), not how much may be demanded"
+      rta1997vic/405A: "renter may pay the bond directly to the Authority (from v114); how a bond is paid, not how much"
+      rta1997vic/409: "renter may notify the Authority if no receipt arrives; lodgement, not the maximum"
+      rta1997vic/411: "claims for repayment of a bond; the end of the tenancy, not the maximum"
+      rta1997vic/423F: "renter may apply for transfer of an existing bond (bond transfer, from v112); not the maximum"
+      rta1997vic/423J: "second rental provider's copy of the transferred-bond form; bond transfer, not the maximum"
+      rta1997vic/423K: "second rental provider gives the transferred-bond form to the Authority; bond transfer, not the maximum"
+      rta1997vic/423M: "return of a transferred bond if the second agreement is invalid; bond transfer, not the maximum"
+      rta1997vic/428: "renter may not treat the bond as rent; using the bond, not its maximum"
+
+  vic.rent_increase.notice_period:
+    seeds:
+      - { act_id: rta1997vic, section_id: "44" }
+    keywords: ["notice", "increase", "rent", "days"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params:
+      min_notice_days: { unit: days, required: true }
+    template: templates/vic.rent_increase.notice_period.yaml.j2
+    secondary: [cav_rent_increase, justice_connect_rent]
+    displaced_periods:
+      - *covid_rent_freeze
+    structural_resolutions: &notice_resolutions
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "days notice in the prescribed form of a proposed rent increase"
+        treatment: modelled
+        principle: IOLA s 35(a); IOLA s 44(1)-(2) (reckoning the period)
+        reason: >-
+          s 44(1) is this rule: the minimum number of days' notice, which the rule tests. The
+          words "in the prescribed form" add a separate formal requirement (next resolution);
+          they do not change the number of days.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "in the prescribed form"
+        treatment: separate_obligation
+        principle: Project Blue Sky (each requirement of s 44(1) given its own effect)
+        reason: >-
+          Use of the prescribed form (Form 5, RT Regulations 2021 reg 21; earlier the 2008/2019
+          forms) is a requirement about the notice document. The rule assesses only the length of
+          notice from the dates the renter gives; whether the right form was used is not tested
+          and is not implied by a "compliant" result.
+      - act_id: rtr2021vic
+        section_id: "21"
+        contains: "the prescribed form is Form 5"
+        treatment: separate_obligation
+        principle: hierarchy (the regulation fills the "prescribed form" of s 44(1))
+        reason: "Names the prescribed form for s 44(1); the form requirement, not the notice period."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "may only provide for one rent increase"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(2): one increase per notice; a different requirement from the length of notice."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "must not increase the rent before the term ends unless the agreement"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: >-
+          s 44(4): limits on increases during a fixed term (the agreement must provide for them,
+          and from 2021 state the amount or method). A distinct restriction, not assessed by this
+          rule.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "at intervals of less than"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(4A): how often rent may rise; modelled separately as vic.rent_increase.frequency."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "The notice of a proposed rent increase must include"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(3): what the notice must contain (amount, method, the s 45 statement); not the period."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "rent is not increased merely because"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B): applying, adjusting or cancelling a social-housing rental rebate (Homes
+          Victoria, a registered agency) is not an increase. Those changes are not made by a
+          s 44(1) notice; the rule only assesses the dates of a notice of a proposed rent
+          increase that the renter gives it.
+    acknowledged: &notice_acknowledged
+      rta1997vic/265: "notice to vacate while an excessive-rent order is in force; termination, not a rent-increase notice"
+      rta1997vic/275: "rooming houses: rent owed on leaving without notice; other tenancy type, termination"
+      rta1997vic/287: "rooming houses: no re-renting after a notice; other tenancy type"
+      rta1997vic/298: "caravan parks: rent owed on leaving without notice; other tenancy type"
+      rta1997vic/313: "caravan parks: no re-hiring after a notice; other tenancy type"
+      rta1997vic/34A: "120 days' notice to require additional bond on a 5+ year fixed term; a bond notice, not a rent-increase notice"
+      rta1997vic/425: "notice to the Authority of an assignment or transfer; not a rent-increase notice"
+      rta1997vic/539: "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above"
+      rta1997vic/552: "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)"
+      rta1997vic/562: "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)"
+      rta1997vic/572: "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)"
+      rta1997vic/585: "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+      rta1997vic/78: "rental provider's repair notice for damage; not a rent-increase notice"
+      rta1997vic/91ZZU: "renter's challenge to a notice to vacate on family or personal violence grounds; not a rent-increase notice"
+      rtr2008vic/9: "form of notice to vacate (s 319(a)); termination, not rent increase"
+      rtr2008vic/13: "form of tenant's statement of rights (s 336(3)(c)), possession for arrears"
+      rtr2008vic/18: "form of notice to vacate (s 319(a)) after renumbering; termination, not rent increase"
+      rtr2008vic/23: "form of tenant's statement of rights (s 336(3)(c)) after renumbering; possession for arrears"
+      rtr2019vic/28: "form of notice to vacate (s 319(a)); termination, not rent increase"
+      rtr2019vic/33: "form of tenant's statement of rights (s 336(3)(c)); possession for arrears"
+
+  vic.rent_increase.frequency:
+    seeds:
+      - { act_id: rta1997vic, section_id: "44" }
+    keywords: ["increase", "rent", "months", "6 months", "12 months"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params:
+      min_months_between: { unit: months, required: true }
+    template: templates/vic.rent_increase.frequency.yaml.j2
+    secondary: [cav_rent_increase, justice_connect_rent]
+    displaced_periods:
+      - *covid_rent_freeze
+    structural_resolutions: &frequency_resolutions
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "must not increase the rent before the term ends unless the agreement"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(4): limits on increases during a fixed term; a distinct restriction from the interval between increases."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "rent is not increased merely because"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B): social-housing rebate changes are not increases. They are not made by a s 44(1)
+          notice, and the rule only assesses the increase dates the renter gives it.
+    acknowledged: &frequency_acknowledged
+      rta1997vic/34A: "additional bond on a 5+ year standard-form fixed term; about bond, not how often rent rises"
+      rta1997vic/539: "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above"
+      rta1997vic/552: "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)"
+      rta1997vic/562: "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)"
+      rta1997vic/572: "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)"
+      rta1997vic/585: "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+
+  # The rule that applies in the window cut out of the two rules above (IMPLEMENTATION_PHASES P2).
+  # Parameter-less (`params: {}`): s 539(2) prohibits giving a s 44(1) notice at all, so there is
+  # no number to read and no model reads it. Its versions come from discovery of s 539 (in the
+  # Act from v092, 2020-04-25, to v096; gone from v097, 2021-03-28), clipped to `in_force`.
+  vic.rent_increase.covid_suspension:
+    seeds:
+      - { act_id: rta1997vic, section_id: "539" }
+    keywords: ["suspension", "rent", "increase"]
+    follow_refs: 1 # s 539(2) names "a notice of a proposed rent increase under section 44(1)"
+    exclude_parts: *parallel_regimes
+    params: {}
+    template: templates/vic.rent_increase.covid_suspension.yaml.j2
+    secondary: []
+    # The same window, grounded by the same passages, as the displaced period of the two rules
+    # above: they answer not_assessed exactly where this rule is in force.
+    in_force:
+      <<: *covid_rent_freeze
+      principle: >-
+        lex specialis and lex posterior (as for the displaced period above), with s 535's
+        retrospective commencement: Part 16 "is taken always to have had effect on and after
+        29 March 2020", although it was inserted in v092 (2020-04-25); s 615 repealed it on
+        28 March 2021 (no later date was fixed under s 616: Part 16 is absent from v097).
+        IOLA s 14(2) keeps a liability incurred in the window after the repeal.
+      reason: >-
+        s 539 operated only while Part 16 had effect, so the rule has a version only for notices
+        dated 29 March 2020 to 27 March 2021. Its first version starts on the date s 535 states,
+        which is not a commencement date; the grounding passages are checked verbatim against
+        the Act (grounding_problems) and V8 accepts the date only with them. s 539(2) is
+        absolute: s 542 (no breach for a COVID-19 reason) covers lease terms and the duties in
+        s 89 and Division 5 of Part 2 only, not s 539.
+    acknowledged:
+      rta1997vic/34A: "additional bond after a rent increase on a 5+ year standard-form fixed term; about bond, not the suspension of increases"
+      rta1997vic/552: "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)"
+      rta1997vic/562: "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)"
+      rta1997vic/572: "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)"
+      rta1997vic/585: "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+
+  vic.bond.lodgement:
+    seeds:
+      - { act_id: rta1997vic, section_id: "405" }
+      - { act_id: rta1997vic, section_id: "406" }
+    keywords: ["Authority", "lodge", "business days", "bond"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params:
+      lodge_within_business_days: { unit: business_days, required: true }
+    template: templates/vic.bond.lodgement.yaml.j2
+    secondary: [rtba_lodgement, justice_connect_bond]
+    structural_resolutions:
+      - act_id: rta1997vic
+        section_id: "406"
+        contains: "together with the completed bond lodgment form"
+        treatment: modelled
+        principle: Project Blue Sky (s 406 read with s 407 and the receipt regulations); IOLA s 44(1)
+        reason: >-
+          s 406 requires the bond, with its lodgment form, to reach the Authority within 10
+          business days after it is received. The form travels with the bond; it does not change
+          the deadline. The rule measures arrival by the date on the Authority's receipt, which the
+          Regulations require the receipt to show ("the date the bond was received by the
+          Authority": RT Regulations 2008 regs 24/35, 2019 reg 41). Business days are counted from
+          the day after receipt, as IOLA s 44(1) directs for a period reckoned from a day.
+    acknowledged:
+      rta1997vic/413A: "the Authority must notify the Director of Housing of a new bond; a duty of the Authority after receipt, not the rental provider's deadline"
+      rta1997vic/423E: "Authority may recover bank fees on a bond transfer (from v112); bond transfer, not first lodgement"
+      rta1997vic/423I: "lodgement form for a transferred bond (from v112); bond transfer, not first lodgement"
+      rta1997vic/423J: "second rental provider's copy of a transferred-bond form; bond transfer, not first lodgement"
+      rta1997vic/423K: "second rental provider gives a transferred-bond form to the Authority within 10 days; a separate duty for transfers, not assessed by this rule"
+      rta1997vic/423O: "Authority notifies the Secretary of a claim after a transfer; bond transfer, not first lodgement"
+      rtr2008vic/24: "prescribed contents of the Authority's receipt (s 407), including the date the bond was received; evidence for the rule's input, not the deadline"
+      rtr2008vic/24A: "bond substitution by the Director of Housing (s 410B); not the rental provider's deadline"
+      rtr2008vic/35: "prescribed contents of the Authority's receipt (s 407) after renumbering; evidence for the rule's input, not the deadline"
+      rtr2019vic/41: "prescribed contents of the Authority's receipt (s 407); evidence for the rule's input, not the deadline"
+      rtr2019vic/42: "bond substitution by the Director of Housing (s 410B); not the rental provider's deadline"
+
+  # ---- D32 (2026-10-21): rules on what the lease's own terms say -------------------------
+  # These read a term printed in the lease (extract_v2 lease facts) rather than an event, and
+  # answer not_applicable / not_stated when the lease has no such term.
+
+  # A term saying the bond will not be lodged with the RTBA (kept by the rental provider, agent
+  # or head renter). Parameter-less: s 405/406 require every bond to be lodged, so there is no
+  # number to read. The deadline itself is vic.bond.lodgement's.
+  vic.bond.not_lodged:
+    seeds:
+      - { act_id: rta1997vic, section_id: "406" }
+    keywords: ["Authority", "lodge", "bond"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params: {}
+    template: templates/vic.bond.not_lodged.yaml.j2
+    secondary: []
+    acknowledged:
+      rta1997vic/405: "bond lodgment form; how a bond is lodged, not whether a lease may keep it out of the Authority"
+      rta1997vic/413A: "the Authority must notify the Director of Housing of a new bond; a duty of the Authority after receipt"
+      rta1997vic/423E: "Authority may recover bank fees on a bond transfer (from v112); bond transfer, not first lodgement"
+      rta1997vic/423I: "lodgement form for a transferred bond (from v112); bond transfer, not first lodgement"
+      rta1997vic/423J: "second rental provider's copy of a transferred-bond form; bond transfer, not first lodgement"
+      rta1997vic/423K: "second rental provider gives a transferred-bond form to the Authority; bond transfer, not first lodgement"
+      rta1997vic/423O: "Authority notifies the Secretary of a claim after a transfer; bond transfer, not first lodgement"
+
+  # Rent required in advance: s 40 (1 month, unless weekly rent is above the s 31 prescribed
+  # amount) and s 41 (2 weeks where rent is payable weekly, "despite section 40").
+  vic.rent.advance:
+    seeds:
+      - { act_id: rta1997vic, section_id: "40" }
+      - { act_id: rta1997vic, section_id: "41" }
+      - { act_id: rtr2021vic, section_id: "17" }
+    keywords: ["advance", "rent", "month", "weeks"]
+    follow_refs: 2 # s 40(2) borrows "the amount prescribed for the purposes of section 31"
+    exclude_parts: *parallel_regimes
+    params:
+      advance_months: { unit: months, required: true }
+      weekly_advance_weeks: { unit: weeks, required: true }
+      rent_threshold: { unit: AUD_per_week, required: true }
+      long_lease_threshold: { unit: AUD_per_week, required: true, only_with: [rtr2019vic/9] }
+    template: templates/vic.rent.advance.yaml.j2
+    secondary: [cav_paying_rent]
+    structural_resolutions:
+      - act_id: rta1997vic
+        section_id: "40"
+        contains: "if a greater amount is prescribed for the purposes of section 31, that greater amount"
+        treatment: modelled
+        principle: hierarchy; Project Blue Sky (s 40(2) read with s 31(3) and the Regulations)
+        reason: >-
+          s 40(2)(b) (pre-2021) borrows the amount prescribed for s 31 in place of $350, exactly as
+          s 31(3)(b) does for the bond. The rule reads it the way vic.bond.maximum does: $350 until
+          2019-04-03, reg 9 of the 2019 Regulations for a 5-year-plus fixed term in the long-term
+          standard form only (long_lease_threshold, undetermined between the two thresholds), and
+          from 2021-03-29 the s 31 amount of reg 17 ($900).
+      - act_id: rta1997vic
+        section_id: "40"
+        contains: "does not apply if the amount of rent payable for each week"
+        treatment: modelled
+        principle: Project Blue Sky (s 40(1) and (2) read together)
+        reason: >-
+          s 40(2) disapplies the one-month limit above the rent threshold; the template's
+          not_applicable_when is that exception, for rent payable fortnightly or monthly only
+          (s 41 applies despite s 40, next resolution).
+      - act_id: rta1997vic
+        section_id: "41"
+        contains: "Despite section 40"
+        treatment: modelled
+        principle: lex specialis (s 41 says it applies despite s 40); Project Blue Sky
+        reason: >-
+          Where rent is payable for a period of 1 week or less, s 41 limits rent in advance to 2
+          weeks whatever the rent, and the s 40(2) threshold does not lift it. The template applies
+          weekly_advance_weeks to rent_period "week" with no threshold; the lease's rent_period
+          has no period shorter than a week.
+      - act_id: rta1997vic
+        section_id: "40"
+        contains: "must not accept an unsolicited or otherwise uninvited offer"
+        treatment: separate_obligation
+        principle: Project Blue Sky (each subsection given its own effect)
+        reason: >-
+          s 40(3) (from 2025) bars accepting an offer of more than a month in advance that the
+          renter made unasked. A lease term requiring advance rent is the rental provider's own
+          request, which s 40(1) and s 41 govern; what the renter offered outside the lease is not
+          something the lease shows.
+    acknowledged:
+      rta1997vic/91ZH: "rent paid in advance when premises are abandoned; what happens to it at the end, not how much may be asked for"
+      rta1997vic/242: "rooming houses: rent in advance on abandoned premises; other tenancy type (parallel regime)"
+
+  # A lease term on how often rent may rise, against s 44(4A) as it stands on the day the lease
+  # is checked (s 27: a term inconsistent with the Act has no effect).
+  vic.rent_increase.term_frequency:
+    seeds:
+      - { act_id: rta1997vic, section_id: "44" }
+    keywords: ["increase", "rent", "months", "6 months", "12 months"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params:
+      min_months_between: { unit: months, required: true }
+    template: templates/vic.rent_increase.term_frequency.yaml.j2
+    secondary: [cav_rent_increase, justice_connect_rent]
+    displaced_periods:
+      - *covid_rent_freeze
+    structural_resolutions:
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "must not increase the rent before the term ends unless the agreement"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(4): limits on increases during a fixed term; a distinct restriction from the interval between increases."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "rent is not increased merely because"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B): social-housing rebate changes are not increases. They are not made by a s 44(1)
+          notice, and the rule only assesses the increase dates the renter gives it.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "may only provide for one rent increase"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(2): one increase per notice; a different requirement from how often rent may rise."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "a rental rebate is applied, adjusted or cancelled"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B)(a), quoted on its own: a social-housing rebate change is not an increase. A lease
+          term on how often rent may rise or how much notice is given is about increases, which
+          this paragraph does not touch.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "A rent increase in contravention of this section is invalid"
+        treatment: modelled
+        principle: Project Blue Sky; s 27 (a term inconsistent with the Act has no effect)
+        reason: >-
+          s 44(5) is the consequence of a breach (the increase is invalid), not a further condition
+          on it. The rule reports that the lease term falls short of s 44; it does not need to say
+          what follows.
+    acknowledged: *frequency_acknowledged
+
+  # A lease term on the notice of a rent increase, against s 44(1) on the day the lease is checked.
+  vic.rent_increase.term_notice:
+    seeds:
+      - { act_id: rta1997vic, section_id: "44" }
+    keywords: ["notice", "increase", "rent", "days"]
+    follow_refs: 1
+    exclude_parts: *parallel_regimes
+    params:
+      min_notice_days: { unit: days, required: true }
+    template: templates/vic.rent_increase.term_notice.yaml.j2
+    secondary: [cav_rent_increase, justice_connect_rent]
+    displaced_periods:
+      - *covid_rent_freeze
+    structural_resolutions:
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "days notice in the prescribed form of a proposed rent increase"
+        treatment: modelled
+        principle: IOLA s 35(a); IOLA s 44(1)-(2) (reckoning the period)
+        reason: >-
+          s 44(1) is this rule: the minimum number of days' notice, which the rule tests. The
+          words "in the prescribed form" add a separate formal requirement (next resolution);
+          they do not change the number of days.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "in the prescribed form"
+        treatment: separate_obligation
+        principle: Project Blue Sky (each requirement of s 44(1) given its own effect)
+        reason: >-
+          Use of the prescribed form (Form 5, RT Regulations 2021 reg 21; earlier the 2008/2019
+          forms) is a requirement about the notice document. The rule assesses only the length of
+          notice from the dates the renter gives; whether the right form was used is not tested
+          and is not implied by a "compliant" result.
+      - act_id: rtr2021vic
+        section_id: "21"
+        contains: "the prescribed form is Form 5"
+        treatment: separate_obligation
+        principle: hierarchy (the regulation fills the "prescribed form" of s 44(1))
+        reason: "Names the prescribed form for s 44(1); the form requirement, not the notice period."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "may only provide for one rent increase"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(2): one increase per notice; a different requirement from the length of notice."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "must not increase the rent before the term ends unless the agreement"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: >-
+          s 44(4): limits on increases during a fixed term (the agreement must provide for them,
+          and from 2021 state the amount or method). A distinct restriction, not assessed by this
+          rule.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "at intervals of less than"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(4A): how often rent may rise; modelled separately as vic.rent_increase.frequency."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "The notice of a proposed rent increase must include"
+        treatment: separate_obligation
+        principle: Project Blue Sky
+        reason: "s 44(3): what the notice must contain (amount, method, the s 45 statement); not the period."
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "rent is not increased merely because"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B): applying, adjusting or cancelling a social-housing rental rebate (Homes
+          Victoria, a registered agency) is not an increase. Those changes are not made by a
+          s 44(1) notice; the rule only assesses the dates of a notice of a proposed rent
+          increase that the renter gives it.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "a rental rebate is applied, adjusted or cancelled"
+        treatment: exception_outside_lease
+        principle: IOLA s 35(a)
+        reason: >-
+          s 44(4B)(a), quoted on its own: a social-housing rebate change is not an increase. A lease
+          term on how often rent may rise or how much notice is given is about increases, which
+          this paragraph does not touch.
+      - act_id: rta1997vic
+        section_id: "44"
+        contains: "A rent increase in contravention of this section is invalid"
+        treatment: modelled
+        principle: Project Blue Sky; s 27 (a term inconsistent with the Act has no effect)
+        reason: >-
+          s 44(5) is the consequence of a breach (the increase is invalid), not a further condition
+          on it. The rule reports that the lease term falls short of s 44; it does not need to say
+          what follows.
+    acknowledged: *notice_acknowledged
+
+# Shared by every rule and pinned into the templates rather than extracted per rule:
+# how a period of days is counted. Carried in the report, not in a rule constant.
+interpretation:
+  seeds:
+    - { act_id: iola1984vic, section_id: "44" } # Reckoning of time (verified in verify/dates.py)
+  keywords: ["period", "day", "month", "reckoned", "computation"]

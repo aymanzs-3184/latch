@@ -1,0 +1,12 @@
+# rulegen/out/ is build output: section-parse caches, per-interval extractions, the report.
+# docs/plans/rule_authoring.md §5: "out/ gitignored, except evidence/ and
+# independent_params.yaml" — those two are the audit trail the rule pack points at
+# (`evidence:` + `evidence_sha256:` in every enabled rule), so they must be committed.
+#
+# This lives here rather than in the repo's root .gitignore because `rulegen/**` is bundle
+# B's to own and the root file is shared (two approvals). Same effect, no shared-file change.
+*
+!.gitignore
+!evidence/
+!evidence/**
+!independent_params.yaml

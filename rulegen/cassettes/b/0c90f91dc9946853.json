@@ -1,0 +1,48 @@
+{
+ "key": "0c90f91dc99468533be02f52ed3ffc30f231ea6fba69af76c3d410b734edc500",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_frequency@2022-09-07",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2022-09-07",
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v101",
+    "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5"
+   ],
+   [
+    "rta1997vic s45 v101",
+    "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   ],
+   [
+    "rtr2021vic s21 v002",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ },
+ "spans": []
+}

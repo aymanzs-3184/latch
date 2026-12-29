@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $350.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "$350",
+ "probabilities": {
+  "contradiction": 0.002849,
+  "entailment": 0.000122,
+  "neutral": 0.997029
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond must be paid to the Authority within 10 business days.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) A landlord who receives a bond from a tenant must at the time the bond is paid-\n(a) complete and sign a bond lodgment form containing the prescribed information; and\n(b) give the form to the tenant to sign.",
+ "probabilities": {
+  "contradiction": 0.00099,
+  "entailment": 7e-05,
+  "neutral": 0.99894
+ }
+}

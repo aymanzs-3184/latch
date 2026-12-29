@@ -1,0 +1,236 @@
+# .gitlab-ci.yml — the project CI (git.infotech.monash.edu). Jobs call the same Make targets
+# you run locally.
+# Shared surface: changes need two approvals (CLAUDE.md).
+#
+# The FIT3195 runner is a SHELL executor: it ignores `image:` and `services:`, so there is
+# no Postgres, MinIO or Node. The jobs that need them (`types`, `db`, `migrations`,
+# `integration`, `web`, `web-e2e`) extend `.docker_runner`: they are manual (D20) until a
+# Docker-executor runner tagged `docker` is registered AND the project CI/CD variable
+# LATCH_DOCKER_RUNNER=1 is set; then they run automatically and block the MR (D22).
+# Until then, run them all locally with `make ci-local` (it starts `make dev-up` itself).
+# Notes for the service-backed jobs:
+# - services are reached by hostname: postgres:5432 and minio:9000, not localhost
+# - MinIO runs as a service; the bucket is made by .gitlab/ci/minio_bucket.py (boto3),
+#   because a service container can't be `docker exec`ed
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never # the MR pipeline covers it; don't run twice
+    - if: $CI_COMMIT_BRANCH
+
+stages: [check, test]
+
+variables:
+  UV_FROZEN: "1"
+  UV_CACHE_DIR: "$CI_PROJECT_DIR/.uv-cache"
+  UV_LINK_MODE: copy
+  PYTHONUNBUFFERED: "1"
+  LATCH_CORE__ENV: test
+  # used by the postgres service, and by the tests to reach it
+  POSTGRES_USER: latch
+  POSTGRES_PASSWORD: latch
+  POSTGRES_DB: latch_test
+  LATCH_CORE__DATABASE_URL: postgresql+asyncpg://latch:latch@postgres:5432/latch_test
+  LATCH_TEST_DATABASE_URL: postgresql+asyncpg://latch:latch@postgres:5432/latch_test
+
+default:
+  interruptible: true # a newer push cancels this pipeline (GitHub's cancel-in-progress)
+
+# --- templates ------------------------------------------------------------------------
+
+# uv cache. Two caches, so the torch + CUDA wheels never land in the one most jobs restore:
+# - base:  everything but retrieval/rulegen. `lint` saves it; every other job only reads it.
+# - torch: adds retrieval/rulegen (torch). `rulegen-verify` saves it; `unit-torch` reads it.
+# Only the saving job runs `uv cache prune --ci` (keeps source builds, drops wheels uv can
+# download again fast). Before this, every job re-saved one ~50k-file cache and jobs timed
+# out in "Saving cache" after their script had passed.
+.uv_cache_base: &uv_cache_base
+  key:
+    files: [uv.lock]
+    prefix: base
+  paths: [.uv-cache]
+  policy: pull
+
+.uv_cache_torch: &uv_cache_torch
+  key:
+    files: [uv.lock]
+    prefix: torch
+  paths: [.uv-cache]
+  policy: pull
+
+.python:
+  image: ghcr.io/astral-sh/uv:python3.12-bookworm # uv + Python 3.12 + make, curl
+  cache: *uv_cache_base
+  before_script:
+    # Never the training stack: torch never runs in CI (classifier ships as ONNX).
+    # The retrieval and rulegen groups pull in sentence-transformers -> torch + CUDA wheels
+    # (~3 min per job), so only the jobs whose tests use them install them.
+    - |
+      if [ "$NEEDS_TORCH" = 1 ] || [ "$PKG" = retrieval ] || [ "$PKG" = classifier ]; then
+        uv sync --all-groups --no-group classifier-train
+      else
+        uv sync --all-groups --no-group classifier-train --no-group retrieval --no-group rulegen
+      fi
+
+.postgres:
+  services:
+    - name: pgvector/pgvector:pg16
+      alias: postgres
+
+.postgres_and_minio:
+  variables:
+    MINIO_ROOT_USER: latch
+    MINIO_ROOT_PASSWORD: latchlatch
+    LATCH_CORE__OBJECT_STORE_ENDPOINT: http://minio:9000
+  services:
+    - name: pgvector/pgvector:pg16
+      alias: postgres
+    - name: pgsty/minio:RELEASE.2026-08-04T00-00-00Z # D13
+      alias: minio
+      command: ["server", "/data"]
+
+# D22: one switch for every job that needs containers. With LATCH_DOCKER_RUNNER=1 (set once
+# the Docker runner exists, Settings > CI/CD > Variables) the first rule matches and the job
+# runs automatically and must pass; otherwise it is a manual, non-blocking job as in D20.
+# The `docker` tag keeps these jobs off the shell runner either way.
+.docker_runner:
+  tags: [docker]
+  rules:
+    - if: $LATCH_DOCKER_RUNNER == "1"
+    - when: manual
+      allow_failure: true
+
+# --- check ----------------------------------------------------------------------------
+
+lint:
+  extends: .python
+  stage: check
+  cache:
+    <<: *uv_cache_base
+    policy: pull-push # the one job that saves the base cache
+  script: [make lint]
+  after_script: [uv cache prune --ci]
+
+# mypy kept crashing on the shared shell runner (D20); on the Docker runner it gets its own
+# cache directory (kept between pipelines) and a timeout, so a hang can't hold up the MR.
+types:
+  extends: [.python, .docker_runner]
+  stage: check
+  timeout: 20 minutes
+  cache:
+    - *uv_cache_base
+    - key: mypy-$CI_COMMIT_REF_SLUG
+      paths: [.mypy-cache]
+  script:
+    - uv run mypy --cache-dir "$CI_PROJECT_DIR/.mypy-cache" latch tests corpus
+
+imports:
+  extends: .python
+  stage: check
+  script: [make imports]
+
+# --- test -----------------------------------------------------------------------------
+
+unit:
+  extends: .python
+  stage: test
+  parallel:
+    matrix:
+      - PKG: [contracts, config, db, rules, extraction, jobs, api, legal, privacy,
+              report, evaluation, corpus]
+  script:
+    - |
+      if [ "$PKG" = extraction ] || [ "$PKG" = corpus ]; then
+        apt-get update -qq && apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null
+      fi
+    - make test-$PKG PYTEST_ARGS='-m "not db and not slow"'
+
+# Same as `unit`, for the packages whose sync installs torch (see `.python`).
+unit-torch:
+  extends: unit
+  parallel:
+    matrix:
+      - PKG: [retrieval, classifier]
+  cache: *uv_cache_torch
+
+# These need Postgres (and MinIO) service containers: see `.docker_runner` (D20, D22).
+db:
+  extends: [.python, .postgres_and_minio, .docker_runner]
+  stage: test
+  script:
+    - uv run python .gitlab/ci/minio_bucket.py
+    - uv run pytest -m "db and not slow" -q
+
+migrations:
+  extends: [.python, .postgres, .docker_runner]
+  stage: test
+  script: [make migrations-check] # upgrade heads -> check -> downgrade base -> upgrade heads
+
+architecture:
+  extends: [.python, .postgres]
+  stage: test
+  # The 2 DB-backed checks need Postgres (not on the shell runner); run those locally.
+  script: [make test-architecture PYTEST_ARGS='-m "not db"']
+
+integration:
+  extends: [.python, .postgres_and_minio, .docker_runner]
+  stage: test
+  script:
+    - uv run python .gitlab/ci/minio_bucket.py
+    - make test-integration # includes e2e-stub, the Phase 0 exit criterion
+
+# Bundle B (I-016): checks the committed rule pack with committed inputs only (V1, V8, V11,
+# V12, V14). A hand-edited pack, a stale golden file or a surviving mutant fails it.
+rulegen-verify:
+  extends: [.python]
+  stage: test
+  variables:
+    NEEDS_TORCH: "1" # V10 runs the NLI cross-encoder (sentence-transformers)
+  cache:
+    <<: *uv_cache_torch
+    policy: pull-push # the one job that saves the torch cache
+  script: [make rulegen-verify]
+  after_script: [uv cache prune --ci]
+
+# eval-gate: added by G2 once `make eval` and the classifier bundle exist (docs/plans/github.md).
+
+# Needs a Node image; the shell runner has no Node (`.docker_runner`, D22). Node 22, not 20:
+# `pnpm test` runs the .ts sources with --experimental-strip-types (Node >= 22.6).
+.node:
+  extends: [.docker_runner]
+  stage: test
+  variables:
+    NEXT_TELEMETRY_DISABLED: "1"
+  cache:
+    key:
+      files: [web/pnpm-lock.yaml]
+    paths: [.pnpm-store] # outside web/, so eslint and tsc never see it
+  before_script:
+    - cd web
+    - corepack enable # installs the pnpm version pinned in web/package.json
+    - pnpm config set store-dir "$CI_PROJECT_DIR/.pnpm-store"
+    - pnpm install --frozen-lockfile
+
+web:
+  extends: [.node]
+  image: node:22-bookworm
+  script:
+    # Phase 1 (web.md): add `pnpm gen:api && pnpm sync:fixtures && git diff --exit-code`
+    # once the generated files are byte-stable across platforms.
+    - pnpm typecheck && pnpm lint && pnpm test && pnpm build
+
+# Playwright against the mock (demo) build: `pnpm e2e` builds it and starts `next start`.
+# The image's browsers match @playwright/test 1.63.0 in web/package.json; bump them together.
+web-e2e:
+  extends: [.node]
+  image: mcr.microsoft.com/playwright:v1.63.0-noble
+  variables:
+    CI: "1"
+  script:
+    - pnpm e2e
+  artifacts:
+    when: on_failure
+    expire_in: 1 week
+    paths: [web/test-results/]

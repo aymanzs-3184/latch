@@ -1,0 +1,113 @@
+{
+ "key": "823548ce483a7a1bd8ca2070c59c3ed9e5dc657f13ac1cd0a0f2675216bf0288",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.maximum@2019-07-01",
+  "params": [
+   [
+    "rent_threshold",
+    "AUD_per_week"
+   ],
+   [
+    "cap_months",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   {
+    "heading": "Tenancy agreements to be in standard form",
+    "label": "rta1997vic s26 v087",
+    "text_sha": "5cff9adb71bfd24df343cc5dda6fe993ea07baad405bf966f7cb87a2b418b951"
+   },
+   {
+    "heading": "What is the maximum bond?",
+    "label": "rta1997vic s31 v087",
+    "text_sha": "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3"
+   },
+   {
+    "heading": "Application to increase maximum amount of bond",
+    "label": "rta1997vic s32 v087",
+    "text_sha": "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   },
+   {
+    "heading": "Tribunal may determine maximum bond",
+    "label": "rta1997vic s33 v087",
+    "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   },
+   {
+    "heading": "Not more than 1 bond is payable in respect of continuous occupation",
+    "label": "rta1997vic s34 v087",
+    "text_sha": "c69b322a0004550c3e1cea21aaf8c869e23de2f84ae753f79be968746bbf5391"
+   },
+   {
+    "heading": "Prescribed amount of rent payable under a standard form tenancy agreement for a fixed term of more than 5 years",
+    "label": "rtr2019vic s9 v002",
+    "text_sha": "d4e6949e043a43a7bd31c632675d012c2a74a18ebe2795220f33c0f389a84e01"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2019-07-01 to 2021-03-29 (end exclusive)",
+  "notes": "Section 31 states the one-month cap and the $350 weekly-rent threshold. It also includes qualifications not represented in the one-line rule: Tribunal orders under section 33, the landlord-principal-place-of-residence exemption, and a prescribed $760 amount for fixed terms of more than 5 years in the specified standard form tenancy agreement.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "rent_threshold",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "$350",
+     "version_label": "087"
+    },
+    "unit": "AUD_per_week",
+    "value": "350.00"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "cap_months",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text": "one month",
+     "version_label": "087"
+    },
+    "unit": "months",
+    "value": "1"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.maximum",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(1) Subject to this Act, a person must not demand or accept in relation to a tenancy agreement a bond the total of which exceeds-\n(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+    "version_label": "087"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+    "version_label": "087"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "(3) Subsection (1) does not apply to a tenancy agreement if the amount of rent payable under a tenancy agreement for 1 week exceeds-\n(a) $350; or\n(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+    "version_label": "087"
+   },
+   {
+    "act_id": "rtr2019vic",
+    "section_id": "9",
+    "text": "For the purposes of section 31(3)(b) of the Act, the prescribed amount for a tenancy agreement for a fixed term of more than 5 years in the standard form tenancy agreement prescribed for the purposes of section 26(1A)(b)(ii) of the Act is $760.",
+    "version_label": "002"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

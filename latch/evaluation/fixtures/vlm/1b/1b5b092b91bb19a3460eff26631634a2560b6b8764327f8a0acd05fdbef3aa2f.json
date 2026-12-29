@@ -1,0 +1,28 @@
+{
+  "model_id": "claude-cli:claude-opus-5-5",
+  "prompt_version": "extract_v1",
+  "response": {
+    "agreement_date": {
+      "as_printed": "13 December 2025",
+      "page": 1
+    },
+    "bond_amount": {
+      "as_printed": "$1,317.73",
+      "page": 1
+    },
+    "end_date": {
+      "as_printed": "17 June 2026",
+      "page": 1
+    },
+    "is_residential_rental_agreement": true,
+    "rent_amount": {
+      "as_printed": "$1,308.67",
+      "page": 1
+    },
+    "rent_period": "calendar_month",
+    "start_date": {
+      "as_printed": "18 December 2025",
+      "page": 1
+    }
+  }
+}

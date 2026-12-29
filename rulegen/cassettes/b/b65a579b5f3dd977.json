@@ -1,0 +1,79 @@
+{
+ "key": "b65a579b5f3dd977f344c9d2978ab84e979f6c8c3dd7b06ca29e43af9adb0ab1",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@2025-11-25",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 90 days notice",
+      "version_label": "111"
+     },
+     "unit": "days",
+     "value": "90"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-",
+     "version_label": "111"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more than an amount calculated using the specified method.",
+     "version_label": "111"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "111"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 113,
+    "label": "rta1997vic s44 v111",
+    "param": "min_notice_days",
+    "start": 90,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2025-11-25",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "rta1997vic s44 v111",
+    "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85"
+   ],
+   [
+    "rta1997vic s45 v111",
+    "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1"
+   ],
+   [
+    "rtr2021vic s21 v005",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ }
+}

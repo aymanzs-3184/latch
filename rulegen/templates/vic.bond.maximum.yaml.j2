@@ -1,0 +1,44 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: agreement_date
+{% set long_lease = "long_lease_threshold" in constants %}
+inputs:
+  required: [bond_amount]
+  optional: [other_security_amount]
+  derived: [weekly_rent, total_security{% if long_lease %}, fixed_term_over_5_years{% endif %}]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}{% if long_lease %}# A fixed term of more than 5 years has the long-lease threshold only in the long-term standard
+# form (s 26(1A)(b)(ii)); in the ordinary form it keeps rent_threshold. The lease's fields do not
+# say which form it is, so between the two thresholds the answer is undetermined, never a breach.
+not_applicable_when: "weekly_rent > (long_lease_threshold if fixed_term_over_5_years else rent_threshold)"
+undetermined_when: "fixed_term_over_5_years and weekly_rent > rent_threshold"
+{% else %}not_applicable_when: "weekly_rent > rent_threshold"
+{% endif %}compute:
+  cap: "round(weekly_rent * 52 / {{ weeks_divisor }} * cap_months, 2)"
+compute_note: >-
+  The Act caps the bond at cap_months months' rent, and a lease states rent weekly,
+  fortnightly or monthly. Converting between the two is an interpretive choice no instrument
+  makes, so it is pinned here: weekly rent x 52 / 12 per month, the method Consumer Affairs
+  Victoria publishes. The alternative (weekly / 7 x 365 / 12) gives 2694.05 on 620.00 against
+  2686.67 here, a divergence of 7.38. PENDING_LEGAL_REVIEW as an assumption, not as a value.
+  The cap is tested against total_security, the bond plus any other deposit the lease makes the
+  renter pay as security (a pet or key bond), because s 3 defines bond as any amount paid as
+  security for the renter's performance of the agreement.
+rounding: half_up
+tolerance: "{{ tolerance }}"
+breach_when: "total_security > cap + tolerance"
+severity: high
+params: [bond_amount, other_security_amount, total_security, cap, weekly_rent, rent_threshold{% if long_lease %}, long_lease_threshold{% endif %}]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

@@ -1,0 +1,132 @@
+{
+ "key": "74d03e79390f6a1fb4405b93b0f9cee3e66f4bdc4676eeb7e77f41dec0bd7133",
+ "model": "google/gemma3-12b-latch",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.maximum@2011-01-01",
+   "notes": "rent_threshold: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded; cap_months: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under the tenancy agreement for one month",
+      "version_label": "055"
+     },
+     "unit": "months",
+     "value": "1"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text": "apply to the Tribunal for an order determining the maximum amount of the bond",
+     "version_label": "055"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "cap_months",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 250,
+    "label": "rta1997vic s31 v055",
+    "param": "cap_months",
+    "start": 182,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemma3-12b-latch",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-17",
+ "request": {
+  "interval_id": "vic.bond.maximum@2011-01-01",
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   [
+    "rta1997vic s31 v055",
+    "be2aa0ca04d013a597a8813f0b6ead49fccc0c1bd578404557a3bd00c1fa214c"
+   ],
+   [
+    "rta1997vic s32 v055",
+    "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   ],
+   [
+    "rta1997vic s33 v055",
+    "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 250,
+   "extraction_class": "cap_months",
+   "extraction_text": "the amount of rent payable under the tenancy agreement for one month",
+   "start": 182,
+   "value": "1"
+  },
+  {
+   "end": 894,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "the amount of rent payable under a tenancy agreement for 1 week exceeds-$350",
+   "start": 822,
+   "value": "350.00"
+  },
+  {
+   "end": null,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "the rent payable for one week exceeds $640",
+   "start": null,
+   "value": "640.00"
+  },
+  {
+   "end": null,
+   "extraction_class": "cap_months",
+   "extraction_text": "the amount of rent payable for 3 weeks",
+   "start": null,
+   "value": "3"
+  },
+  {
+   "end": 1301,
+   "extraction_class": "structural_change",
+   "extraction_text": "apply to the Tribunal for an order determining the maximum amount of the bond",
+   "start": 1224,
+   "value": ""
+  }
+ ]
+}

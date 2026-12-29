@@ -1,0 +1,44 @@
+# Statements the zero-shot NLI classifier tests each clause against (latch/classifier/nli.py).
+#
+# For every clause the model scores "does this clause imply the statement?".
+# - category: the category whose best statement scores highest wins.
+# - review:   the clause is "worth asking about" when any statement here scores >= the
+#             threshold. These are questions a renter should ask, never legal conclusions.
+#
+# version 2 (2026-10-08): chosen on the DEV half of data/public/test-clauses.jsonl only
+# (compare_zero_shot --split dev); the test half is scored once, afterwards. Statements that
+# fired on ordinary dev clauses ("extra fee", "pay for repairs", "visitors") were dropped.
+# Change a statement and the model_id changes with it.
+version: 2
+category:
+  bond:
+    - The renter pays a bond or security deposit.
+    - The bond is lodged, claimed or refunded.
+  rent_increase:
+    - The rent will be increased.
+    - This is about raising the rent.
+  repairs:
+    - Something must be repaired or maintained.
+    - The renter must fix or pay for damage.
+  entry:
+    - The landlord or agent may enter the home.
+    - The renter must allow access or inspections.
+  fees:
+    - The renter must pay a fee or charge.
+    - The renter must pay for cleaning.
+  break_lease:
+    - The renter leaves before the lease ends.
+    - The renter ends the agreement.
+  other:
+    - This is a house rule about smoking, pets, parking, rubbish, storage or visitors.
+    - This is about how the renter may use the property.
+review:
+  - Someone can enter the property at any time or without notice.
+  - The renter will not get the bond back.
+  - The landlord can change the rent or the terms whenever they want.
+  - The rent can go up with very little notice.
+  - The renter must pay all the remaining rent if they leave early.
+  - The renter must keep paying rent after they leave.
+  - The renter must pay to re-let the property.
+  - The renter must buy insurance.
+  - The renter must tell the landlord when they go away.

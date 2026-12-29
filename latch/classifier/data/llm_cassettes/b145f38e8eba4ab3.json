@@ -1,0 +1,204 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "tr-0001",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0002",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0003",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0004",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0005",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0006",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0007",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0008",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0009",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0010",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0011",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0012",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0013",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0014",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0015",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0016",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0017",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "tr-0018",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0019",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0020",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0021",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0022",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0023",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0024",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0025",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0026",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0027",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0028",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0029",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0030",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0031",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0032",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0033",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0034",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0035",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0036",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0037",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0038",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0039",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0040",
+   "risk": "review"
+  }
+ ]
+}

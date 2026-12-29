@@ -1,0 +1,142 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0000",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0001",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0002",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0003",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0004",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "concern": "none",
+   "id": "c0005",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0006",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "concern": "none",
+   "id": "c0007",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "concern": "none",
+   "id": "c0008",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0009",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "concern": "none",
+   "id": "c0010",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0011",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "concern": "exit_cleaning",
+   "id": "c0012",
+   "risk": "review"
+  },
+  {
+   "category": "entry",
+   "concern": "entry_without_notice",
+   "id": "c0013",
+   "risk": "review"
+  },
+  {
+   "category": "bond",
+   "concern": "bond_holdback",
+   "id": "c0014",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "concern": "termination_restriction",
+   "id": "c0015",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "concern": "late_fee_penalty",
+   "id": "c0016",
+   "risk": "review"
+  },
+  {
+   "category": "rent_increase",
+   "concern": "rent_increase_term",
+   "id": "c0017",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "concern": "repair_shift",
+   "id": "c0018",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "concern": "occupant_restriction",
+   "id": "c0019",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0020",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0021",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0022",
+   "risk": "ok"
+  }
+ ]
+}

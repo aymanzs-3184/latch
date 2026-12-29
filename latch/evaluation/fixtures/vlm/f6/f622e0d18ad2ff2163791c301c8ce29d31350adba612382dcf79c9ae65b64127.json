@@ -1,0 +1,28 @@
+{
+  "model_id": "gpt-5.4-2026-03-05",
+  "prompt_version": "extract_v1",
+  "response": {
+    "agreement_date": {
+      "as_printed": "1/7/2025",
+      "page": 1
+    },
+    "bond_amount": {
+      "as_printed": "$3,000.00",
+      "page": 1
+    },
+    "end_date": {
+      "as_printed": "14/7/2026",
+      "page": 1
+    },
+    "is_residential_rental_agreement": true,
+    "rent_amount": {
+      "as_printed": "$620.00",
+      "page": 1
+    },
+    "rent_period": "week",
+    "start_date": {
+      "as_printed": "15/7/2025",
+      "page": 1
+    }
+  }
+}

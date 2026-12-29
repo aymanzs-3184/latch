@@ -1,0 +1,52 @@
+{
+ "key": "854d730801b442471211c584b37e17e49cfb0b72e8713e1928b88f02c85de435",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2011-01-01",
+  "params": [
+   [
+    "min_notice_days",
+    "days"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   {
+    "heading": "How much notice of rent increase is required?",
+    "label": "rta1997vic s44 v055",
+    "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   },
+   {
+    "heading": "Tenant may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v055",
+    "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2011-01-01/2011-09-01",
+  "notes": "The 60-day value is stated directly in s44(1). It does not depend on any other factor. This version uses the words 'landlord'/'tenant' rather than 'rental provider'/'renter'. Section 44 also has other requirements that sit next to the notice rule. These do not change how the notice period works, but a reviewer may want to check they are covered by other rules: the notice must be 'in the prescribed form' (that form is not supplied); one notice can cover only one increase (s44(2)); the notice must tell the tenant about their s45 right to complain within 30 days (s44(3)); a fixed-term agreement limits increases during the term (s44(4)); increases must be at least 6 months apart (s44(4A)); and a non-compliant increase is invalid (s44(5)).",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_notice_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord must give a tenant at least 60 days notice in the prescribed form of a proposed rent increase.",
+     "version_label": "055"
+    },
+    "unit": "days",
+    "value": "60"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_notice",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 1
+}

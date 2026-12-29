@@ -1,0 +1,62 @@
+{
+ "key": "6270857dba748bddd6e4bf445efde6033799b512907768ca5b07c545f7bb7cbc",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2026-09-09",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form—residential rental provider receives bond from renter",
+    "label": "rta1997vic s405 v114",
+    "text_sha": "a3165cedf7903ceb390233ea5f568b3e712159f2d0cb99e8a320b72c94253700"
+   },
+   {
+    "heading": "Bond lodgment form—renter pays bond to Authority",
+    "label": "rta1997vic s405A v114",
+    "text_sha": "6da10bf3826b8c4a3d158af7ff81cbb2f06b5e95ab4ca00a439a61f29e5112c0"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v114",
+    "text_sha": "4a417b58b4cca4dacf5fbaabb284275d53f05400d1cfb76b62260f317a37ca83"
+   },
+   {
+    "heading": "Service of documents",
+    "label": "rta1997vic s506 v114",
+    "text_sha": "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2026-09-09 to still in force (end exclusive)",
+  "notes": "Section 406(1) is the provision for a residential rental provider who receives an amount of bond from a renter. Section 406(2) separately states a 2 day period for a renter who has received a request under section 405A(5) to pay bond directly to the Authority; that is not the provider-receives-bond rule.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "within 10 business days after the amount of bond is received",
+     "version_label": "114"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 0
+}

@@ -1,0 +1,82 @@
+{
+ "key": "c44e1f3e79edbb0632e45ab7bfb549687dc65ec6c97be8b5c4505484901db3ca",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent.advance@2024-07-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "advance_months",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "weekly_advance_weeks",
+     "quote": null,
+     "unit": "weeks",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent.advance",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@2024-07-01",
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   [
+    "rta1997vic s26 v106",
+    "c01a0236a608afd777ed2c4c61fb140a2ce4a122a12022853ddc86ad27e76aeb"
+   ],
+   [
+    "rta1997vic s31 v106",
+    "627aaad17b5bbad9841651fd2f1cbb194f048d0b2c547ed5931bca585eb6de3e"
+   ],
+   [
+    "rta1997vic s33 v106",
+    "ca08b3c984b5f1ebdd7de5ec183805cd88175d12edb87e8d3ffe938af652d1d7"
+   ],
+   [
+    "rta1997vic s34 v106",
+    "44207b4a04cceecb1b404735b6f87ea01fd7b0e59002d460916a9382752f8aa8"
+   ],
+   [
+    "rta1997vic s40 v106",
+    "62ae28d8757342e3b20b288c7177419cbb020adc3e93b04b806bc2d1653443c8"
+   ],
+   [
+    "rta1997vic s41 v106",
+    "16975c9ca081e4abf789fd2817982090ac3551fc7591ef5b10363e7f22e5acd3"
+   ],
+   [
+    "rta1997vic s64 v106",
+    "dffc041083c2d9fb0fa0cefa6dd99e0de819c3899d7c2e11e4de7152c42daf55"
+   ],
+   [
+    "rtr2021vic s17 v002",
+    "864014d47c1764b8a2cbb0c10bf23b97567be9a114a22b5435bbdf45a02cd70b"
+   ]
+  ]
+ },
+ "spans": []
+}

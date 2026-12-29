@@ -1,0 +1,57 @@
+{
+ "key": "0b5f871f060e84cbd96ded2c1c09d97e23b17b2dc417507af7f7b33db8b87df9",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2021-03-29",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form",
+    "label": "rta1997vic s405 v098",
+    "text_sha": "855001d1ae336d02e0649ca4add2422b0b7ae386063b57b3c7776af5a75d014b"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v098",
+    "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9"
+   },
+   {
+    "heading": "Service of documents",
+    "label": "rta1997vic s506 v098",
+    "text_sha": "19ca9ab87fc9017cdf4ac6d5fb0c17e567a8d44609ca556b19fd557f3ed85d26"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+  "notes": "",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+     "version_label": "098"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 1
+}

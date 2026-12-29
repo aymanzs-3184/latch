@@ -1,0 +1,35 @@
+version: 1
+categories:
+  bond: Amount, payment, lodgement or deductions from the bond.
+  rent_increase: When and how rent can increase; notice of increase.
+  repairs: Repairs, responsibility, urgency and costs.
+  entry: Access by the rental provider or agent; notice and inspections.
+  fees: Charges other than rent and bond, including cleaning, keys and administration.
+  break_lease: Ending early, reletting and lease-break costs.
+  other: Utilities, pets, gardens, parking and other general terms.
+risk:
+  ok: No particular reason to ask about this clause on its own.
+  review: A reasonable renter should ask about this clause before signing.
+examples:
+  note: AI-generated illustrations only; not human annotations or evaluation data.
+  bond:
+    ok: The bond receipt will be given to the renter.
+    review: The whole bond will be retained whenever the renter leaves early.
+  rent_increase:
+    ok: Any rent increase will be notified in writing.
+    review: The rental provider may increase the rent whenever they choose.
+  repairs:
+    ok: The renter can report repairs to the agent.
+    review: The renter must pay for every repair regardless of its cause.
+  entry:
+    ok: The parties will arrange access for a repair appointment.
+    review: The agent may enter at any time without notifying the renter.
+  fees:
+    ok: There is no additional administration charge.
+    review: A monthly administration fee is payable in addition to rent.
+  break_lease:
+    ok: Contact the agent to discuss options for ending the tenancy early.
+    review: Leaving early requires payment of all remaining rent in one lump sum.
+  other:
+    ok: One car space is included in the agreement.
+    review: The rental provider may change all additional terms without discussion.

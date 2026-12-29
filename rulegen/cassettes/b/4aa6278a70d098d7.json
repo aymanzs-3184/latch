@@ -1,0 +1,78 @@
+{
+ "key": "4aa6278a70d098d755cb865622b9927e8ef4949c3affa97a8a16c228f7758c83",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.lodgement@2026-09-09",
+   "notes": "lodge_within_business_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "lodge_within_business_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "406",
+      "text": "within 10 business days after the amount of bond is received",
+      "version_label": "114"
+     },
+     "unit": "business_days",
+     "value": "10"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.lodgement",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "If a renter has received a request under section 405A(5) to pay an amount of bond directly to the Authority, the renter must pay the amount of bond to the Authority within 2 days after receiving the request.",
+     "version_label": "114"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "lodge_within_business_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 230,
+    "label": "rta1997vic s406 v114",
+    "param": "lodge_within_business_days",
+    "start": 170,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2026-09-09",
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   [
+    "rta1997vic s405 v114",
+    "a3165cedf7903ceb390233ea5f568b3e712159f2d0cb99e8a320b72c94253700"
+   ],
+   [
+    "rta1997vic s405A v114",
+    "6da10bf3826b8c4a3d158af7ff81cbb2f06b5e95ab4ca00a439a61f29e5112c0"
+   ],
+   [
+    "rta1997vic s406 v114",
+    "4a417b58b4cca4dacf5fbaabb284275d53f05400d1cfb76b62260f317a37ca83"
+   ],
+   [
+    "rta1997vic s506 v114",
+    "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140"
+   ]
+  ]
+ }
+}

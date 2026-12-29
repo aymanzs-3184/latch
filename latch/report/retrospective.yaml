@@ -1,0 +1,14 @@
+# Provisions inserted with retrospective effect (P7.1, docs/plans/phase-7-plan.md).
+#
+# The legal corpus dates a section's text from the version that first printed it
+# (`text_from`), but the law deems it in force from an earlier day (`in_force_from`). For an
+# anchor date in [in_force_from, text_from) the composer quotes the text as inserted and labels
+# it "as inserted with effect from <in_force_from>" instead of "unavailable".
+#
+# Each entry must match a rule's grounded in-force window in rulegen's evidence
+# (`resolutions.in_force`); tests/architecture/test_report_disclosures.py checks that.
+- act_id: rta1997vic
+  section_id: "539"
+  in_force_from: 2020-03-29
+  text_from: 2020-04-25  # v092, which inserted Part 16
+  ground: "s 535 (v092): This Part has effect and is taken always to have had effect on and after 29 March 2020."

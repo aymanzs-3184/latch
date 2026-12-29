@@ -1,0 +1,54 @@
+{
+ "key": "feb93b72d3881f3c331c2cf1ec27340d4c6049de181016e555974edc0ad3390b",
+ "model": "gpt-5",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent.advance@current",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "advance_months",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "weekly_advance_weeks",
+     "quote": null,
+     "unit": "weeks",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent.advance",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [],
+  "model": "gpt-5",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@current",
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   [
+    "cav_paying_rent spage v2026-10-21",
+    "fdc1d54441a528f236d0016de94fb00ef2a0908ccabd6f50ffe7611f20429323"
+   ]
+  ]
+ },
+ "spans": []
+}

@@ -1,0 +1,10 @@
+{
+ "hypothesis": "Notice of a rent increase must be given at least 90 days before it takes effect.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+ "probabilities": {
+  "contradiction": 3.9e-05,
+  "entailment": 0.971202,
+  "neutral": 0.028758
+ }
+}

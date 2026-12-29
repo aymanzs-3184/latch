@@ -1,0 +1,1172 @@
+{
+ "act_version": 111,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "111",
+  "version_no": 111
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "failed",
+  "V6": "inconclusive",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s40 v111",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s41 v111",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V2",
+   "detail": "found in rtr2021vic s17 v005",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V3",
+   "detail": "1 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V3",
+   "detail": "2 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V3",
+   "detail": "900.00 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 1 (gpt-5)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V5",
+   "detail": "route A read '2'; route B returned no grounded value (weekly_advance_weeks: span did not align exactly)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "failed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V5",
+   "detail": "route A read '900.00'; route B returned no grounded value",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "failed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V6",
+   "detail": "cav_paying_rent: ",
+   "name": "the current value agrees with official guidance",
+   "outcome": "inconclusive",
+   "param": "advance_months"
+  },
+  {
+   "check": "V6",
+   "detail": "cav_paying_rent: ",
+   "name": "the current value agrees with official guidance",
+   "outcome": "inconclusive",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V6",
+   "detail": "cav_paying_rent: ",
+   "name": "the current value agrees with official guidance",
+   "outcome": "inconclusive",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s40 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s41 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V7",
+   "detail": "rtr2021vic s17 v005 body found in an independent raw-XML read of the authorised DOCX (v005.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2025-11-25 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "open interval: no end to check",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'A renter cannot be asked to pay rent more than 1 month in advance.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'Where rent is payable weekly, a renter cannot be asked to pay rent more than 2 weeks in advance.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'The limit on the bond does not apply if the weekly rent is more than $900.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (1)",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (2)",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (900.00)",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent.advance: 4 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent.advance: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent.advance: 48 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent.advance v4 advance_months 1->2 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "advance_months"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent.advance v4 rent_threshold 900.00->901.00 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent.advance v4 weekly_advance_weeks 2->3 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "weekly_advance_weeks"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent.advance v4 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2025-11-25",
+ "effective_to": null,
+ "enabled": false,
+ "enabled_blocked_by": [
+  "advance_months: V6:inconclusive",
+  "weekly_advance_weeks: V5:failed, V6:inconclusive",
+  "rent_threshold: V5:failed, V6:inconclusive"
+ ],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=claude-cli:claude-opus-5-5",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "111",
+    "version_no": 111
+   },
+   "dates": [
+    "2025-11-25",
+    "2025-12-09",
+    "2025-12-10",
+    "2026-02-10",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-05-01",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-09-09"
+   ],
+   "end": null,
+   "interval_id": "vic.rent.advance@2025-11-25",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2025-11-25",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "26",
+     "text_sha": "c01a0236a608afd777ed2c4c61fb140a2ce4a122a12022853ddc86ad27e76aeb",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/34"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text_sha": "627aaad17b5bbad9841651fd2f1cbb194f048d0b2c547ed5931bca585eb6de3e",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/34",
+      "ref:rta1997vic/40",
+      "ref:rtr2021vic/17"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "33",
+     "text_sha": "ca08b3c984b5f1ebdd7de5ec183805cd88175d12edb87e8d3ffe938af652d1d7",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/31"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "34",
+     "text_sha": "44207b4a04cceecb1b404735b6f87ea01fd7b0e59002d460916a9382752f8aa8",
+     "version_label": "111",
+     "via": [
+      "ref:rtr2021vic/17"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "40",
+     "text_sha": "0d9169c3485b468f86bf934b3dc74729c66043f1fb642fcae5b1b6f62dc47223",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/41",
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "41",
+     "text_sha": "62d056278a9e66db1b0edda9b12699f0e147f494ba03e7c76d4958360d5066b9",
+     "version_label": "111",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "64",
+     "text_sha": "dffc041083c2d9fb0fa0cefa6dd99e0de819c3899d7c2e11e4de7152c42daf55",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/34"
+     ]
+    },
+    {
+     "act_id": "rtr2021vic",
+     "section_id": "17",
+     "text_sha": "864014d47c1764b8a2cbb0c10bf23b97567be9a114a22b5435bbdf45a02cd70b",
+     "version_label": "005",
+     "via": [
+      "prescribed:rta1997vic/31",
+      "prescribed:rta1997vic/34",
+      "seed"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "rent_threshold: s40(2) points to the amount prescribed for s31. The value comes from rtr2021 r17, which is in the supplied sections. Its Note says s40 uses this same amount. The regulation prints \"$900\" with no 'per week'. The weekly basis comes from s40(2) (\"rent payable for each week\") and s31(3) (\"weekly amount of rent\"). I filled defined_by_reference as well because the Act itself defers the figure to the regulations.\n\nStructural points for review: (a) s40(1) and s41 prohibit soliciting or inviting advance rent, and the rule description says 'require'. (b) s40(3) is a separate ban on accepting unsolicited offers of more than one month in advance. The s40(2) threshold exception covers only subsection (1), so the text gives no exception to s40(3) above the threshold. (c) s41 applies 'Despite section 40' and has no threshold exception of its own. The text does not say whether the s40(2) threshold limits s41. (d) s40(3) sets different penalties for natural persons and bodies corporate.; s40(2) does not state the threshold itself. It points to the amount prescribed for s31, and the supplied reg 17 of rtr2021vic sets that amount at $900. Reg 17's own note confirms that s40 refers to this amount, so the value comes from supplied text, not outside knowledge. Structural points: (a) the threshold exception in s40(2) covers only s40(1), the ban on soliciting. It does not cover s40(3), a separate ban on accepting unsolicited offers more than one month in advance, which also has a higher penalty for a body corporate. (b) s41 applies 'Despite section 40' and has no threshold exception of its own, so whether the $900 threshold limits the 2-week rule depends on interpretation. (c) The rule description says 'require', but the Act's words are 'solicit or otherwise invite' and 'accept'.; The rent threshold is set by reference. s40(2) points to \"the amount of rent prescribed for the purposes of section 31\", and the supplied regulation rtr2021vic s17 v005 sets that amount at $900. s17 is worded as being \"for the purposes of section 31(3)\", and its Note confirms that s40 refers to the same amount. Structural points for review: (a) s40(3) is a separate ban on accepting an unsolicited or uninvited offer of rent more than one month in advance. It also binds the provider's agent and carries a higher penalty for a body corporate. The threshold exemption in s40(2) is written to cover only subsection (1), so on its face the threshold does not exempt the s40(3) acceptance ban. The rule description does not cover this. (b) s41 applies \"Despite section 40\" and contains no threshold exemption of its own, so the 2-week limit for rent payable weekly or more often appears to apply whatever the rent amount. (c) The provisions use \"solicit or otherwise invite\" (s40(1), s41) and \"accept\" (s40(3)), not the description's word \"require\". s31, s33, s34 and s64 are about bond and modifications, and no values were taken from them.",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/242": "rooming houses: rent in advance on abandoned premises; other tenancy type (parallel regime)",
+   "rta1997vic/91ZH": "rent paid in advance when premises are abandoned; what happens to it at the end, not how much may be asked for"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "does not apply if the amount of rent payable for each week",
+    "principle": "Project Blue Sky (s 40(1) and (2) read together)",
+    "quote": "rta1997vic s40 v111",
+    "reason": "s 40(2) disapplies the one-month limit above the rent threshold; the template's not_applicable_when is that exception, for rent payable fortnightly or monthly only (s 41 applies despite s 40, next resolution).",
+    "section_id": "40",
+    "treatment": "modelled"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "must not accept an unsolicited or otherwise uninvited offer",
+    "principle": "Project Blue Sky (each subsection given its own effect)",
+    "quote": "rta1997vic s40 v111",
+    "reason": "s 40(3) (from 2025) bars accepting an offer of more than a month in advance that the renter made unasked. A lease term requiring advance rent is the rental provider's own request, which s 40(1) and s 41 govern; what the renter offered outside the lease is not something the lease shows.",
+    "section_id": "40",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "Despite section 40",
+    "principle": "lex specialis (s 41 says it applies despite s 40); Project Blue Sky",
+    "quote": "rta1997vic s41 v111",
+    "reason": "Where rent is payable for a period of 1 week or less, s 41 limits rent in advance to 2 weeks whatever the rent, and the s 40(2) threshold does not lift it. The template applies weekly_advance_weeks to rent_period \"week\" with no threshold; the lease's rent_period has no period shorter than a week.",
+    "section_id": "41",
+    "treatment": "modelled"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "advance_months": 3,
+   "rent_threshold": 3,
+   "weekly_advance_weeks": 3
+  },
+  "model": "claude-cli:claude-opus-5-5",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2025-11-25/open",
+    "notes": "rent_threshold: s40(2) points to the amount prescribed for s31. The value comes from rtr2021 r17, which is in the supplied sections. Its Note says s40 uses this same amount. The regulation prints \"$900\" with no 'per week'. The weekly basis comes from s40(2) (\"rent payable for each week\") and s31(3) (\"weekly amount of rent\"). I filled defined_by_reference as well because the Act itself defers the figure to the regulations.\n\nStructural points for review: (a) s40(1) and s41 prohibit soliciting or inviting advance rent, and the rule description says 'require'. (b) s40(3) is a separate ban on accepting unsolicited offers of more than one month in advance. The s40(2) threshold exception covers only subsection (1), so the text gives no exception to s40(3) above the threshold. (c) s41 applies 'Despite section 40' and has no threshold exception of its own. The text does not say whether the s40(2) threshold limits s41. (d) s40(3) sets different penalties for natural persons and bodies corporate.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "advance_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "40",
+       "text": "A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+       "version_label": "111"
+      },
+      "unit": "months",
+      "value": "1"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "weekly_advance_weeks",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "41",
+       "text": "Despite section 40, a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+       "version_label": "111"
+      },
+      "unit": "weeks",
+      "value": "2"
+     },
+     {
+      "defined_by_reference": "the amount of rent prescribed for the purposes of section 31",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rtr2021vic",
+       "section_id": "17",
+       "text": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+       "version_label": "005"
+      },
+      "unit": "AUD_per_week",
+      "value": "900.00"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent.advance",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "41",
+      "text": "Despite section 40,",
+      "version_label": "111"
+     }
+    ]
+   },
+   {
+    "interval_id": "2025-11-25/open",
+    "notes": "s40(2) does not state the threshold itself. It points to the amount prescribed for s31, and the supplied reg 17 of rtr2021vic sets that amount at $900. Reg 17's own note confirms that s40 refers to this amount, so the value comes from supplied text, not outside knowledge. Structural points: (a) the threshold exception in s40(2) covers only s40(1), the ban on soliciting. It does not cover s40(3), a separate ban on accepting unsolicited offers more than one month in advance, which also has a higher penalty for a body corporate. (b) s41 applies 'Despite section 40' and has no threshold exception of its own, so whether the $900 threshold limits the 2-week rule depends on interpretation. (c) The rule description says 'require', but the Act's words are 'solicit or otherwise invite' and 'accept'.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "advance_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "40",
+       "text": "A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+       "version_label": "111"
+      },
+      "unit": "months",
+      "value": "1"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "weekly_advance_weeks",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "41",
+       "text": "more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+       "version_label": "111"
+      },
+      "unit": "weeks",
+      "value": "2"
+     },
+     {
+      "defined_by_reference": "the amount of rent prescribed for the purposes of section 31",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rtr2021vic",
+       "section_id": "17",
+       "text": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+       "version_label": "005"
+      },
+      "unit": "AUD_per_week",
+      "value": "900.00"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent.advance",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "41",
+      "text": "Despite section 40, a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance",
+      "version_label": "111"
+     }
+    ]
+   },
+   {
+    "interval_id": "2025-11-25",
+    "notes": "The rent threshold is set by reference. s40(2) points to \"the amount of rent prescribed for the purposes of section 31\", and the supplied regulation rtr2021vic s17 v005 sets that amount at $900. s17 is worded as being \"for the purposes of section 31(3)\", and its Note confirms that s40 refers to the same amount. Structural points for review: (a) s40(3) is a separate ban on accepting an unsolicited or uninvited offer of rent more than one month in advance. It also binds the provider's agent and carries a higher penalty for a body corporate. The threshold exemption in s40(2) is written to cover only subsection (1), so on its face the threshold does not exempt the s40(3) acceptance ban. The rule description does not cover this. (b) s41 applies \"Despite section 40\" and contains no threshold exemption of its own, so the 2-week limit for rent payable weekly or more often appears to apply whatever the rent amount. (c) The provisions use \"solicit or otherwise invite\" (s40(1), s41) and \"accept\" (s40(3)), not the description's word \"require\". s31, s33, s34 and s64 are about bond and modifications, and no values were taken from them.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "advance_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "40",
+       "text": "A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+       "version_label": "111"
+      },
+      "unit": "months",
+      "value": "1"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "weekly_advance_weeks",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "41",
+       "text": "a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+       "version_label": "111"
+      },
+      "unit": "weeks",
+      "value": "2"
+     },
+     {
+      "defined_by_reference": "the amount of rent prescribed for the purposes of section 31",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rtr2021vic",
+       "section_id": "17",
+       "text": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+       "version_label": "005"
+      },
+      "unit": "AUD_per_week",
+      "value": "900.00"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent.advance",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "41",
+      "text": "Despite section 40,",
+      "version_label": "111"
+     }
+    ]
+   }
+  ]
+ },
+ "route_b": {
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent.advance@2025-11-25",
+   "notes": "weekly_advance_weeks: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "advance_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "40",
+      "text": "more than 1 month in advance",
+      "version_label": "111"
+     },
+     "unit": "months",
+     "value": "1"
+    },
+    {
+     "defined_by_reference": null,
+     "name": "weekly_advance_weeks",
+     "quote": null,
+     "unit": "weeks",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent.advance",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [
+  {
+   "missing": null,
+   "snapshot": "2026-10-21",
+   "source": "cav_paying_rent",
+   "values": {
+    "advance_months": null,
+    "rent_threshold": null,
+    "weekly_advance_weeks": null
+   }
+  }
+ ],
+ "rule_id": "vic.rent.advance",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "41",
+   "text": "Despite section 40,",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "41",
+   "text": "Despite section 40, a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "40",
+   "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "41",
+   "text": "Despite section 40,",
+   "version_label": "111"
+  }
+ ],
+ "values": {
+  "advance_months": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s40 v111",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V3",
+     "detail": "1 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 1 (gpt-5)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V6",
+     "detail": "cav_paying_rent: ",
+     "name": "the current value agrees with official guidance",
+     "outcome": "inconclusive",
+     "param": "advance_months"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s40 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2025-11-25 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "open interval: no end to check",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'A renter cannot be asked to pay rent more than 1 month in advance.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (1)",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: 4 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent.advance: 48 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 advance_months 1->2 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "advance_months"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "40",
+    "text": "A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+    "version_label": "111"
+   },
+   "status": "PENDING_LEGAL_REVIEW",
+   "unit": "months",
+   "value": "1"
+  },
+  "rent_threshold": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rtr2021vic s17 v005",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V3",
+     "detail": "900.00 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V5",
+     "detail": "route A read '900.00'; route B returned no grounded value",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "failed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V6",
+     "detail": "cav_paying_rent: ",
+     "name": "the current value agrees with official guidance",
+     "outcome": "inconclusive",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V7",
+     "detail": "rtr2021vic s17 v005 body found in an independent raw-XML read of the authorised DOCX (v005.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2025-11-25 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "open interval: no end to check",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'The limit on the bond does not apply if the weekly rent is more than $900.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (900.00)",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: 4 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent.advance: 48 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 rent_threshold 900.00->901.00 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": "the amount of rent prescribed for the purposes of section 31",
+   "quote": {
+    "act_id": "rtr2021vic",
+    "section_id": "17",
+    "text": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+    "version_label": "005"
+   },
+   "status": "PENDING_LEGAL_REVIEW",
+   "unit": "AUD_per_week",
+   "value": "900.00"
+  },
+  "weekly_advance_weeks": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s41 v111",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V3",
+     "detail": "2 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V5",
+     "detail": "route A read '2'; route B returned no grounded value (weekly_advance_weeks: span did not align exactly)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "failed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V6",
+     "detail": "cav_paying_rent: ",
+     "name": "the current value agrees with official guidance",
+     "outcome": "inconclusive",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s41 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2025-11-25 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "open interval: no end to check",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'Where rent is payable weekly, a renter cannot be asked to pay rent more than 2 weeks in advance.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (2)",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: 4 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent.advance: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent.advance: 48 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 weekly_advance_weeks 2->3 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "weekly_advance_weeks"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent.advance v4 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "41",
+    "text": "Despite section 40, a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+    "version_label": "111"
+   },
+   "status": "PENDING_LEGAL_REVIEW",
+   "unit": "weeks",
+   "value": "2"
+  }
+ },
+ "version": 4
+}

@@ -1,0 +1,104 @@
+{
+ "key": "0872847597dab0c96b2fd7060bbcf3d6ba58868f45e3ae2ee5e34f0d4dcff8df",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_frequency@2025-11-25",
+   "notes": "min_months_between: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at intervals of less than 12 months",
+      "version_label": "111"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-",
+     "version_label": "111"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 1214,
+    "label": "rta1997vic s44 v111",
+    "param": "min_months_between",
+    "start": 1179,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2025-11-25",
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v111",
+    "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85"
+   ],
+   [
+    "rta1997vic s45 v111",
+    "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1"
+   ],
+   [
+    "rtr2021vic s21 v005",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 769,
+   "extraction_class": "structural_change",
+   "extraction_text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-",
+   "start": 622,
+   "value": ""
+  },
+  {
+   "end": 1214,
+   "extraction_class": "min_months_between",
+   "extraction_text": "at intervals of less than 12 months",
+   "start": 1179,
+   "value": "12"
+  },
+  {
+   "end": 1715,
+   "extraction_class": "structural_change",
+   "extraction_text": "For the purposes of this section, rent is not increased merely because- (a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs; and (b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that residential rental agreement.",
+   "start": 1221,
+   "value": ""
+  },
+  {
+   "end": null,
+   "extraction_class": "min_months_between",
+   "extraction_text": "A residential rental provider must not increase the rent payable under a residential rental agreement more than once in any 12-month period.",
+   "start": null,
+   "value": "12"
+  }
+ ]
+}

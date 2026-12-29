@@ -1,0 +1,31 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: notice_date
+inputs:
+  required: [increase_effective_date]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}compute:
+  notice_days: "days_between(notice_date, increase_effective_date)"
+compute_note: >-
+  "At least N days notice" is read as N clear days between the notice and the day the increase
+  takes effect, so days_between counts the increase day and not the notice day. Which end of a
+  period is counted is a question of statutory interpretation that s 44 does not answer, so it
+  is pinned here and listed in the legal worklist. The engine never asks whether the notice was
+  validly given, only how many days it allowed.
+tolerance: "0.00"
+breach_when: "notice_days < min_notice_days"
+severity: high
+params: [notice_days, min_notice_days]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

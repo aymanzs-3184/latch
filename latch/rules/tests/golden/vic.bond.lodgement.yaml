@@ -1,0 +1,35 @@
+# Engine-mechanics cases for vic.bond.lodgement, run against tests/fixtures/pack/.
+# Test pack: v1 from 2021-03-29; lodge within 10 VIC business days after the bond was paid.
+# Anchor = bond_paid_date. bond_lodged_date is a student-typed event date.
+#
+# Cases using bond_lodged_date are skipped until contract 1.1.0 adds it to Timeline.
+
+- name: tenth_business_day
+  timeline: { agreement_date: 2026-08-20, assessment_date: 2026-09-28, bond_paid_date: 2026-09-01, bond_lodged_date: 2026-09-15 }
+  expect: { outcome: compliant, rule_version: 1, computed: { lodge_by: "2026-09-15" } }
+
+- name: eleventh_business_day
+  timeline: { agreement_date: 2026-08-20, assessment_date: 2026-09-28, bond_paid_date: 2026-09-01, bond_lodged_date: 2026-09-16 }
+  expect: { outcome: breach, params: { bond_lodged_date: "2026-09-16", lodge_by: "2026-09-15" } }
+
+- name: christmas_and_new_year_skipped
+  # 25 Dec, 28 Dec (Boxing Day substitute) and 1 Jan aren't business days.
+  timeline: { agreement_date: 2026-12-01, assessment_date: 2027-01-20, bond_paid_date: 2026-12-22, bond_lodged_date: 2027-01-08 }
+  expect: { outcome: compliant, computed: { lodge_by: "2027-01-08" } }
+
+- name: day_before_v1
+  timeline: { agreement_date: 2021-03-01, assessment_date: 2026-09-28, bond_paid_date: 2021-03-28, bond_lodged_date: 2021-04-01 }
+  expect: { outcome: not_assessed, reason_code: no_version_in_force }
+
+- name: no_bond_paid_date
+  timeline: { agreement_date: 2026-08-20, assessment_date: 2026-09-28 }
+  expect: { outcome: insufficient_data, reason_code: "missing_anchor:bond_paid_date" }
+
+- name: no_bond_lodged_date
+  timeline: { agreement_date: 2026-08-20, assessment_date: 2026-09-28, bond_paid_date: 2026-09-01 }
+  expect: { outcome: insufficient_data, reason_code: "missing_input:bond_lodged_date" }
+
+- name: production_mode_disabled
+  mode: production
+  timeline: { agreement_date: 2026-08-20, assessment_date: 2026-09-28, bond_paid_date: 2026-09-01 }
+  expect: { outcome: not_assessed, reason_code: disabled, flagged: false }

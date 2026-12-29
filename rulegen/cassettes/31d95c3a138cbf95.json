@@ -1,0 +1,133 @@
+{
+ "key": "31d95c3a138cbf9558fcce56a4ecad51cc333afda8ff9b104fe5a7c2450215df",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent.advance@2025-11-25",
+  "params": [
+   [
+    "advance_months",
+    "months"
+   ],
+   [
+    "weekly_advance_weeks",
+    "weeks"
+   ],
+   [
+    "rent_threshold",
+    "AUD_per_week"
+   ]
+  ],
+  "rule_id": "vic.rent.advance",
+  "sections": [
+   {
+    "heading": "Residential rental agreements to be in standard form",
+    "label": "rta1997vic s26 v111",
+    "text_sha": "c01a0236a608afd777ed2c4c61fb140a2ce4a122a12022853ddc86ad27e76aeb"
+   },
+   {
+    "heading": "What is the maximum bond?",
+    "label": "rta1997vic s31 v111",
+    "text_sha": "627aaad17b5bbad9841651fd2f1cbb194f048d0b2c547ed5931bca585eb6de3e"
+   },
+   {
+    "heading": "Tribunal may determine maximum bond",
+    "label": "rta1997vic s33 v111",
+    "text_sha": "ca08b3c984b5f1ebdd7de5ec183805cd88175d12edb87e8d3ffe938af652d1d7"
+   },
+   {
+    "heading": "Not more than 1 bond is payable in respect of continuous occupation",
+    "label": "rta1997vic s34 v111",
+    "text_sha": "44207b4a04cceecb1b404735b6f87ea01fd7b0e59002d460916a9382752f8aa8"
+   },
+   {
+    "heading": "Limit on rent in advance",
+    "label": "rta1997vic s40 v111",
+    "text_sha": "0d9169c3485b468f86bf934b3dc74729c66043f1fb642fcae5b1b6f62dc47223"
+   },
+   {
+    "heading": "Rent in advance under weekly residential rental agreement",
+    "label": "rta1997vic s41 v111",
+    "text_sha": "62d056278a9e66db1b0edda9b12699f0e147f494ba03e7c76d4958360d5066b9"
+   },
+   {
+    "heading": "Modifications to rented premises",
+    "label": "rta1997vic s64 v111",
+    "text_sha": "dffc041083c2d9fb0fa0cefa6dd99e0de819c3899d7c2e11e4de7152c42daf55"
+   },
+   {
+    "heading": "Amount of rent for which maximum bond does not apply",
+    "label": "rtr2021vic s17 v005",
+    "text_sha": "864014d47c1764b8a2cbb0c10bf23b97567be9a114a22b5435bbdf45a02cd70b"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2025-11-25",
+  "notes": "The rent threshold is set by reference. s40(2) points to \"the amount of rent prescribed for the purposes of section 31\", and the supplied regulation rtr2021vic s17 v005 sets that amount at $900. s17 is worded as being \"for the purposes of section 31(3)\", and its Note confirms that s40 refers to the same amount. Structural points for review: (a) s40(3) is a separate ban on accepting an unsolicited or uninvited offer of rent more than one month in advance. It also binds the provider's agent and carries a higher penalty for a body corporate. The threshold exemption in s40(2) is written to cover only subsection (1), so on its face the threshold does not exempt the s40(3) acceptance ban. The rule description does not cover this. (b) s41 applies \"Despite section 40\" and contains no threshold exemption of its own, so the 2-week limit for rent payable weekly or more often appears to apply whatever the rent amount. (c) The provisions use \"solicit or otherwise invite\" (s40(1), s41) and \"accept\" (s40(3)), not the description's word \"require\". s31, s33, s34 and s64 are about bond and modifications, and no values were taken from them.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "advance_months",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "40",
+     "text": "A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+     "version_label": "111"
+    },
+    "unit": "months",
+    "value": "1"
+   },
+   {
+    "defined_by_reference": null,
+    "name": "weekly_advance_weeks",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "41",
+     "text": "a residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 2 weeks in advance if the period in respect of which rent is payable under that agreement is not more than 1 week.",
+     "version_label": "111"
+    },
+    "unit": "weeks",
+    "value": "2"
+   },
+   {
+    "defined_by_reference": "the amount of rent prescribed for the purposes of section 31",
+    "name": "rent_threshold",
+    "quote": {
+     "act_id": "rtr2021vic",
+     "section_id": "17",
+     "text": "For the purposes of section 31(3) of the Act, the prescribed amount is $900.",
+     "version_label": "005"
+    },
+    "unit": "AUD_per_week",
+    "value": "900.00"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent.advance",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "40",
+    "text": "(3) A residential rental provider or the provider's agent must not accept an unsolicited or otherwise uninvited offer of payment of rent under a residential rental agreement more than one month in advance.",
+    "version_label": "111"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "40",
+    "text": "(2) Subsection (1) does not apply if the amount of rent payable for each week under the residential rental agreement exceeds the amount of rent prescribed for the purposes of section 31.",
+    "version_label": "111"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "41",
+    "text": "Despite section 40,",
+    "version_label": "111"
+   }
+  ]
+ },
+ "sample_ix": 2
+}

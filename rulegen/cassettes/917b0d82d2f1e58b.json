@@ -1,0 +1,70 @@
+{
+ "key": "917b0d82d2f1e58b02cc69fe7b1fa5c9eb03f032ecf55cfd63952e8cbbe5477b",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@2021-03-29",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v098",
+    "text_sha": "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v098",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v001",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+  "notes": "The minimum interval is stated in section 44(4A). Section 44(4B) qualifies when rent is not treated as increased for this section, and section 44(4) adds fixed-term agreement limits.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "098"
+    },
+    "unit": "months",
+    "value": "12"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.frequency",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that住宅 rental",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more than",
+    "version_label": "098"
+   }
+  ]
+ },
+ "sample_ix": 2
+}

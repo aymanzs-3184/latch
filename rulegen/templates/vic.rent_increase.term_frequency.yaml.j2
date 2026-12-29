@@ -1,0 +1,32 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: assessment_date
+inputs:
+  required: []
+  stated: [increase_interval]
+  derived: [increase_interval_months]
+constants:
+{% for name, c in constants.items() %}  {{ name }}: { value: "{{ c.value }}", status: {{ c.status }}{% if c.source %}, source: { act_id: {{ c.source.act_id }}, section_id: "{{ c.source.section_id }}", version_no: {{ c.source.version_no }} }{% endif %} }
+{% endfor %}compute: {}
+compute_note: >-
+  A lease term letting the rent rise more often than s 44(4A) allows is tested against the law
+  in force on the day the lease is checked, because that is the law any increase under it would
+  have to meet (a term inconsistent with the Act has no effect: s 27). Days and weeks are
+  converted at 365 days to 12 months (latch/rules/derive.py), so 52 weeks is short of 12 months;
+  "at any time" is 0. PENDING_LEGAL_REVIEW as an assumption, not as a value.
+tolerance: "0.00"
+breach_when: "increase_interval_months < min_months_between"
+severity: medium
+params: [increase_interval, increase_interval_months, min_months_between]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

@@ -1,0 +1,719 @@
+{
+ "act_version": 55,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "055",
+  "version_no": 55
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "not_applicable",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "not_applicable"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v055",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V3",
+   "detail": "6 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 6 (google/gemini-2.5-pro)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2011-01-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2011-09-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'Rent cannot be increased more than once every 6 months.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V9",
+   "detail": "first version",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "not_applicable",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.frequency: 4 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.frequency: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.frequency: 22 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v1 min_months_between 6->7 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v1 min_months_between 6->12 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v1 effective_to 2019-06-19->2019-06-20 caught by V8, V1",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2011-01-01",
+ "effective_to": "2019-06-19",
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=gpt-5.5-2026-04-23",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "055",
+    "version_no": 55
+   },
+   "dates": [
+    "2011-01-01",
+    "2011-06-01",
+    "2011-06-08"
+   ],
+   "end": "2011-09-01",
+   "interval_id": "vic.rent_increase.frequency@2011-01-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2011-01-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "055",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "055",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rtr2008vic",
+    "version_label": "004",
+    "version_no": 4
+   },
+   "dates": [
+    "2011-09-01",
+    "2011-09-05",
+    "2011-12-01"
+   ],
+   "end": "2012-01-01",
+   "interval_id": "vic.rent_increase.frequency@2011-09-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2011-09-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "057",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "057",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2008vic",
+     "section_id": "20",
+     "text_sha": "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0",
+     "version_label": "004",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rtr2008vic",
+    "version_label": "006",
+    "version_no": 6
+   },
+   "dates": [
+    "2012-01-01",
+    "2012-03-31"
+   ],
+   "end": "2012-05-11",
+   "interval_id": "vic.rent_increase.frequency@2012-01-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2012-01-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "061",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "061",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2008vic",
+     "section_id": "30",
+     "text_sha": "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0",
+     "version_label": "006",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rtr2008vic",
+    "version_label": "007",
+    "version_no": 7
+   },
+   "dates": [
+    "2012-05-11",
+    "2012-06-28",
+    "2012-07-01",
+    "2012-09-01",
+    "2012-09-19",
+    "2012-10-01",
+    "2012-11-14",
+    "2012-12-01",
+    "2013-01-17",
+    "2013-02-01",
+    "2013-03-14",
+    "2013-03-31",
+    "2013-05-01",
+    "2013-07-01",
+    "2013-08-01",
+    "2013-08-21",
+    "2013-10-23",
+    "2013-12-01",
+    "2014-02-10",
+    "2014-05-19",
+    "2014-07-01",
+    "2014-09-01",
+    "2014-09-10",
+    "2014-09-17",
+    "2014-10-01",
+    "2014-10-15",
+    "2015-01-20",
+    "2015-06-15",
+    "2015-07-01",
+    "2015-08-01",
+    "2016-05-01",
+    "2016-06-01",
+    "2016-09-30",
+    "2016-10-20",
+    "2017-04-26",
+    "2017-08-30",
+    "2017-11-25",
+    "2017-12-15",
+    "2018-05-22",
+    "2019-02-01",
+    "2019-03-01"
+   ],
+   "end": "2019-04-03",
+   "interval_id": "vic.rent_increase.frequency@2012-05-11",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2012-05-11",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "062",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "062",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2008vic",
+     "section_id": "20",
+     "text_sha": "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0",
+     "version_label": "007",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rtr2019vic",
+    "version_label": "001",
+    "version_no": 1
+   },
+   "dates": [
+    "2019-04-03"
+   ],
+   "end": "2019-06-19",
+   "interval_id": "vic.rent_increase.frequency@2019-04-03",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2019-04-03",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd",
+     "version_label": "085",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "085",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2019vic",
+     "section_id": "11",
+     "text_sha": "b45f4b0ada15d0ab60f02aca67f6e0f8e27d8f5bbc60873a4185bb46b04b05c2",
+     "version_label": "001",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/34A": "additional bond on a 5+ year standard-form fixed term; about bond, not how often rent rises",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": []
+ },
+ "route_a": {
+  "agreement": {
+   "min_months_between": 3
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2011-01-01 to 2011-09-01 (end exclusive)",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2011-01-01 to 2011-09-01 (end exclusive)",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2011-01-01_to_2011-09-01",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "6"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   }
+  ]
+ },
+ "route_b": {
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.frequency@2011-01-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at intervals of less than 6 months",
+      "version_label": "055"
+     },
+     "unit": "months",
+     "value": "6"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+     "version_label": "055"
+    }
+   ]
+  }
+ },
+ "route_c": [],
+ "rule_id": "vic.rent_increase.frequency",
+ "structural_change": false,
+ "structural_quotes": [],
+ "values": {
+  "min_months_between": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v055",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V3",
+     "detail": "6 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 6 (google/gemini-2.5-pro)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2011-01-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2011-09-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'Rent cannot be increased more than once every 6 months.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V9",
+     "detail": "first version",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "not_applicable",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.frequency: 4 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.frequency: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.frequency: 22 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v1 min_months_between 6->7 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v1 min_months_between 6->12 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v1 effective_to 2019-06-19->2019-06-20 caught by V8, V1",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+    "version_label": "055"
+   },
+   "status": "machine_verified",
+   "unit": "months",
+   "value": "6"
+  }
+ },
+ "version": 1
+}

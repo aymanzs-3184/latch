@@ -1,0 +1,57 @@
+{
+ "key": "0eb2af50bb1170a094e7f2014a10baa25918336d8d02bf97e65e9068db6ac345",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2024-07-01",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form",
+    "label": "rta1997vic s405 v106",
+    "text_sha": "a655a15fd26bdb5b9fc34ff384a8946e561252209fdd24d4944b90a5cc08051f"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v106",
+    "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9"
+   },
+   {
+    "heading": "Service of documents",
+    "label": "rta1997vic s506 v106",
+    "text_sha": "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2024-07-01_to_2026-09-09_exclusive",
+  "notes": "Section 406 also states the amount of bond is to be given to the Authority together with the completed bond lodgment form.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "within 10 business days after the amount of bond is received",
+     "version_label": "106"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 2
+}

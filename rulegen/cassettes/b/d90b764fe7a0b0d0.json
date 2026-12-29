@@ -1,0 +1,69 @@
+{
+ "key": "d90b764fe7a0b0d09d9d0c974cf104c66fccb9d4c427875f0f1f2f4d443bf97d",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@2011-01-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice",
+      "version_label": "055"
+     },
+     "unit": "days",
+     "value": "60"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+     "version_label": "055"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text": "An application under subsection (1)(b) must be made in writing within 30 days after the notice of the rent increase is given.",
+     "version_label": "055"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 125,
+    "label": "rta1997vic s44 v055",
+    "param": "min_notice_days",
+    "start": 102,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2011-01-01",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "rta1997vic s44 v055",
+    "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   ],
+   [
+    "rta1997vic s45 v055",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ]
+  ]
+ }
+}

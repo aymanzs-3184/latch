@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $350.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) Subject to this Act, a person must not demand or accept in relation to a tenancy agreement a bond the total of which exceeds-\n(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.\n5 penalty units.\n(3) Subsection (1) does not apply to a tenancy agreement if the amount of rent payable under a tenancy agreement for 1 week exceeds-\n(a) $350; or\n(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+ "probabilities": {
+  "contradiction": 0.000368,
+  "entailment": 0.997168,
+  "neutral": 0.002464
+ }
+}

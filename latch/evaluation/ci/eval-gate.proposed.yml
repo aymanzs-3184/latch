@@ -1,0 +1,30 @@
+# REVIEW DRAFT. Inert until the shared root .gitlab-ci.yml includes this file.
+# Requires two reviews + P1.1 runner verification + reviewed P3.4 policy/baseline,
+# genuine P5.2 recordings, and all tiers required by the agreed policy.
+eval-gate:
+  extends: [.python, .docker_runner]
+  stage: test
+  tags: [docker]
+  timeout: 10 minutes
+  allow_failure: false
+  # Set READY only after reviewers confirm the prerequisites; it is not approval itself.
+  rules:
+    - if: '$LATCH_DOCKER_RUNNER == "1" && $LATCH_EVAL_GATE_READY == "1"'
+      when: on_success
+    - when: never
+  variables:
+    LATCH_EXTRACTION__MODE: replay
+    # Configure LATCH_EXTRACTION__MODEL_ID to the reviewed baseline's recorded ID
+    # in project variables. No API key/model server is needed. Keywords classifier
+    # diagnostics are the currently implemented mode; ONNX wiring is a P6 follow-up.
+  before_script:
+    # Override .python setup to install only this job's locked, lightweight groups.
+    # Setup can fetch packages; all evaluation/model execution below is offline.
+    - uv sync --locked --group extraction --group privacy --group evaluation --group corpus
+    - apt-get update -qq && apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null
+  script:
+    - make eval-ci
+  artifacts:
+    when: always
+    expire_in: 1 week
+    paths: [eval_out/ci/]

@@ -1,0 +1,60 @@
+{
+ "key": "257da33f54b49064b7ee6646ad96d7bcfbdc156a52d3db6961409c2dee076f57",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.lodgement@2024-07-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "lodge_within_business_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "406",
+      "text": "within 10 business days",
+      "version_label": "106"
+     },
+     "unit": "business_days",
+     "value": "10"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.lodgement",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": 189,
+    "label": "rta1997vic s406 v106",
+    "param": "lodge_within_business_days",
+    "start": 166,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2024-07-01",
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   [
+    "rta1997vic s405 v106",
+    "a655a15fd26bdb5b9fc34ff384a8946e561252209fdd24d4944b90a5cc08051f"
+   ],
+   [
+    "rta1997vic s406 v106",
+    "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9"
+   ],
+   [
+    "rta1997vic s506 v106",
+    "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140"
+   ]
+  ]
+ }
+}

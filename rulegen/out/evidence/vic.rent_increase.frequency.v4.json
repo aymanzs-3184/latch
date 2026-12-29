@@ -1,0 +1,694 @@
+{
+ "act_version": 98,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "098",
+  "version_no": 98
+ },
+ "certification": {
+  "certified_by": "Tom Macauley (Latch team)",
+  "certified_on": "2026-10-07",
+  "effective_from": "2021-03-29",
+  "note": "Read s 44(4A) RTA (v098): \"must not increase the rent ... at intervals of less than 12 months\". Known limits, not modelled: fixed-term limits in s 44(4); rebates under s 44(4B) are not increases. The COVID-19 freeze (s 539) ended before this version. s 34A (extra bond on 5+ year leases) is not about rent-increase frequency.",
+  "rule_id": "vic.rent_increase.frequency",
+  "values": {
+   "min_months_between": "12"
+  },
+  "waived": [
+   "min_months_between: V6:inconclusive"
+  ]
+ },
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "inconclusive",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v098",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V3",
+   "detail": "12 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 12 (google/gemini-2.5-pro)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V6",
+   "detail": "cav_rent_increase: no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5); justice_connect_rent: no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "name": "the current value agrees with official guidance",
+   "outcome": "inconclusive",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v098 body found in an independent raw-XML read of the authorised DOCX (v098.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2021-03-29 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2022-09-07 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v098 commenced 2021-03-29",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=0.99 for 'Rent cannot be increased more than once every 12 months.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (12); text changed with no value change at 2022-09-07, 2025-11-25",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.frequency: 4 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.frequency: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.frequency: 22 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v4 min_months_between 12->13 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.frequency v4 effective_from 2021-03-29->2021-03-30 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2021-03-29",
+ "effective_to": null,
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=gpt-5.5-2026-04-23",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "098",
+    "version_no": 98
+   },
+   "dates": [
+    "2021-03-29",
+    "2021-04-26",
+    "2021-06-19",
+    "2021-07-01",
+    "2022-03-29",
+    "2022-06-01",
+    "2022-07-31"
+   ],
+   "end": "2022-09-07",
+   "interval_id": "vic.rent_increase.frequency@2021-03-29",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2021-03-29",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd",
+     "version_label": "098",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b",
+     "version_label": "098",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2021vic",
+     "section_id": "21",
+     "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2",
+     "version_label": "001",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "101",
+    "version_no": 101
+   },
+   "dates": [
+    "2022-09-07",
+    "2023-05-24",
+    "2023-06-20",
+    "2023-09-01",
+    "2023-09-06",
+    "2024-05-22",
+    "2024-07-01",
+    "2024-09-18",
+    "2024-12-01",
+    "2025-06-23",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-08-06"
+   ],
+   "end": "2025-11-25",
+   "interval_id": "vic.rent_increase.frequency@2022-09-07",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2022-09-07",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5",
+     "version_label": "101",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b",
+     "version_label": "101",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2021vic",
+     "section_id": "21",
+     "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2",
+     "version_label": "002",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "111",
+    "version_no": 111
+   },
+   "dates": [
+    "2025-11-25",
+    "2025-12-09",
+    "2025-12-10",
+    "2026-02-10",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-05-01",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-09-09"
+   ],
+   "end": null,
+   "interval_id": "vic.rent_increase.frequency@2025-11-25",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2025-11-25",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85",
+     "version_label": "111",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2021vic",
+     "section_id": "21",
+     "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2",
+     "version_label": "005",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "Section 44(4B) qualifies when rent is not treated as increased for the purposes of the section.; The frequency rule is stated in section 44(4A). Section 44(4) also imposes fixed-term agreement conditions; section 44(4B) qualifies when rent is not treated as increased for this section.; The minimum interval is stated in section 44(4A). Section 44(4B) qualifies when rent is not treated as increased for this section, and section 44(4) adds fixed-term agreement limits.",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/34A": "additional bond on a 5+ year standard-form fixed term; about bond, not how often rent rises",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "rent is not increased merely because",
+    "principle": "IOLA s 35(a)",
+    "quote": "rta1997vic s44 v098",
+    "reason": "s 44(4B): social-housing rebate changes are not increases. They are not made by a s 44(1) notice, and the rule only assesses the increase dates the renter gives it.",
+    "section_id": "44",
+    "treatment": "exception_outside_lease"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "must not increase the rent before the term ends unless the agreement",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v098",
+    "reason": "s 44(4): limits on increases during a fixed term; a distinct restriction from the interval between increases.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "min_months_between": 3
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2021-03-29_to_2022-09-07",
+    "notes": "Section 44(4B) qualifies when rent is not treated as increased for the purposes of the section.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+       "version_label": "098"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(4B) For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that住宅租赁",
+      "version_label": "098"
+     }
+    ]
+   },
+   {
+    "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+    "notes": "The frequency rule is stated in section 44(4A). Section 44(4) also imposes fixed-term agreement conditions; section 44(4B) qualifies when rent is not treated as increased for this section.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+       "version_label": "098"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(4) A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more ",
+      "version_label": "098"
+     }
+    ]
+   },
+   {
+    "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+    "notes": "The minimum interval is stated in section 44(4A). Section 44(4B) qualifies when rent is not treated as increased for this section, and section 44(4) adds fixed-term agreement limits.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+       "version_label": "098"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.frequency",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that住宅 rental",
+      "version_label": "098"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more than",
+      "version_label": "098"
+     }
+    ]
+   }
+  ]
+ },
+ "route_b": {
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.frequency@2021-03-29",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+      "version_label": "098"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or",
+     "version_label": "098"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that resident",
+     "version_label": "098"
+    }
+   ]
+  }
+ },
+ "route_c": [
+  {
+   "missing": "no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "snapshot": "2026-10-07",
+   "source": "cav_rent_increase",
+   "values": null
+  },
+  {
+   "missing": "no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "snapshot": "2026-10-07",
+   "source": "justice_connect_rent",
+   "values": null
+  }
+ ],
+ "rule_id": "vic.rent_increase.frequency",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(4B) For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that住宅租赁",
+   "version_label": "098"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(4) A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more ",
+   "version_label": "098"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that住宅 rental",
+   "version_label": "098"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or\n(b) specifies the method by which a rent increase within the fixed term is to be calculated and the increase is not more than",
+   "version_label": "098"
+  }
+ ],
+ "values": {
+  "min_months_between": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v098",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V3",
+     "detail": "12 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 12 (google/gemini-2.5-pro)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V6",
+     "detail": "cav_rent_increase: no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5); justice_connect_rent: no reading: no route B cassette for vic.rent_increase.frequency vic.rent_increase.frequency@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+     "name": "the current value agrees with official guidance",
+     "outcome": "inconclusive",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v098 body found in an independent raw-XML read of the authorised DOCX (v098.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2021-03-29 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2022-09-07 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v098 commenced 2021-03-29",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=0.99 for 'Rent cannot be increased more than once every 12 months.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (12); text changed with no value change at 2022-09-07, 2025-11-25",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.frequency: 4 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.frequency: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.frequency: 22 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v4 min_months_between 12->13 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.frequency v4 effective_from 2021-03-29->2021-03-30 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+    "version_label": "098"
+   },
+   "status": "certified",
+   "unit": "months",
+   "value": "12"
+  }
+ },
+ "version": 4
+}

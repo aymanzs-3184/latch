@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond cannot be more than 1 month's rent.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "one month",
+ "probabilities": {
+  "contradiction": 0.000601,
+  "entailment": 0.004236,
+  "neutral": 0.995163
+ }
+}

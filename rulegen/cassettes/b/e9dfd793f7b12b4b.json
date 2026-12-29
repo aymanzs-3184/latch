@@ -1,0 +1,219 @@
+{
+ "key": "e9dfd793f7b12b4b3765a959ac6a88927fedf3a5f4855d9faee1e10be3ea00f2",
+ "model": "microsoft/phi4-latch",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.maximum@2019-04-03",
+   "notes": "cap_months: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded; cap_months: span did not align exactly; value discarded; rent_threshold: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": null,
+     "unit": "AUD_per_week",
+     "value": null
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under the tenancy agreement for one month",
+      "version_label": "085"
+     },
+     "unit": "months",
+     "value": "1"
+    },
+    {
+     "defined_by_reference": null,
+     "name": "long_lease_threshold",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "34",
+      "text": "a tenancy agreement for a fixed term of more than 5 years",
+      "version_label": "085"
+     },
+     "unit": "AUD_per_week",
+     "value": "5"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "34",
+     "text": "if a greater amount is prescribed for the purposes of section 31, that greater amount",
+     "version_label": "085"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "cap_months",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "cap_months",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "rent_threshold",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 250,
+    "label": "rta1997vic s31 v085",
+    "param": "cap_months",
+    "start": 182,
+    "status": "exact"
+   },
+   {
+    "end": 688,
+    "label": "rta1997vic s34 v085",
+    "param": "long_lease_threshold",
+    "start": 631,
+    "status": "exact"
+   }
+  ],
+  "model": "microsoft/phi4-latch",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-18",
+ "request": {
+  "interval_id": "vic.bond.maximum@2019-04-03",
+  "rule_id": "vic.bond.maximum",
+  "sections": [
+   [
+    "rta1997vic s26 v085",
+    "c10230524c9dd1d32d3d479b22286f5672f3616406019474b378e75d094fca1c"
+   ],
+   [
+    "rta1997vic s31 v085",
+    "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3"
+   ],
+   [
+    "rta1997vic s32 v085",
+    "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a"
+   ],
+   [
+    "rta1997vic s33 v085",
+    "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97"
+   ],
+   [
+    "rta1997vic s34 v085",
+    "c69b322a0004550c3e1cea21aaf8c869e23de2f84ae753f79be968746bbf5391"
+   ],
+   [
+    "rtr2019vic s9 v001",
+    "d4e6949e043a43a7bd31c632675d012c2a74a18ebe2795220f33c0f389a84e01"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": null,
+   "extraction_class": "cap_months",
+   "extraction_text": "3 weeks",
+   "start": null,
+   "value": "3"
+  },
+  {
+   "end": null,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "the rent payable for one week exceeds $640",
+   "start": null,
+   "value": "640.00"
+  },
+  {
+   "end": 1555,
+   "extraction_class": "cap_months",
+   "extraction_text": "the amount of rent payable under the tenancy agreement for one month",
+   "start": 1487,
+   "value": "1"
+  },
+  {
+   "end": 2218,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "the amount of rent payable under a tenancy agreement for 1 week exceeds- (a) $350",
+   "start": 2137,
+   "value": "350.00"
+  },
+  {
+   "end": 3450,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "for the initial tenancy agreement under which the amount of rent payable for 1 week does not exceed $350",
+   "start": 3351,
+   "value": "350.00"
+  },
+  {
+   "end": 3555,
+   "extraction_class": "structural_change",
+   "extraction_text": "if a greater amount is prescribed for the purposes of section 31, that greater amount",
+   "start": 3470,
+   "value": ""
+  },
+  {
+   "end": 3768,
+   "extraction_class": "long_lease_threshold",
+   "extraction_text": "a tenancy agreement for a fixed term of more than 5 years",
+   "start": 3711,
+   "value": "5"
+  },
+  {
+   "end": null,
+   "extraction_class": "cap_months",
+   "extraction_text": "the amount of rent payable for 2 months",
+   "start": null,
+   "value": "2"
+  },
+  {
+   "end": null,
+   "extraction_class": "rent_threshold",
+   "extraction_text": "the weekly rent exceeds $520",
+   "start": null,
+   "value": "520.00"
+  },
+  {
+   "end": null,
+   "extraction_class": "structural_change",
+   "extraction_text": "if the lease is for a term of 10 years or more, the maximum amount of any bond payable by the tenant must not exceed the amount of four months' rent",
+   "start": null,
+   "value": ""
+  }
+ ]
+}

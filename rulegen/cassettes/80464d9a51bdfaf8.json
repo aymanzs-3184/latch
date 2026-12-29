@@ -1,0 +1,57 @@
+{
+ "key": "80464d9a51bdfaf8aa19c9761f2ebfbe5a4ef6a2c6cf17cbd057e8ae7e93f1b2",
+ "model": "claude-code-session:claude-opus-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-02",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2013-05-01",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form",
+    "label": "rta1997vic s405 v073",
+    "text_sha": "02540c13234c5cedc229f77bab195569a9cebec4c1454dd041f9a23610934844"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v073",
+    "text_sha": "c2b4e8daefc364759220de83f8826103efd12b86f79acd0a53b71fe86007449e"
+   },
+   {
+    "heading": "Prescribed information—bond lodgement form",
+    "label": "rtr2008vic s23 v009",
+    "text_sha": "0c82ff010fbf4ff197641bbea414b41d5d79c8842c4ef4a858d92048f736189f"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "vic.bond.lodgement@2013-05-01",
+  "notes": "s 406: unchanged across every version with a text layer.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "If a landlord receives an amount of bond from a tenant, the landlord must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+     "version_label": "073"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 0
+}

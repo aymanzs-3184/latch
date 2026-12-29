@@ -1,0 +1,83 @@
+{
+ "key": "39b99842205395cb9bdba27e7820a56bfe38e812339d4f2e0b4052be6f54f388",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_notice@2022-09-07",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice",
+      "version_label": "101"
+     },
+     "unit": "days",
+     "value": "60"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "101"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 113,
+    "label": "rta1997vic s44 v101",
+    "param": "min_notice_days",
+    "start": 90,
+    "status": "exact"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_notice@2022-09-07",
+  "rule_id": "vic.rent_increase.term_notice",
+  "sections": [
+   [
+    "rta1997vic s44 v101",
+    "0b60697a5fe9be7d8993203a91b99700bd21f8f32d2dbd3bcbaad712e2e0afd5"
+   ],
+   [
+    "rta1997vic s45 v101",
+    "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   ],
+   [
+    "rtr2021vic s21 v002",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 113,
+   "extraction_class": "min_notice_days",
+   "extraction_text": "at least 60 days notice",
+   "start": 90,
+   "value": "60"
+  },
+  {
+   "end": 1215,
+   "extraction_class": "structural_change",
+   "extraction_text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+   "start": 1072,
+   "value": ""
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "816e0f145bb9428227f28a894aaa77a8308a2074a8ce77a9b84fd907576293dd",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.frequency@2019-04-03",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at intervals of less than 6 months",
+      "version_label": "085"
+     },
+     "unit": "months",
+     "value": "6"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+     "version_label": "085"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 806,
+    "label": "rta1997vic s44 v085",
+    "param": "min_months_between",
+    "start": 772,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@2019-04-03",
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v085",
+    "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   ],
+   [
+    "rta1997vic s45 v085",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ],
+   [
+    "rtr2019vic s11 v001",
+    "b45f4b0ada15d0ab60f02aca67f6e0f8e27d8f5bbc60873a4185bb46b04b05c2"
+   ]
+  ]
+ }
+}

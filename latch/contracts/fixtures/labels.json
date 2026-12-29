@@ -1,0 +1,155 @@
+[
+  {
+    "clause_id": "c0000",
+    "category": "other",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.899998
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0001",
+    "category": "other",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.899998
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0002",
+    "category": "other",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.899998
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0003",
+    "category": "other",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.899998
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0004",
+    "category": "rent_increase",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.899998,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.016667
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0005",
+    "category": "bond",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.899998,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.016667
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0006",
+    "category": "repairs",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.899998,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.016667
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0007",
+    "category": "fees",
+    "risk": "review",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.899998,
+      "break_lease": 0.016667,
+      "other": 0.016667
+    },
+    "risk_score": 0.93,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  },
+  {
+    "clause_id": "c0008",
+    "category": "other",
+    "risk": "ok",
+    "category_scores": {
+      "bond": 0.016667,
+      "rent_increase": 0.016667,
+      "repairs": 0.016667,
+      "entry": 0.016667,
+      "fees": 0.016667,
+      "break_lease": 0.016667,
+      "other": 0.899998
+    },
+    "risk_score": 0.04,
+    "model_id": "stub-classifier@fixture",
+    "concern": null
+  }
+]

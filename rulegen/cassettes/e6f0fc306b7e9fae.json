@@ -1,0 +1,70 @@
+{
+ "key": "e6f0fc306b7e9fae4bd4100a2337963a5aeca5a1333e921db4f6287745f75265",
+ "model": "claude-cli:claude-opus-5-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2021-03-29",
+  "params": [
+   [
+    "min_months_between",
+    "months"
+   ]
+  ],
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   {
+    "heading": "Rent increases",
+    "label": "rta1997vic s44 v098",
+    "text_sha": "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   },
+   {
+    "heading": "Renter may complain to Director about excessive rent",
+    "label": "rta1997vic s45 v098",
+    "text_sha": "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   },
+   {
+    "heading": "Form of notice of rent increase to renter",
+    "label": "rtr2021vic s21 v001",
+    "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2021-03-29 to 2022-09-07",
+  "notes": "s44(4A) gives a minimum of 12 months between rent increases. I flagged a structural change for two reasons. First, s44(4B) says that applying, adjusting or cancelling a rental rebate does not count as a rent increase. This only applies where the residential rental provider is the Director of Housing or a registered agency, and the rule's description doesn't account for it. Second, s44(4) separately bans rent increases during a fixed term unless the agreement provides for them. That is a separate restriction that the description also doesn't mention; it may belong to a different rule. s44(5) makes any increase that breaches this section invalid. rtr2021vic s21 is only about the prescribed notice form and doesn't affect this value.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "min_months_between",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "(4A) A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "098"
+    },
+    "unit": "months",
+    "value": "12"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.rent_increase.term_frequency",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4B) For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and",
+    "version_label": "098"
+   },
+   {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4) A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-",
+    "version_label": "098"
+   }
+  ]
+ },
+ "sample_ix": 2
+}

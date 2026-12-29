@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond must be paid to the Authority within 10 business days.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "If a landlord receives an amount of bond from a tenant, the landlord must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+ "probabilities": {
+  "contradiction": 8.5e-05,
+  "entailment": 0.99722,
+  "neutral": 0.002695
+ }
+}

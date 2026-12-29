@@ -1,0 +1,79 @@
+{
+ "key": "f56e9871c8e887a3caf129a9c32b50dc5f55349fb536dae4e6342f07b452e822",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@2021-03-29",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice",
+      "version_label": "098"
+     },
+     "unit": "days",
+     "value": "60"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+     "version_label": "098"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+     "version_label": "098"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text": "An application under subsection (1)(b) must be made in writing within 30 days after the notice of the rent increase is given.",
+     "version_label": "098"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 113,
+    "label": "rta1997vic s44 v098",
+    "param": "min_notice_days",
+    "start": 90,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2021-03-29",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "rta1997vic s44 v098",
+    "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   ],
+   [
+    "rta1997vic s45 v098",
+    "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   ],
+   [
+    "rtr2021vic s21 v001",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ }
+}

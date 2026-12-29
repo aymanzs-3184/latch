@@ -1,0 +1,20 @@
+# TEST PACK: exercises engine mechanics only. Values are illustrative, NOT legal advice.
+# v1 -> v2 gives the golden tests a version boundary to test either side of.
+id: vic.rent_increase.notice_period
+version: 1
+effective_from: 2021-03-29
+effective_to: 2025-11-25
+act_version: 98
+temporal_anchor: notice_date
+inputs:
+  required: [increase_effective_date]
+constants:
+  min_notice_days: { value: "60", status: PENDING_LEGAL_REVIEW }
+compute:
+  notice_days: "days_between(notice_date, increase_effective_date)"
+compute_note: Test pack. Days from notice to increase, counting the increase day only.
+breach_when: "notice_days < min_notice_days"
+severity: high
+params: [notice_days, min_notice_days]
+citation: { act_id: rta1997vic, section_id: "44", status: PENDING_LEGAL_REVIEW }
+enabled: false

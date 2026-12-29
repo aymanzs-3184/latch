@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The amount prescribed for a standard form tenancy agreement for a fixed term of more than 5 years is $760 a week.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(3) Subsection (1) does not apply to a tenancy agreement if the amount of rent payable under a tenancy agreement for 1 week exceeds-\n(a) $350; or\n(b) if a greater amount is prescribed for the purposes of this section, that greater amount.\nPrescribed amount of rent payable under a standard form tenancy agreement for a fixed term of more than 5 years\nFor the purposes of section 31(3)(b) of the Act, the prescribed amount for a tenancy agreement for a fixed term of more than 5 years in the standard form tenancy agreement prescribed for the purposes of section 26(1A)(b)(ii) of the Act is $760.",
+ "probabilities": {
+  "contradiction": 0.000922,
+  "entailment": 0.987479,
+  "neutral": 0.011599
+ }
+}

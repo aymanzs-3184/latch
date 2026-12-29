@@ -1,0 +1,73 @@
+{
+ "key": "f9750b9a9e05e865013f4d33613cd0bebea6b2e39fbdbe260e1216974a784ed4",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@2012-01-01",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice",
+      "version_label": "061"
+     },
+     "unit": "days",
+     "value": "60"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+     "version_label": "061"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 6 months.",
+     "version_label": "061"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 125,
+    "label": "rta1997vic s44 v061",
+    "param": "min_notice_days",
+    "start": 102,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2012-01-01",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "rta1997vic s44 v061",
+    "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   ],
+   [
+    "rta1997vic s45 v061",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ],
+   [
+    "rtr2008vic s30 v006",
+    "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1108 @@
+[
+  {
+    "page": 1,
+    "source": "pdf_text_layer",
+    "text": "RESIDENTIAL RENTAL AGREEMENT - Form 1 (SYNTHETIC SAMPLE - NOT A REAL LEASE)\nResidential Tenancies Act 1997 (Vic) section 26(1)\nDate of agreement: 2024-03-01\n1. Rental provider: Sam Sample, 1 Example Street, Melbourne VIC 3000\n2. Renter: Alex Example\n3. Premises: Unit 4, 10 Fictional Road, Carlton VIC 3053\n4. Fixed term agreement. Start date: 2024-03-15 End date: 2025-03-14\n5. Rent: $2,686.67 per calendar month, payable in advance\n6. Bond: $3,500.00 to be lodged with the RTBA\n7. Urgent repairs: contact the rental provider on 03 9000 0000\nAdditional terms\nA1. The renter must pay a $150.00 professional carpet cleaning fee at the end of the tenancy.\nA2. The renter must not keep pets without the written consent of the rental provider.",
+    "words": [
+      {
+        "text": "RESIDENTIAL",
+        "x0": 0.084,
+        "y0": 0.0713,
+        "x1": 0.1765,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "RENTAL",
+        "x0": 0.1849,
+        "y0": 0.0713,
+        "x1": 0.2353,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "AGREEMENT",
+        "x0": 0.2437,
+        "y0": 0.0713,
+        "x1": 0.3193,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "-",
+        "x0": 0.3277,
+        "y0": 0.0713,
+        "x1": 0.3361,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Form",
+        "x0": 0.3445,
+        "y0": 0.0713,
+        "x1": 0.3782,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "1",
+        "x0": 0.3866,
+        "y0": 0.0713,
+        "x1": 0.395,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "(SYNTHETIC",
+        "x0": 0.4034,
+        "y0": 0.0713,
+        "x1": 0.4874,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "SAMPLE",
+        "x0": 0.4958,
+        "y0": 0.0713,
+        "x1": 0.5462,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "-",
+        "x0": 0.5546,
+        "y0": 0.0713,
+        "x1": 0.563,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "NOT",
+        "x0": 0.5714,
+        "y0": 0.0713,
+        "x1": 0.5966,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "A",
+        "x0": 0.605,
+        "y0": 0.0713,
+        "x1": 0.6134,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "REAL",
+        "x0": 0.6218,
+        "y0": 0.0713,
+        "x1": 0.6555,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "LEASE)",
+        "x0": 0.6639,
+        "y0": 0.0713,
+        "x1": 0.7143,
+        "y1": 0.0831,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Residential",
+        "x0": 0.084,
+        "y0": 0.0974,
+        "x1": 0.1765,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Tenancies",
+        "x0": 0.1849,
+        "y0": 0.0974,
+        "x1": 0.2605,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Act",
+        "x0": 0.2689,
+        "y0": 0.0974,
+        "x1": 0.2941,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "1997",
+        "x0": 0.3025,
+        "y0": 0.0974,
+        "x1": 0.3361,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "(Vic)",
+        "x0": 0.3445,
+        "y0": 0.0974,
+        "x1": 0.3866,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "section",
+        "x0": 0.395,
+        "y0": 0.0974,
+        "x1": 0.4538,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "26(1)",
+        "x0": 0.4622,
+        "y0": 0.0974,
+        "x1": 0.5042,
+        "y1": 0.1093,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Date",
+        "x0": 0.084,
+        "y0": 0.1235,
+        "x1": 0.1176,
+        "y1": 0.1354,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "of",
+        "x0": 0.1261,
+        "y0": 0.1235,
+        "x1": 0.1429,
+        "y1": 0.1354,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "agreement:",
+        "x0": 0.1513,
+        "y0": 0.1235,
+        "x1": 0.2353,
+        "y1": 0.1354,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "2024-03-01",
+        "x0": 0.2437,
+        "y0": 0.1235,
+        "x1": 0.3277,
+        "y1": 0.1354,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "1.",
+        "x0": 0.084,
+        "y0": 0.1496,
+        "x1": 0.1008,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Rental",
+        "x0": 0.1092,
+        "y0": 0.1496,
+        "x1": 0.1597,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "provider:",
+        "x0": 0.1681,
+        "y0": 0.1496,
+        "x1": 0.2437,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Sam",
+        "x0": 0.2521,
+        "y0": 0.1496,
+        "x1": 0.2773,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Sample,",
+        "x0": 0.2857,
+        "y0": 0.1496,
+        "x1": 0.3445,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "1",
+        "x0": 0.3529,
+        "y0": 0.1496,
+        "x1": 0.3613,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Example",
+        "x0": 0.3697,
+        "y0": 0.1496,
+        "x1": 0.4286,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Street,",
+        "x0": 0.437,
+        "y0": 0.1496,
+        "x1": 0.4958,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Melbourne",
+        "x0": 0.5042,
+        "y0": 0.1496,
+        "x1": 0.5798,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "VIC",
+        "x0": 0.5882,
+        "y0": 0.1496,
+        "x1": 0.6134,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "3000",
+        "x0": 0.6218,
+        "y0": 0.1496,
+        "x1": 0.6555,
+        "y1": 0.1615,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "2.",
+        "x0": 0.084,
+        "y0": 0.1758,
+        "x1": 0.1008,
+        "y1": 0.1876,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Renter:",
+        "x0": 0.1092,
+        "y0": 0.1758,
+        "x1": 0.1681,
+        "y1": 0.1876,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Alex",
+        "x0": 0.1765,
+        "y0": 0.1758,
+        "x1": 0.2101,
+        "y1": 0.1876,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Example",
+        "x0": 0.2185,
+        "y0": 0.1758,
+        "x1": 0.2773,
+        "y1": 0.1876,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "3.",
+        "x0": 0.084,
+        "y0": 0.2019,
+        "x1": 0.1008,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Premises:",
+        "x0": 0.1092,
+        "y0": 0.2019,
+        "x1": 0.1849,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Unit",
+        "x0": 0.1933,
+        "y0": 0.2019,
+        "x1": 0.2269,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "4,",
+        "x0": 0.2353,
+        "y0": 0.2019,
+        "x1": 0.2521,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "10",
+        "x0": 0.2605,
+        "y0": 0.2019,
+        "x1": 0.2773,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Fictional",
+        "x0": 0.2857,
+        "y0": 0.2019,
+        "x1": 0.3613,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Road,",
+        "x0": 0.3697,
+        "y0": 0.2019,
+        "x1": 0.4118,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Carlton",
+        "x0": 0.4202,
+        "y0": 0.2019,
+        "x1": 0.479,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "VIC",
+        "x0": 0.4874,
+        "y0": 0.2019,
+        "x1": 0.5126,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "3053",
+        "x0": 0.521,
+        "y0": 0.2019,
+        "x1": 0.5546,
+        "y1": 0.2138,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "4.",
+        "x0": 0.084,
+        "y0": 0.228,
+        "x1": 0.1008,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Fixed",
+        "x0": 0.1092,
+        "y0": 0.228,
+        "x1": 0.1513,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "term",
+        "x0": 0.1597,
+        "y0": 0.228,
+        "x1": 0.1933,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "agreement.",
+        "x0": 0.2017,
+        "y0": 0.228,
+        "x1": 0.2857,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Start",
+        "x0": 0.2941,
+        "y0": 0.228,
+        "x1": 0.3361,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "date:",
+        "x0": 0.3445,
+        "y0": 0.228,
+        "x1": 0.3866,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "2024-03-15",
+        "x0": 0.395,
+        "y0": 0.228,
+        "x1": 0.479,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "End",
+        "x0": 0.4874,
+        "y0": 0.228,
+        "x1": 0.5126,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "date:",
+        "x0": 0.521,
+        "y0": 0.228,
+        "x1": 0.563,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "2025-03-14",
+        "x0": 0.5714,
+        "y0": 0.228,
+        "x1": 0.6555,
+        "y1": 0.2399,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "5.",
+        "x0": 0.084,
+        "y0": 0.2542,
+        "x1": 0.1008,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Rent:",
+        "x0": 0.1092,
+        "y0": 0.2542,
+        "x1": 0.1513,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "$2,686.67",
+        "x0": 0.1597,
+        "y0": 0.2542,
+        "x1": 0.2353,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "per",
+        "x0": 0.2437,
+        "y0": 0.2542,
+        "x1": 0.2689,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "calendar",
+        "x0": 0.2773,
+        "y0": 0.2542,
+        "x1": 0.3445,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "month,",
+        "x0": 0.3529,
+        "y0": 0.2542,
+        "x1": 0.4034,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "payable",
+        "x0": 0.4118,
+        "y0": 0.2542,
+        "x1": 0.4706,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "in",
+        "x0": 0.479,
+        "y0": 0.2542,
+        "x1": 0.4958,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "advance",
+        "x0": 0.5042,
+        "y0": 0.2542,
+        "x1": 0.563,
+        "y1": 0.266,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "6.",
+        "x0": 0.084,
+        "y0": 0.2803,
+        "x1": 0.1008,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Bond:",
+        "x0": 0.1092,
+        "y0": 0.2803,
+        "x1": 0.1513,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "$3,500.00",
+        "x0": 0.1597,
+        "y0": 0.2803,
+        "x1": 0.2353,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "to",
+        "x0": 0.2437,
+        "y0": 0.2803,
+        "x1": 0.2605,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "be",
+        "x0": 0.2689,
+        "y0": 0.2803,
+        "x1": 0.2857,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "lodged",
+        "x0": 0.2941,
+        "y0": 0.2803,
+        "x1": 0.3445,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "with",
+        "x0": 0.3529,
+        "y0": 0.2803,
+        "x1": 0.3866,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.395,
+        "y0": 0.2803,
+        "x1": 0.4202,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "RTBA",
+        "x0": 0.4286,
+        "y0": 0.2803,
+        "x1": 0.4622,
+        "y1": 0.2922,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "7.",
+        "x0": 0.084,
+        "y0": 0.3064,
+        "x1": 0.1008,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Urgent",
+        "x0": 0.1092,
+        "y0": 0.3064,
+        "x1": 0.1597,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "repairs:",
+        "x0": 0.1681,
+        "y0": 0.3064,
+        "x1": 0.2353,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "contact",
+        "x0": 0.2437,
+        "y0": 0.3064,
+        "x1": 0.3025,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.3109,
+        "y0": 0.3064,
+        "x1": 0.3361,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "rental",
+        "x0": 0.3445,
+        "y0": 0.3064,
+        "x1": 0.395,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "provider",
+        "x0": 0.4034,
+        "y0": 0.3064,
+        "x1": 0.4706,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "on",
+        "x0": 0.479,
+        "y0": 0.3064,
+        "x1": 0.4958,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "03",
+        "x0": 0.5042,
+        "y0": 0.3064,
+        "x1": 0.521,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "9000",
+        "x0": 0.5294,
+        "y0": 0.3064,
+        "x1": 0.563,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "0000",
+        "x0": 0.5714,
+        "y0": 0.3064,
+        "x1": 0.605,
+        "y1": 0.3183,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "Additional",
+        "x0": 0.084,
+        "y0": 0.3325,
+        "x1": 0.1681,
+        "y1": 0.3444,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "terms",
+        "x0": 0.1765,
+        "y0": 0.3325,
+        "x1": 0.2185,
+        "y1": 0.3444,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "A1.",
+        "x0": 0.084,
+        "y0": 0.3587,
+        "x1": 0.1092,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "The",
+        "x0": 0.1176,
+        "y0": 0.3587,
+        "x1": 0.1429,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "renter",
+        "x0": 0.1513,
+        "y0": 0.3587,
+        "x1": 0.2017,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "must",
+        "x0": 0.2101,
+        "y0": 0.3587,
+        "x1": 0.2437,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "pay",
+        "x0": 0.2521,
+        "y0": 0.3587,
+        "x1": 0.2773,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "a",
+        "x0": 0.2857,
+        "y0": 0.3587,
+        "x1": 0.2941,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "$150.00",
+        "x0": 0.3025,
+        "y0": 0.3587,
+        "x1": 0.3613,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "professional",
+        "x0": 0.3697,
+        "y0": 0.3587,
+        "x1": 0.4706,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "carpet",
+        "x0": 0.479,
+        "y0": 0.3587,
+        "x1": 0.5294,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "cleaning",
+        "x0": 0.5378,
+        "y0": 0.3587,
+        "x1": 0.605,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "fee",
+        "x0": 0.6134,
+        "y0": 0.3587,
+        "x1": 0.6387,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "at",
+        "x0": 0.6471,
+        "y0": 0.3587,
+        "x1": 0.6639,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.6723,
+        "y0": 0.3587,
+        "x1": 0.6975,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "end",
+        "x0": 0.7059,
+        "y0": 0.3587,
+        "x1": 0.7311,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "of",
+        "x0": 0.7395,
+        "y0": 0.3587,
+        "x1": 0.7563,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.7647,
+        "y0": 0.3587,
+        "x1": 0.7899,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "tenancy.",
+        "x0": 0.7983,
+        "y0": 0.3587,
+        "x1": 0.8655,
+        "y1": 0.3705,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "A2.",
+        "x0": 0.084,
+        "y0": 0.3848,
+        "x1": 0.1092,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "The",
+        "x0": 0.1176,
+        "y0": 0.3848,
+        "x1": 0.1429,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "renter",
+        "x0": 0.1513,
+        "y0": 0.3848,
+        "x1": 0.2017,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "must",
+        "x0": 0.2101,
+        "y0": 0.3848,
+        "x1": 0.2437,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "not",
+        "x0": 0.2521,
+        "y0": 0.3848,
+        "x1": 0.2773,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "keep",
+        "x0": 0.2857,
+        "y0": 0.3848,
+        "x1": 0.3193,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "pets",
+        "x0": 0.3277,
+        "y0": 0.3848,
+        "x1": 0.3613,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "without",
+        "x0": 0.3697,
+        "y0": 0.3848,
+        "x1": 0.4286,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.437,
+        "y0": 0.3848,
+        "x1": 0.4622,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "written",
+        "x0": 0.4706,
+        "y0": 0.3848,
+        "x1": 0.5294,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "consent",
+        "x0": 0.5378,
+        "y0": 0.3848,
+        "x1": 0.5966,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "of",
+        "x0": 0.605,
+        "y0": 0.3848,
+        "x1": 0.6218,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "the",
+        "x0": 0.6303,
+        "y0": 0.3848,
+        "x1": 0.6555,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "rental",
+        "x0": 0.6639,
+        "y0": 0.3848,
+        "x1": 0.7143,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      },
+      {
+        "text": "provider.",
+        "x0": 0.7227,
+        "y0": 0.3848,
+        "x1": 0.7983,
+        "y1": 0.3967,
+        "bold": false,
+        "paragraph": null
+      }
+    ],
+    "ocr_mean_conf": null
+  }
+]

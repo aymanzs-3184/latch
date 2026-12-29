@@ -1,0 +1,119 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "c0000",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0001",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0002",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0003",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0004",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "c0005",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0006",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "c0007",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "c0008",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0009",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "c0010",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "c0011",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "c0012",
+   "risk": "review"
+  },
+  {
+   "category": "entry",
+   "id": "c0013",
+   "risk": "review"
+  },
+  {
+   "category": "bond",
+   "id": "c0014",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "c0015",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "c0016",
+   "risk": "review"
+  },
+  {
+   "category": "rent_increase",
+   "id": "c0017",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "c0018",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "c0019",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "c0020",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0021",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "c0022",
+   "risk": "ok"
+  }
+ ]
+}

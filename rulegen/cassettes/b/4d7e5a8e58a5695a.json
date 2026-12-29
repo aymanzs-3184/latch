@@ -1,0 +1,73 @@
+{
+ "key": "4d7e5a8e58a5695a601564f2cbd2a1f110d3247b03f9169939c4f5ced7c3ff1f",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.frequency@2021-03-29",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A residential rental provider must not increase the rent payable under a residential rental agreement at intervals of less than 12 months.",
+      "version_label": "098"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.frequency",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A residential rental provider under a fixed term residential rental agreement must not increase the rent before the term ends unless the agreement-\n(a) provides for a rent increase within the fixed term of a specified amount and the increase is not more than that amount; or",
+     "version_label": "098"
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "For the purposes of this section, rent is not increased merely because-\n(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is the Director of Housing or a registered agency; and\n(b) the application, adjustment or cancellation of that rental rebate caused an increase in the amount payable by the renter under that resident",
+     "version_label": "098"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 1215,
+    "label": "rta1997vic s44 v098",
+    "param": "min_months_between",
+    "start": 1077,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.frequency@2021-03-29",
+  "rule_id": "vic.rent_increase.frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v098",
+    "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   ],
+   [
+    "rta1997vic s45 v098",
+    "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   ],
+   [
+    "rtr2021vic s21 v001",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ }
+}

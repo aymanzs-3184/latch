@@ -1,0 +1,69 @@
+{
+ "key": "a486ac60810128f104df2ccae7e30f8b204304cd06312aa33bf4692c57a27b2b",
+ "model": "claude-code-session:claude-opus-5",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-02",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2026-09-09",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgment form—residential rental provider receives bond from renter",
+    "label": "rta1997vic s405 v114",
+    "text_sha": "a3165cedf7903ceb390233ea5f568b3e712159f2d0cb99e8a320b72c94253700"
+   },
+   {
+    "heading": "Bond lodgment form—renter pays bond to Authority",
+    "label": "rta1997vic s405A v114",
+    "text_sha": "6da10bf3826b8c4a3d158af7ff81cbb2f06b5e95ab4ca00a439a61f29e5112c0"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v114",
+    "text_sha": "4a417b58b4cca4dacf5fbaabb284275d53f05400d1cfb76b62260f317a37ca83"
+   },
+   {
+    "heading": "Service of documents",
+    "label": "rta1997vic s506 v114",
+    "text_sha": "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "vic.bond.lodgement@2026-09-09",
+  "notes": "s 406: unchanged across every version with a text layer. structural: s 406(2), new at v114 (2026-09-09), puts a 2-day duty on the RENTER where the Authority has asked them to pay directly. The rule measures only the provider's 10 business days, so a renter-paid bond is assessed against the wrong duty.",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "(1) If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+     "version_label": "114"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": true,
+  "structural_quotes": [
+   {
+    "act_id": "rta1997vic",
+    "section_id": "406",
+    "text": "(2) If a renter has received a request under section 405A(5) to pay an amount of bond directly to the Authority, the renter must pay the amount of bond to the Authority within 2 days after receiving the request.",
+    "version_label": "114"
+   }
+  ]
+ },
+ "sample_ix": 0
+}

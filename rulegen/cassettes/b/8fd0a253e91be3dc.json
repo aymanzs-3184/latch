@@ -1,0 +1,74 @@
+{
+ "key": "8fd0a253e91be3dc8f8f3009a6638773ffacffc136957991de64663e04c2d5af",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.lodgement@2011-09-01",
+   "notes": "lodge_within_business_days: span did not align exactly; value discarded; lodge_within_business_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "lodge_within_business_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "406",
+      "text": "within 10 business days",
+      "version_label": "057"
+     },
+     "unit": "business_days",
+     "value": "10"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.lodgement",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "lodge_within_business_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": -1,
+    "label": "?",
+    "param": "lodge_within_business_days",
+    "start": -1,
+    "status": "misaligned"
+   },
+   {
+    "end": 140,
+    "label": "rta1997vic s406 v057",
+    "param": "lodge_within_business_days",
+    "start": 117,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2011-09-01",
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   [
+    "rta1997vic s405 v057",
+    "5f85f2d84b2b23d9d4255b82514c0958b1f4ac68a7185cf8f04f7888b0b0a999"
+   ],
+   [
+    "rta1997vic s406 v057",
+    "b7a536bafb2b1a849353da13cc00134328dbb2febc9b612c20949c7986eacdbf"
+   ],
+   [
+    "rtr2008vic s23 v004",
+    "0c82ff010fbf4ff197641bbea414b41d5d79c8842c4ef4a858d92048f736189f"
+   ]
+  ]
+ }
+}

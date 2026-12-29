@@ -1,0 +1,575 @@
+{
+ "act_version": 86,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "086",
+  "version_no": 86
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "not_applicable",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v086",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V3",
+   "detail": "12 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 12 (gpt-5)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v086 body found in an independent raw-XML read of the authorised DOCX (v086.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2019-06-19 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2020-03-29 stated in rta1997vic s535 v092: '29 March 2020'",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v086 commenced 2019-06-19",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=0.99 for 'Rent cannot be increased more than once every 12 months.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V9",
+   "detail": "6 -> 12: rta1997vic s44 changed on 2019-06-19",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_frequency: 5 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_frequency: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.term_frequency: 33 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v4 min_months_between 12->13 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v4 min_months_between 12->6 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_months_between"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v4 effective_from 2019-06-19->2019-06-20 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_frequency v4 effective_to 2020-03-29->2020-03-30 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2019-06-19",
+ "effective_to": "2020-03-29",
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=claude-cli:claude-opus-5-5",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "086",
+    "version_no": 86
+   },
+   "dates": [
+    "2019-06-19",
+    "2019-07-01",
+    "2019-07-02",
+    "2019-09-11",
+    "2019-12-04",
+    "2020-03-02",
+    "2020-04-06",
+    "2020-04-25",
+    "2020-07-01",
+    "2020-08-31",
+    "2020-09-23",
+    "2021-03-10",
+    "2021-03-28"
+   ],
+   "end": "2020-03-29",
+   "interval_id": "vic.rent_increase.term_frequency@2019-06-19",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2019-06-19",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "3bcdcebeb8bf1d9a46c7471c2d2c848c070ef574112806d7f82e7c8396d3844d",
+     "version_label": "086",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a",
+     "version_label": "086",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2019vic",
+     "section_id": "11",
+     "text_sha": "b45f4b0ada15d0ab60f02aca67f6e0f8e27d8f5bbc60873a4185bb46b04b05c2",
+     "version_label": "002",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "The value is stated in s44(4A) as 12 months. I flagged a structural change because s44(4) adds a separate condition for fixed-term agreements: rent can't go up before the term ends unless the agreement allows it. The rule's description doesn't mention this, and whether it applies depends on the type of agreement. It may belong in a separate rule, so a reviewer should check. s44(2) also limits each notice to one increase. s44(5) makes any increase that breaks s44 invalid. rtr2019vic s11 only sets out the notice form and says nothing about frequency.; s44(4A) sets a plain 12-month minimum with no conditions attached. s44(4) puts a separate limit on fixed-term agreements: the rent can't go up before the term ends unless the agreement allows for an increase within the term. That limit sits alongside the frequency rule and doesn't change it, so I didn't flag it as a structural change, but a reviewer may want to check whether another rule covers it. s44(5) says an increase that breaks the section is invalid. The prescribed-form part of s44(1) (Form 3, rtr2019vic s11) belongs to the notice rule, not this one.; The value comes from s44(4A), which applies to tenancy agreements generally. No exception or qualification attaches to the 12-month interval. s44(4) is a separate restriction on fixed-term agreements: rent can't be increased before the term ends unless the agreement provides for it. It doesn't change the minimum interval, so it isn't flagged as structural, but a reviewer may want to model it as its own rule. s44(5) makes a contravening increase invalid. s45 and rtr2019vic s11 have nothing to do with the frequency slot.",
+ "resolutions": {
+  "displaced_periods": [
+   {
+    "by": "rta1997vic s539",
+    "from": "2020-03-29",
+    "grounding": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "535",
+      "text": "This Part has effect and is taken always to have had effect on and after 29 March 2020.",
+      "version_label": "092"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "615",
+      "text": "This Part is repealed on- (a) 28 March 2021",
+      "version_label": "096"
+     }
+    ],
+    "principle": "lex specialis and lex posterior: s 539 is the special, later and temporary provision on rent increases for tenancy agreements and, while Part 16 operated, it governs instead of s 44's notice and frequency tests (every increase, and every s 44(1) notice, was prohibited). Its start is the retrospective date s 535 states; IOLA s 14(2) keeps a liability incurred in the window after the repeal.",
+    "reason": "For a notice dated 29 March 2020 to 27 March 2021 the s 44 test this rule applies was not the operative law, so the rule has no version in force and the engine answers not_assessed / no_version_in_force rather than a \"compliant\" the law did not support. The s 539 prohibition that did apply is its own rule, vic.rent_increase.covid_suspension (below).",
+    "to": "2021-03-28"
+   }
+  ],
+  "neighbours_acknowledged": {
+   "rta1997vic/34A": "additional bond on a 5+ year standard-form fixed term; about bond, not how often rent rises",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "must not increase the rent before the term ends unless the agreement",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(4): limits on increases during a fixed term; a distinct restriction from the interval between increases.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "may only provide for one rent increase",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v086",
+    "reason": "s 44(2): one increase per notice; a different requirement from how often rent may rise.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "min_months_between": 3
+  },
+  "model": "claude-cli:claude-opus-5-5",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2019-06-19 to 2021-03-29",
+    "notes": "The value is stated in s44(4A) as 12 months. I flagged a structural change because s44(4) adds a separate condition for fixed-term agreements: rent can't go up before the term ends unless the agreement allows it. The rule's description doesn't mention this, and whether it applies depends on the type of agreement. It may belong in a separate rule, so a reviewer should check. s44(2) also limits each notice to one increase. s44(5) makes any increase that breaks s44 invalid. rtr2019vic s11 only sets out the notice form and says nothing about frequency.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+       "version_label": "086"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+      "version_label": "086"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+      "version_label": "086"
+     }
+    ]
+   },
+   {
+    "interval_id": "2019-06-19 to 2021-03-29",
+    "notes": "s44(4A) sets a plain 12-month minimum with no conditions attached. s44(4) puts a separate limit on fixed-term agreements: the rent can't go up before the term ends unless the agreement allows for an increase within the term. That limit sits alongside the frequency rule and doesn't change it, so I didn't flag it as a structural change, but a reviewer may want to check whether another rule covers it. s44(5) says an increase that breaks the section is invalid. The prescribed-form part of s44(1) (Form 3, rtr2019vic s11) belongs to the notice rule, not this one.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+       "version_label": "086"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2019-06-19 to 2021-03-29",
+    "notes": "The value comes from s44(4A), which applies to tenancy agreements generally. No exception or qualification attaches to the 12-month interval. s44(4) is a separate restriction on fixed-term agreements: rent can't be increased before the term ends unless the agreement provides for it. It doesn't change the minimum interval, so it isn't flagged as structural, but a reviewer may want to model it as its own rule. s44(5) makes a contravening increase invalid. s45 and rtr2019vic s11 have nothing to do with the frequency slot.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_months_between",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+       "version_label": "086"
+      },
+      "unit": "months",
+      "value": "12"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_frequency",
+    "structural_change": false,
+    "structural_quotes": []
+   }
+  ]
+ },
+ "route_b": {
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.term_frequency@2019-06-19",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+      "version_label": "086"
+     },
+     "unit": "months",
+     "value": "12"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [],
+ "rule_id": "vic.rent_increase.term_frequency",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+   "version_label": "086"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+   "version_label": "086"
+  }
+ ],
+ "values": {
+  "min_months_between": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v086",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V3",
+     "detail": "12 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 12 (gpt-5)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v086 body found in an independent raw-XML read of the authorised DOCX (v086.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2019-06-19 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2020-03-29 stated in rta1997vic s535 v092: '29 March 2020'",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v086 commenced 2019-06-19",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=0.99 for 'Rent cannot be increased more than once every 12 months.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V9",
+     "detail": "6 -> 12: rta1997vic s44 changed on 2019-06-19",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_frequency: 5 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_frequency: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.term_frequency: 33 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v4 min_months_between 12->13 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v4 min_months_between 12->6 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_months_between"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v4 effective_from 2019-06-19->2019-06-20 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_frequency v4 effective_to 2020-03-29->2020-03-30 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "(4A) A landlord must not increase the rent payable under a tenancy agreement at intervals of less than 12 months.",
+    "version_label": "086"
+   },
+   "status": "machine_verified",
+   "unit": "months",
+   "value": "12"
+  }
+ },
+ "version": 4
+}

@@ -1,0 +1,52 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0000",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0001",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0002",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "concern": "rent_increase_term",
+   "id": "c0003",
+   "risk": "review"
+  },
+  {
+   "category": "bond",
+   "concern": "bond_holdback",
+   "id": "c0004",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "concern": "none",
+   "id": "c0005",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "concern": "entry_without_notice",
+   "id": "c0006",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "concern": "repair_shift",
+   "id": "c0007",
+   "risk": "review"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "tr-0161",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0162",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0163",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0164",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0165",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0166",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0167",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0168",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0169",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0170",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0171",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "tr-0172",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0173",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0174",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0175",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "tr-0176",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0177",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "tr-0178",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0179",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0180",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0181",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "tr-0182",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0183",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "tr-0184",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0185",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0186",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0187",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0188",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0189",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0190",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0191",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0192",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0193",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0194",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0195",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0196",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0197",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0198",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0199",
+   "risk": "ok"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "tr-0121",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0122",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0123",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "tr-0124",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0125",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0126",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0127",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0128",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0129",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0130",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0131",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0132",
+   "risk": "review"
+  },
+  {
+   "category": "entry",
+   "id": "tr-0133",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0134",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0135",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0136",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0137",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0138",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0139",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0140",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0141",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0142",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0143",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0144",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0145",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0146",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "tr-0147",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0148",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0149",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0150",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "tr-0151",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0152",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "tr-0153",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0154",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0155",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "tr-0156",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0157",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0158",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0159",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0160",
+   "risk": "ok"
+  }
+ ]
+}

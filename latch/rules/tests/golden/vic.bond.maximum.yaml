@@ -1,0 +1,59 @@
+# Engine-mechanics cases for vic.bond.maximum, run against tests/fixtures/pack/.
+# Test pack: v1 from 2021-03-29, threshold 900.00/wk, cap = weekly * 52/12, tolerance 10.00.
+# Each case: facts + timeline in, expected result out (mode defaults to evaluation).
+
+- name: monthly_rent_cap_equals_printed_rent
+  facts: { rent_amount: "2686.67", rent_period: calendar_month, bond_amount: "2686.67", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: compliant, rule_version: 1, computed: { cap: "2686.67" } }
+
+- name: tolerance_edge_inside
+  facts: { rent_amount: "620.00", rent_period: week, bond_amount: "2696.67", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: compliant, computed: { cap: "2686.67" } }   # cap 2686.67 + 10.00
+
+- name: tolerance_edge_outside
+  facts: { rent_amount: "620.00", rent_period: week, bond_amount: "2696.68", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: breach, reason_code: breach, params: { bond_amount: "2696.68", cap: "2686.67", weekly_rent: "620.00" } }
+
+- name: fortnightly_rent
+  facts: { rent_amount: "1240.00", rent_period: fortnight, bond_amount: "2686.67", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: compliant, computed: { cap: "2686.67", weekly_rent: "620.00" } }
+
+- name: first_day_of_v1
+  facts: { rent_amount: "620.00", rent_period: week, bond_amount: "2686.67", agreement_date: "2021-03-29" }
+  timeline: { agreement_date: 2021-03-29, assessment_date: 2026-09-28 }
+  expect: { outcome: compliant, rule_version: 1 }
+
+- name: day_before_v1
+  facts: { rent_amount: "620.00", rent_period: week, bond_amount: "2686.67", agreement_date: "2021-03-28" }
+  timeline: { agreement_date: 2021-03-28, assessment_date: 2026-09-28 }
+  expect: { outcome: not_assessed, reason_code: no_version_in_force }
+
+- name: rent_at_threshold_still_applies
+  facts: { rent_amount: "900.00", rent_period: week, bond_amount: "3900.00", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: compliant, computed: { cap: "3900.00" } }
+
+- name: rent_above_threshold_not_applicable
+  facts: { rent_amount: "900.01", rent_period: week, bond_amount: "9000.00", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: not_applicable, reason_code: not_applicable }
+
+- name: missing_bond_amount
+  facts: { rent_amount: "620.00", rent_period: week, agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: insufficient_data, reason_code: "missing_input:bond_amount" }
+
+- name: missing_rent_period_means_no_weekly_rent
+  facts: { rent_amount: "620.00", bond_amount: "2686.67", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: insufficient_data, reason_code: "missing_input:weekly_rent" }
+
+- name: production_mode_disabled
+  mode: production
+  facts: { rent_amount: "620.00", rent_period: week, bond_amount: "9000.00", agreement_date: "2024-03-01" }
+  timeline: { agreement_date: 2024-03-01, assessment_date: 2026-09-28 }
+  expect: { outcome: not_assessed, reason_code: disabled, flagged: false }

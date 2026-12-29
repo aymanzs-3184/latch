@@ -1,0 +1,57 @@
+{
+ "key": "80703310ae20c89cb3c1de89912b5295de46e00c99bba0232e27416031bc4b09",
+ "model": "gpt-5.5-2026-04-23",
+ "prompt_sha256": "0d3b4458db889fb2312f48e997935dc77deeb4fad5c2d8687c7e7d86eb00b0c7",
+ "prompt_version": "route_a_v1",
+ "recorded_at": "2026-10-07",
+ "request": {
+  "interval_id": "vic.bond.lodgement@2012-01-01",
+  "params": [
+   [
+    "lodge_within_business_days",
+    "business_days"
+   ]
+  ],
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   {
+    "heading": "Bond lodgement form",
+    "label": "rta1997vic s405 v061",
+    "text_sha": "5f85f2d84b2b23d9d4255b82514c0958b1f4ac68a7185cf8f04f7888b0b0a999"
+   },
+   {
+    "heading": "Duty to pay bond to Authority",
+    "label": "rta1997vic s406 v061",
+    "text_sha": "b7a536bafb2b1a849353da13cc00134328dbb2febc9b612c20949c7986eacdbf"
+   },
+   {
+    "heading": "Prescribed information—bond lodgement form",
+    "label": "rtr2008vic s34 v006",
+    "text_sha": "0c82ff010fbf4ff197641bbea414b41d5d79c8842c4ef4a858d92048f736189f"
+   }
+  ]
+ },
+ "response": {
+  "interval_id": "2012-01-01 to 2012-05-11 (end exclusive)",
+  "notes": "",
+  "params": [
+   {
+    "defined_by_reference": null,
+    "name": "lodge_within_business_days",
+    "quote": {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text": "within 10 business days after the bond is received",
+     "version_label": "061"
+    },
+    "unit": "business_days",
+    "value": "10"
+   }
+  ],
+  "rule_applies": true,
+  "rule_id": "vic.bond.lodgement",
+  "structural_change": false,
+  "structural_quotes": []
+ },
+ "sample_ix": 1
+}

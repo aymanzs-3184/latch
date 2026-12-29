@@ -1,0 +1,164 @@
+{
+ "labels": [
+  {
+   "category": "bond",
+   "id": "pub-0003",
+   "risk": "ok"
+  },
+  {
+   "category": "bond",
+   "id": "pub-0004",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "pub-0006",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "pub-0008",
+   "risk": "ok"
+  },
+  {
+   "category": "rent_increase",
+   "id": "pub-0010",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "pub-0012",
+   "risk": "ok"
+  },
+  {
+   "category": "repairs",
+   "id": "pub-0014",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "pub-0015",
+   "risk": "review"
+  },
+  {
+   "category": "repairs",
+   "id": "pub-0019",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "pub-0022",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "pub-0023",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0025",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "pub-0026",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "pub-0028",
+   "risk": "ok"
+  },
+  {
+   "category": "entry",
+   "id": "pub-0030",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "pub-0031",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0032",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "pub-0034",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "pub-0039",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "pub-0042",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "pub-0043",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0044",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "pub-0046",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "pub-0047",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "pub-0048",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "pub-0059",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0060",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0063",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "pub-0064",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "pub-0066",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "pub-0067",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "pub-0069",
+   "risk": "ok"
+  }
+ ]
+}

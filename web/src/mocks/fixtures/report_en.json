@@ -1,0 +1,59 @@
+{
+  "document_id": "00000000-0000-4000-8000-000000000001",
+  "locale": "en",
+  "verdict": "issues_found",
+  "headline": "Some items need attention",
+  "summary": "2 item(s) need attention or a follow-up question. Read the details and references below.",
+  "items": [
+    {
+      "flag_id": "rule:vic.bond.maximum@1",
+      "outcome": "breach",
+      "severity": "high",
+      "title": "The bond needs a closer look",
+      "body": "The bond is $3,500.00. The limit worked out for this check is $2,686.67. A different limit can apply if VCAT has made an order about the bond (section 33), or if the agreement says the home was the landlord's own home and they plan to move back in (section 31(2)). This check assumes neither applies.",
+      "quoted_clause": null,
+      "citation_label": "Provision 31, Residential Tenancies Act 1997 (Vic), as in force on 01/03/2024 Automatically checked against the legislation; not reviewed by a lawyer.",
+      "citation_excerpt": "Synthetic placeholder text for the citation display. This is not legislation.",
+      "next_action": "Ask the person managing your rental how the bond was worked out. Check the reference before deciding what to do."
+    },
+    {
+      "flag_id": "clause:c0007",
+      "outcome": "review",
+      "severity": "medium",
+      "title": "A fee worth asking about",
+      "body": "This clause mentions a charge other than rent or bond.",
+      "quoted_clause": "The renter must pay a $150.00 professional carpet cleaning fee at the end of the tenancy.",
+      "citation_label": null,
+      "citation_excerpt": null,
+      "next_action": "Ask what this term means in practice and whether it is required."
+    }
+  ],
+  "checked": [],
+  "not_checked": [
+    "Bond amount — rule not enabled",
+    "The rest of the agreement: this report covers a limited set of checks and does not assess every term."
+  ],
+  "referrals": [
+    {
+      "key": "rtba",
+      "name": "Residential Tenancies Bond Authority",
+      "url": "https://rentalbonds.vic.gov.au",
+      "reason": "Check your bond receipt or bond record."
+    },
+    {
+      "key": "cav",
+      "name": "Consumer Affairs Victoria",
+      "url": "https://www.consumer.vic.gov.au/housing",
+      "reason": "Find information about renting and getting help."
+    },
+    {
+      "key": "tenants_vic",
+      "name": "Tenants Victoria",
+      "url": "https://tenantsvic.org.au",
+      "reason": "Ask for help understanding a clause or your next steps."
+    }
+  ],
+  "disclaimer": "General information, not legal advice. Automated checks can miss information. Check the references and seek help before making a decision.",
+  "rule_pack_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+  "engine_version": "0.0.0-fixture"
+}

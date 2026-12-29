@@ -1,0 +1,31 @@
+{% include "_header.yaml.j2" %}
+id: {{ id }}
+version: {{ version }}
+effective_from: {{ effective_from }}
+effective_to: {{ effective_to if effective_to else "null" }}
+act_version: {{ act_version }}
+{% if boundary %}boundary: { act_id: {{ boundary.act_id }}, section_id: "*", version_no: {{ boundary.version_no }} }
+{% endif %}temporal_anchor: agreement_date
+inputs:
+  required: []
+  stated: [bond_lodgement]
+constants: {}
+compute: {}
+compute_note: >-
+  Parameter-less: a rental provider who receives a bond must pay it to the Residential Tenancies
+  Bond Authority (s 405, within the time s 406 sets), so a lease term saying the bond will not be
+  lodged, or will be kept by the rental provider, agent or head renter, breaches whatever the
+  amount. bond_lodgement is read from the lease's own words; a lease that says nothing about
+  lodgement is not_stated, and the deadline itself is vic.bond.lodgement's. A renter's RTBA
+  receipt does not override this rule: it tests the term, not what happened later.
+tolerance: "0.00"
+breach_when: 'bond_lodgement == "not_lodged"'
+severity: high
+params: [bond_lodgement]
+citation: { act_id: {{ citation.act_id }}, section_id: "{{ citation.section_id }}", status: {{ citation.status }} }
+generated_by: "{{ generated_by }}"
+evidence: "{{ evidence }}"
+evidence_sha256: "{{ evidence_sha256 }}"
+certified_by: {{ certified_by }}
+certified_on: {{ certified_on }}
+enabled: {{ "true" if enabled else "false" }}

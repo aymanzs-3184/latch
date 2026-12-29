@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The limit on the bond does not apply if the weekly rent is more than $350.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(3) Subsection (1) does not apply to a tenancy agreement if the amount of rent payable under a tenancy agreement for 1 week exceeds-\n(a) $350; or\n(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+ "probabilities": {
+  "contradiction": 0.000322,
+  "entailment": 0.006191,
+  "neutral": 0.993488
+ }
+}

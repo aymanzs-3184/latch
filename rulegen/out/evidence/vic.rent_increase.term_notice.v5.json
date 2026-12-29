@@ -1,0 +1,646 @@
+{
+ "act_version": 111,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "111",
+  "version_no": 111
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "passed",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s44 v111",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V3",
+   "detail": "90 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 90 (gpt-5)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V6",
+   "detail": "90 agrees with justice_connect_rent (2026-10-07)",
+   "name": "the current value agrees with official guidance",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s44 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2025-11-25 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "open interval: no end to check",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=0.97 for 'Notice of a rent increase must be given at least 90 days before it takes effect.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V9",
+   "detail": "60 -> 90: rta1997vic s44 changed on 2025-11-25",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_notice: 5 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.rent_increase.term_notice: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.rent_increase.term_notice: 33 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v5 min_notice_days 90->91 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v5 min_notice_days 90->60 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "min_notice_days"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.rent_increase.term_notice v5 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2025-11-25",
+ "effective_to": null,
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=claude-cli:claude-opus-5-5",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "111",
+    "version_no": 111
+   },
+   "dates": [
+    "2025-11-25",
+    "2025-12-09",
+    "2025-12-10",
+    "2026-02-10",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-05-01",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-09-09"
+   ],
+   "end": null,
+   "interval_id": "vic.rent_increase.term_notice@2025-11-25",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2025-11-25",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text_sha": "323e67a72bb575087a548933be1285327ac6090f1d7f3922a4454a28875f2e85",
+     "version_label": "111",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "45",
+     "text_sha": "5a9e975d9872c5d52891dad127eb4d7920ebea81ceeefba0de190556c6810fd1",
+     "version_label": "111",
+     "via": [
+      "ref:rta1997vic/44"
+     ]
+    },
+    {
+     "act_id": "rtr2021vic",
+     "section_id": "21",
+     "text_sha": "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2",
+     "version_label": "005",
+     "via": [
+      "prescribed:rta1997vic/44"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "The value is stated directly in s44(1): \"at least 90 days notice\". There are possible structural points for a reviewer to check against the one-line description. (a) s44(4B) is an exception: applying, adjusting or cancelling a rental rebate where the rental provider is Homes Victoria, a registered agency or an affordable-housing provider does not count as a rent increase, so no notice is triggered. The description does not mention this. (b) The notice must be \"in the prescribed form\". The Regulations (rtr2021vic s21) say that form is Form 5 in Schedule 1. (c) Each notice may cover only one rent increase (s44(2)). (d) The notice has required contents (s44(3)). (e) s44 also has other limits that may belong to separate rules: the fixed-term restriction (s44(4)) and the minimum 12-month interval between increases (s44(4A)). The text phrases the notice as given \"of a proposed rent increase\", not as \"before a rent increase takes effect\". These are probably consistent, but a reviewer may want to confirm. The 30-day period in s45 is the renter's time to apply to the Director, not the notice period, so it was not used.; The notice period is 90 days under s44(1), and the text states it directly. I flagged a structural change for two reasons. (1) Section 44(4B) sets out an exception: if a rental rebate is applied, adjusted or cancelled by Homes Victoria, a registered agency or an affordable housing provider, that does not count as a rent increase. In those cases the notice requirement does not apply at all. The rule's description does not cover this. (2) The notice must be \"in the prescribed form\", which rtr2021vic s21 gives as Form 5 in Schedule 1. Under s44(3) the notice must also include the amount, the calculation method and a statement of the renter's s45 rights. Under s44(5), an increase that breaks these requirements is invalid. These are conditions on whether the notice is valid, beyond the day count. The description also says notice is given before the increase \"takes effect\", but s44(1) says notice \"of a proposed rent increase\". The fixed-term limits in s44(4) and the 12-month interval rule in s44(4A) are separate obligations. They do not change the notice period. The supplied sections apply to ordinary residential rental agreements, not one of the parallel regimes.; The 90-day figure is stated directly in s44(1). That subsection also requires the notice to be \"in the prescribed form\". Reg s21 names this as Form 5 in Schedule 1. Section 44(3) lists what the notice must contain. These are requirements about the form and content of the notice, not about how long the notice period is. I have not treated them as a structural change, but a reviewer may want to check whether the rule should also model them. Other parts of s44 look like separate rules rather than part of this one: s44(4) (rent increases during a fixed term), s44(4A) (the 12-month minimum gap between increases), s44(4B) (changes to rental rebates do not count as rent increases) and s44(5) (an increase that breaches the section is invalid). The 30-day period in s44(3)(c) and s45(2) is the renter's time to complain to the Director. It is not the notice period.",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/265": "notice to vacate while an excessive-rent order is in force; termination, not a rent-increase notice",
+   "rta1997vic/275": "rooming houses: rent owed on leaving without notice; other tenancy type, termination",
+   "rta1997vic/287": "rooming houses: no re-renting after a notice; other tenancy type",
+   "rta1997vic/298": "caravan parks: rent owed on leaving without notice; other tenancy type",
+   "rta1997vic/313": "caravan parks: no re-hiring after a notice; other tenancy type",
+   "rta1997vic/34A": "120 days' notice to require additional bond on a 5+ year fixed term; a bond notice, not a rent-increase notice",
+   "rta1997vic/425": "notice to the Authority of an assignment or transfer; not a rent-increase notice",
+   "rta1997vic/539": "COVID-19 suspension of rent increases for tenancy agreements; governs 2020-03-29..2021-03-28, recorded as the displaced period above",
+   "rta1997vic/552": "COVID-19 suspension of rent increases for rooming houses; other tenancy type (parallel regime)",
+   "rta1997vic/562": "COVID-19 suspension for caravan parks; other tenancy type (parallel regime)",
+   "rta1997vic/572": "COVID-19 suspension for Part 4A parks; other tenancy type (parallel regime)",
+   "rta1997vic/585": "COVID-19 suspension for SDA residency agreements; other tenancy type (parallel regime)",
+   "rta1997vic/78": "rental provider's repair notice for damage; not a rent-increase notice",
+   "rta1997vic/91ZZU": "renter's challenge to a notice to vacate on family or personal violence grounds; not a rent-increase notice",
+   "rtr2008vic/13": "form of tenant's statement of rights (s 336(3)(c)), possession for arrears",
+   "rtr2008vic/18": "form of notice to vacate (s 319(a)) after renumbering; termination, not rent increase",
+   "rtr2008vic/23": "form of tenant's statement of rights (s 336(3)(c)) after renumbering; possession for arrears",
+   "rtr2008vic/9": "form of notice to vacate (s 319(a)); termination, not rent increase",
+   "rtr2019vic/28": "form of notice to vacate (s 319(a)); termination, not rent increase",
+   "rtr2019vic/33": "form of tenant's statement of rights (s 336(3)(c)); possession for arrears"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "rent is not increased merely because",
+    "principle": "IOLA s 35(a)",
+    "quote": "rta1997vic s44 v111",
+    "reason": "s 44(4B): applying, adjusting or cancelling a social-housing rental rebate (Homes Victoria, a registered agency) is not an increase. Those changes are not made by a s 44(1) notice; the rule only assesses the dates of a notice of a proposed rent increase that the renter gives it.",
+    "section_id": "44",
+    "treatment": "exception_outside_lease"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "a rental rebate is applied, adjusted or cancelled",
+    "principle": "IOLA s 35(a)",
+    "quote": "rta1997vic s44 v111",
+    "reason": "s 44(4B)(a), quoted on its own: a social-housing rebate change is not an increase. A lease term on how often rent may rise or how much notice is given is about increases, which this paragraph does not touch.",
+    "section_id": "44",
+    "treatment": "exception_outside_lease"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "days notice in the prescribed form of a proposed rent increase",
+    "principle": "IOLA s 35(a); IOLA s 44(1)-(2) (reckoning the period)",
+    "quote": "rta1997vic s44 v111",
+    "reason": "s 44(1) is this rule: the minimum number of days' notice, which the rule tests. The words \"in the prescribed form\" add a separate formal requirement (next resolution); they do not change the number of days.",
+    "section_id": "44",
+    "treatment": "modelled"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "may only provide for one rent increase",
+    "principle": "Project Blue Sky",
+    "quote": "rta1997vic s44 v111",
+    "reason": "s 44(2): one increase per notice; a different requirement from the length of notice.",
+    "section_id": "44",
+    "treatment": "separate_obligation"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "min_notice_days": 3
+  },
+  "model": "claude-cli:claude-opus-5-5",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2025-11-25 to still in force (end exclusive)",
+    "notes": "The value is stated directly in s44(1): \"at least 90 days notice\". There are possible structural points for a reviewer to check against the one-line description. (a) s44(4B) is an exception: applying, adjusting or cancelling a rental rebate where the rental provider is Homes Victoria, a registered agency or an affordable-housing provider does not count as a rent increase, so no notice is triggered. The description does not mention this. (b) The notice must be \"in the prescribed form\". The Regulations (rtr2021vic s21) say that form is Form 5 in Schedule 1. (c) Each notice may cover only one rent increase (s44(2)). (d) The notice has required contents (s44(3)). (e) s44 also has other limits that may belong to separate rules: the fixed-term restriction (s44(4)) and the minimum 12-month interval between increases (s44(4A)). The text phrases the notice as given \"of a proposed rent increase\", not as \"before a rent increase takes effect\". These are probably consistent, but a reviewer may want to confirm. The 30-day period in s45 is the renter's time to apply to the Director, not the notice period, so it was not used.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "111"
+      },
+      "unit": "days",
+      "value": "90"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(4B) For the purposes of this section, rent is not increased merely because-",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(2) A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+      "version_label": "111"
+     }
+    ]
+   },
+   {
+    "interval_id": "2025-11-25 to still in force (end exclusive)",
+    "notes": "The notice period is 90 days under s44(1), and the text states it directly. I flagged a structural change for two reasons. (1) Section 44(4B) sets out an exception: if a rental rebate is applied, adjusted or cancelled by Homes Victoria, a registered agency or an affordable housing provider, that does not count as a rent increase. In those cases the notice requirement does not apply at all. The rule's description does not cover this. (2) The notice must be \"in the prescribed form\", which rtr2021vic s21 gives as Form 5 in Schedule 1. Under s44(3) the notice must also include the amount, the calculation method and a statement of the renter's s45 rights. Under s44(5), an increase that breaks these requirements is invalid. These are conditions on whether the notice is valid, beyond the day count. The description also says notice is given before the increase \"takes effect\", but s44(1) says notice \"of a proposed rent increase\". The fixed-term limits in s44(4) and the 12-month interval rule in s44(4A) are separate obligations. They do not change the notice period. The supplied sections apply to ordinary residential rental agreements, not one of the parallel regimes.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "111"
+      },
+      "unit": "days",
+      "value": "90"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(4B) For the purposes of this section, rent is not increased merely because-",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs; and",
+      "version_label": "111"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "must give a renter at least 90 days notice in the prescribed form of a proposed rent increase",
+      "version_label": "111"
+     }
+    ]
+   },
+   {
+    "interval_id": "2025-11-25 to still in force (end exclusive)",
+    "notes": "The 90-day figure is stated directly in s44(1). That subsection also requires the notice to be \"in the prescribed form\". Reg s21 names this as Form 5 in Schedule 1. Section 44(3) lists what the notice must contain. These are requirements about the form and content of the notice, not about how long the notice period is. I have not treated them as a structural change, but a reviewer may want to check whether the rule should also model them. Other parts of s44 look like separate rules rather than part of this one: s44(4) (rent increases during a fixed term), s44(4A) (the 12-month minimum gap between increases), s44(4B) (changes to rental rebates do not count as rent increases) and s44(5) (an increase that breaches the section is invalid). The 30-day period in s44(3)(c) and s45(2) is the renter's time to complain to the Director. It is not the notice period.",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "min_notice_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "44",
+       "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+       "version_label": "111"
+      },
+      "unit": "days",
+      "value": "90"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.rent_increase.term_notice",
+    "structural_change": false,
+    "structural_quotes": []
+   }
+  ]
+ },
+ "route_b": {
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.rent_increase.term_notice@2025-11-25",
+   "notes": "min_notice_days: span did not align exactly; value discarded; min_notice_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 90 days notice",
+      "version_label": "111"
+     },
+     "unit": "days",
+     "value": "90"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.term_notice",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [
+  {
+   "missing": null,
+   "snapshot": "2026-10-07",
+   "source": "cav_rent_increase",
+   "values": {
+    "min_notice_days": null
+   }
+  },
+  {
+   "missing": null,
+   "snapshot": "2026-10-07",
+   "source": "justice_connect_rent",
+   "values": {
+    "min_notice_days": "90"
+   }
+  }
+ ],
+ "rule_id": "vic.rent_increase.term_notice",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(4B) For the purposes of this section, rent is not increased merely because-",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(2) A notice of a proposed rent increase under subsection (1) may only provide for one rent increase.",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(4B) For the purposes of this section, rent is not increased merely because-",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "(a) a rental rebate is applied, adjusted or cancelled under a residential rental agreement where the residential rental provider is Homes Victoria, a registered agency or a provider of affordable housing under the Victorian Affordable Housing Programs; and",
+   "version_label": "111"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "44",
+   "text": "must give a renter at least 90 days notice in the prescribed form of a proposed rent increase",
+   "version_label": "111"
+  }
+ ],
+ "values": {
+  "min_notice_days": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s44 v111",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V3",
+     "detail": "90 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 90 (gpt-5)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V6",
+     "detail": "90 agrees with justice_connect_rent (2026-10-07)",
+     "name": "the current value agrees with official guidance",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s44 v111 body found in an independent raw-XML read of the authorised DOCX (v111.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2025-11-25 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "open interval: no end to check",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v111 commenced 2025-11-25",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=0.97 for 'Notice of a rent increase must be given at least 90 days before it takes effect.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V9",
+     "detail": "60 -> 90: rta1997vic s44 changed on 2025-11-25",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_notice: 5 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.rent_increase.term_notice: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.rent_increase.term_notice: 33 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v5 min_notice_days 90->91 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v5 min_notice_days 90->60 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "min_notice_days"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.rent_increase.term_notice v5 effective_from 2025-11-25->2025-11-26 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "44",
+    "text": "A residential rental provider must give a renter at least 90 days notice in the prescribed form of a proposed rent increase.",
+    "version_label": "111"
+   },
+   "status": "machine_verified",
+   "unit": "days",
+   "value": "90"
+  }
+ },
+ "version": 5
+}

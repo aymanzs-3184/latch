@@ -1,0 +1,67 @@
+{
+ "key": "254e3ae18fb8bb96cb3897b07132192ce3331a85a6f15e62264df88d6f3ba012",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.notice_period@2012-05-11",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_notice_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "44",
+      "text": "at least 60 days notice",
+      "version_label": "062"
+     },
+     "unit": "days",
+     "value": "60"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.rent_increase.notice_period",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "44",
+     "text": "A landlord under a fixed term tenancy agreement must not increase the rent before the term ends unless the agreement provides for a rent increase within the fixed term.",
+     "version_label": "062"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "end": 125,
+    "label": "rta1997vic s44 v062",
+    "param": "min_notice_days",
+    "start": 102,
+    "status": "exact"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.rent_increase.notice_period@2012-05-11",
+  "rule_id": "vic.rent_increase.notice_period",
+  "sections": [
+   [
+    "rta1997vic s44 v062",
+    "de12a952d8fe57a03f1810728ab11964bceda94f15bf8a097d1a1506273a99bd"
+   ],
+   [
+    "rta1997vic s45 v062",
+    "832293a0521030edfdc5a360bef16c4ef625fc47621995e7a4fcf462b6a5fe5a"
+   ],
+   [
+    "rtr2008vic s20 v007",
+    "1a282304b60388e82f973aacce00432256e4b61cab568648e6fafaf2641487f0"
+   ]
+  ]
+ }
+}

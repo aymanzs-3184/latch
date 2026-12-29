@@ -1,0 +1,17 @@
+# REVIEW DRAFT: not the active thresholds.yaml and not an approval.
+# Based on docs/plans/evaluation.md. Two human reviews are required before activation.
+version: 1
+status: draft
+subset: ci
+checks:
+  false_flag_rate: {max: 0.02, max_regression_pp: 0.5, scope: all_tiers}
+  recall_injected: {min: 0.90, scope: all_tiers}
+  extraction_accuracy:
+    min: 0.95
+    fields: [rent_amount, bond_amount, agreement_date]
+    scope: [clean, scan]
+  confident_error_rate: {max: 0.01, scope: all_tiers}
+  abstention_rate: {max: 0.20, scope: all_tiers}
+  rule_version_accuracy: {min: 1.0, scope: all_tiers}
+  cassette_missing: {max: 0, scope: all_tiers}
+report_only: [photo_extraction_accuracy, classifier_review_false_flag, latency]

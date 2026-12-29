@@ -1,0 +1,51 @@
+# rulegen/secondary.yaml — Tier 3 (official guidance; CROSS-CHECK ONLY, never a value source).
+# Spec: docs/plans/rule_authoring.md §1 Tier 3, §3 stage 5 route C, §4 V6.
+#
+# Each id is named by `secondary:` in targets.yaml. `url: null` means the page has not been
+# located yet: route C then has nothing to read for it, and V6 records that as inconclusive.
+# Snapshots are written to rulegen/sources/secondary/<id>/<YYYY-MM-DD>.html (+ .json metadata)
+# by `python -m rulegen snapshot`, which honours each site's robots.txt including Crawl-delay
+# and Visit-time.
+#
+# Probed 2026-10-03 (12:5x UTC, before noticing CAV's Visit-time; six requests in total):
+#   - consumer.vic.gov.au robots.txt: Crawl-delay 5, Request-rate 1/5, Visit-time 0300-0845 UTC
+#   - the CAV rent-increases page below answered 200; the old bond URLs answered 404
+#   - rtba.vic.gov.au: TLS hostname mismatch on the bare host; www. refused the connection
+#   - www.justiceconnect.org.au robots.txt: empty (nothing disallowed)
+#
+# Located 2026-10-05 (09:4x UTC, outside CAV's window, so CAV pages were found by web search
+# only and NOT fetched; the first snapshot inside the window confirms them):
+#   - CAV bond pages now sit under .../rent-bond-bills-and-condition-reports/bond/
+#   - RTBA lodgement guidance is published on CAV's site (the RTBA is administered by CAV)
+#   - Justice Connect's HLIP is on hlip.justiceconnect.org.au; its robots.txt disallows only
+#     /wp-admin/, /wp-login.php and /wp-content/uploads/sites/; both pages below answered 200
+sources:
+  - id: cav_rent_increase
+    publisher: Consumer Affairs Victoria
+    url: https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-increases
+    rules: [vic.rent_increase.notice_period, vic.rent_increase.frequency,
+            vic.rent_increase.term_notice, vic.rent_increase.term_frequency]
+  - id: cav_bond
+    publisher: Consumer Affairs Victoria
+    url: https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/bond-amounts-and-paying-a-bond # (verify) from search
+    rules: [vic.bond.maximum]
+  - id: rtba_lodgement
+    publisher: Residential Tenancies Bond Authority (guidance hosted by Consumer Affairs Victoria)
+    url: https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/lodging-the-bond-with-the-rtba # (verify) from search
+    rules: [vic.bond.lodgement]
+  - id: justice_connect_bond
+    publisher: Justice Connect, Homeless Law in Practice
+    # cites section and regulation numbers, which makes it the best cross-check
+    url: https://hlip.justiceconnect.org.au/practice-areas/housing-and-tenancy/during-a-tenancy/bond/
+    rules: [vic.bond.maximum, vic.bond.lodgement]
+  - id: justice_connect_rent
+    publisher: Justice Connect, Homeless Law in Practice
+    url: https://hlip.justiceconnect.org.au/practice-areas/housing-and-tenancy/during-a-tenancy/rent-increases/
+    rules: [vic.rent_increase.notice_period, vic.rent_increase.frequency,
+            vic.rent_increase.term_notice, vic.rent_increase.term_frequency]
+  # Located 2026-10-21 for vic.rent.advance (D32): CAV's rent-payments page states the
+  # one-month / two-week limits on rent in advance.
+  - id: cav_paying_rent
+    publisher: Consumer Affairs Victoria
+    url: https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-payments-and-rent-in-advance
+    rules: [vic.rent.advance]

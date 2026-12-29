@@ -1,0 +1,204 @@
+{
+ "labels": [
+  {
+   "category": "other",
+   "id": "tr-0081",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0082",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0083",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0084",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0085",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0086",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0087",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0088",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0089",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0090",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0091",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0092",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0093",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0094",
+   "risk": "ok"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0095",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0096",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0097",
+   "risk": "review"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0098",
+   "risk": "review"
+  },
+  {
+   "category": "break_lease",
+   "id": "tr-0099",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0100",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0101",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0102",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0103",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0104",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0105",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0106",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0107",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0108",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0109",
+   "risk": "review"
+  },
+  {
+   "category": "other",
+   "id": "tr-0110",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0111",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0112",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0113",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0114",
+   "risk": "ok"
+  },
+  {
+   "category": "fees",
+   "id": "tr-0115",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0116",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0117",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0118",
+   "risk": "ok"
+  },
+  {
+   "category": "other",
+   "id": "tr-0119",
+   "risk": "review"
+  },
+  {
+   "category": "entry",
+   "id": "tr-0120",
+   "risk": "review"
+  }
+ ]
+}

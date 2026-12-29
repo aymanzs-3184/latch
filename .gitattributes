@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.heic binary
+uv.lock -diff
+web/pnpm-lock.yaml -diff
+# rulegen snapshots are fingerprinted by sha256 of their exact bytes: never convert line endings.
+rulegen/sources/secondary/**/*.html -text

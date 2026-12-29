@@ -1,0 +1,668 @@
+{
+ "act_version": 98,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "098",
+  "version_no": 98
+ },
+ "certification": {
+  "certified_by": "Tom Macauley (Latch team)",
+  "certified_on": "2026-10-08",
+  "effective_from": "2021-03-29",
+  "note": "Read s 406(1) RTA (v098): \"must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority\". Known limit: needs the RTBA receipt date from the renter, otherwise INSUFFICIENT_DATA. Flagged neighbours s 423E/I/J/K/O are about bond transfers between agreements, not first lodgement.",
+  "rule_id": "vic.bond.lodgement",
+  "values": {
+   "lodge_within_business_days": "10"
+  },
+  "waived": [
+   "lodge_within_business_days: V6:inconclusive"
+  ]
+ },
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "inconclusive",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "passed"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s406 v098",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V3",
+   "detail": "10 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 10 (google/gemini-2.5-pro)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V6",
+   "detail": "rtba_lodgement: no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5); justice_connect_bond: no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "name": "the current value agrees with official guidance",
+   "outcome": "inconclusive",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s406 v098 body found in an independent raw-XML read of the authorised DOCX (v098.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2021-03-29 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2022-09-07 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v098 commenced 2021-03-29",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'The bond must be paid to the Authority within 10 business days.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V9",
+   "detail": "no value change (10); text changed with no value change at 2026-09-09",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.lodgement: 5 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.lodgement: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.bond.lodgement: 28 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.lodgement v5 lodge_within_business_days 10->11 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "lodge_within_business_days"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.lodgement v5 effective_from 2021-03-29->2021-03-30 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2021-03-29",
+ "effective_to": null,
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=gpt-5.5-2026-04-23",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "098",
+    "version_no": 98
+   },
+   "dates": [
+    "2021-03-29",
+    "2021-04-26",
+    "2021-06-19",
+    "2021-07-01",
+    "2022-03-29",
+    "2022-06-01",
+    "2022-07-31"
+   ],
+   "end": "2022-09-07",
+   "interval_id": "vic.bond.lodgement@2021-03-29",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2021-03-29",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "405",
+     "text_sha": "855001d1ae336d02e0649ca4add2422b0b7ae386063b57b3c7776af5a75d014b",
+     "version_label": "098",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9",
+     "version_label": "098",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "506",
+     "text_sha": "19ca9ab87fc9017cdf4ac6d5fb0c17e567a8d44609ca556b19fd557f3ed85d26",
+     "version_label": "098",
+     "via": [
+      "ref:rta1997vic/405"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "101",
+    "version_no": 101
+   },
+   "dates": [
+    "2022-09-07",
+    "2023-05-24",
+    "2023-06-20",
+    "2023-09-01",
+    "2023-09-06",
+    "2024-05-22"
+   ],
+   "end": "2024-07-01",
+   "interval_id": "vic.bond.lodgement@2022-09-07",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2022-09-07",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "405",
+     "text_sha": "a655a15fd26bdb5b9fc34ff384a8946e561252209fdd24d4944b90a5cc08051f",
+     "version_label": "101",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9",
+     "version_label": "101",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "506",
+     "text_sha": "19ca9ab87fc9017cdf4ac6d5fb0c17e567a8d44609ca556b19fd557f3ed85d26",
+     "version_label": "101",
+     "via": [
+      "ref:rta1997vic/405"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "106",
+    "version_no": 106
+   },
+   "dates": [
+    "2024-07-01",
+    "2024-09-18",
+    "2024-12-01",
+    "2025-06-23",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-08-06",
+    "2025-11-25",
+    "2025-12-09",
+    "2025-12-10",
+    "2026-02-10",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-05-01",
+    "2026-06-30",
+    "2026-07-01"
+   ],
+   "end": "2026-09-09",
+   "interval_id": "vic.bond.lodgement@2024-07-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2024-07-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "405",
+     "text_sha": "a655a15fd26bdb5b9fc34ff384a8946e561252209fdd24d4944b90a5cc08051f",
+     "version_label": "106",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text_sha": "ef58093de257d596069eada26c98556e7879af78775c2667a250ad5170d97dd9",
+     "version_label": "106",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "506",
+     "text_sha": "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140",
+     "version_label": "106",
+     "via": [
+      "ref:rta1997vic/405"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "114",
+    "version_no": 114
+   },
+   "dates": [
+    "2026-09-09"
+   ],
+   "end": null,
+   "interval_id": "vic.bond.lodgement@2026-09-09",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2026-09-09",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "405",
+     "text_sha": "a3165cedf7903ceb390233ea5f568b3e712159f2d0cb99e8a320b72c94253700",
+     "version_label": "114",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "405A",
+     "text_sha": "6da10bf3826b8c4a3d158af7ff81cbb2f06b5e95ab4ca00a439a61f29e5112c0",
+     "version_label": "114",
+     "via": [
+      "ref:rta1997vic/406"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "406",
+     "text_sha": "4a417b58b4cca4dacf5fbaabb284275d53f05400d1cfb76b62260f317a37ca83",
+     "version_label": "114",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "506",
+     "text_sha": "320173602f8bbc70e8421e5b4e398fbcc7596881ee520c97c2eab98393a49140",
+     "version_label": "114",
+     "via": [
+      "ref:rta1997vic/405"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/413A": "the Authority must notify the Director of Housing of a new bond; a duty of the Authority after receipt, not the rental provider's deadline",
+   "rta1997vic/423E": "Authority may recover bank fees on a bond transfer (from v112); bond transfer, not first lodgement",
+   "rta1997vic/423I": "lodgement form for a transferred bond (from v112); bond transfer, not first lodgement",
+   "rta1997vic/423J": "second rental provider's copy of a transferred-bond form; bond transfer, not first lodgement",
+   "rta1997vic/423K": "second rental provider gives a transferred-bond form to the Authority within 10 days; a separate duty for transfers, not assessed by this rule",
+   "rta1997vic/423O": "Authority notifies the Secretary of a claim after a transfer; bond transfer, not first lodgement",
+   "rtr2008vic/24": "prescribed contents of the Authority's receipt (s 407), including the date the bond was received; evidence for the rule's input, not the deadline",
+   "rtr2008vic/24A": "bond substitution by the Director of Housing (s 410B); not the rental provider's deadline",
+   "rtr2008vic/35": "prescribed contents of the Authority's receipt (s 407) after renumbering; evidence for the rule's input, not the deadline",
+   "rtr2019vic/41": "prescribed contents of the Authority's receipt (s 407); evidence for the rule's input, not the deadline",
+   "rtr2019vic/42": "bond substitution by the Director of Housing (s 410B); not the rental provider's deadline"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [],
+  "structural": []
+ },
+ "route_a": {
+  "agreement": {
+   "lodge_within_business_days": 3
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "lodge_within_business_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "406",
+       "text": "If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+       "version_label": "098"
+      },
+      "unit": "business_days",
+      "value": "10"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.lodgement",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "lodge_within_business_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "406",
+       "text": "If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+       "version_label": "098"
+      },
+      "unit": "business_days",
+      "value": "10"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.lodgement",
+    "structural_change": false,
+    "structural_quotes": []
+   },
+   {
+    "interval_id": "2021-03-29 to 2022-09-07 (end exclusive)",
+    "notes": "",
+    "params": [
+     {
+      "defined_by_reference": null,
+      "name": "lodge_within_business_days",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "406",
+       "text": "If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+       "version_label": "098"
+      },
+      "unit": "business_days",
+      "value": "10"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.lodgement",
+    "structural_change": false,
+    "structural_quotes": []
+   }
+  ]
+ },
+ "route_b": {
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.bond.lodgement@2021-03-29",
+   "notes": "",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "lodge_within_business_days",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "406",
+      "text": "within 10 business days",
+      "version_label": "098"
+     },
+     "unit": "business_days",
+     "value": "10"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.lodgement",
+   "structural_change": false,
+   "structural_quotes": []
+  }
+ },
+ "route_c": [
+  {
+   "missing": "no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "snapshot": "2026-10-07",
+   "source": "rtba_lodgement",
+   "values": null
+  },
+  {
+   "missing": "no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+   "snapshot": "2026-10-07",
+   "source": "justice_connect_bond",
+   "values": null
+  }
+ ],
+ "rule_id": "vic.bond.lodgement",
+ "structural_change": false,
+ "structural_quotes": [],
+ "values": {
+  "lodge_within_business_days": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s406 v098",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V3",
+     "detail": "10 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 10 (google/gemini-2.5-pro)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V6",
+     "detail": "rtba_lodgement: no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5); justice_connect_bond: no reading: no route B cassette for vic.bond.lodgement vic.bond.lodgement@current (google/gemma3-12b-latch, google/gemini-2.5-pro, gpt-5)",
+     "name": "the current value agrees with official guidance",
+     "outcome": "inconclusive",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s406 v098 body found in an independent raw-XML read of the authorised DOCX (v098.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2021-03-29 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2022-09-07 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v098 commenced 2021-03-29",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'The bond must be paid to the Authority within 10 business days.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V9",
+     "detail": "no value change (10); text changed with no value change at 2026-09-09",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.lodgement: 5 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.lodgement: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.bond.lodgement: 28 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.lodgement v5 lodge_within_business_days 10->11 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "lodge_within_business_days"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.lodgement v5 effective_from 2021-03-29->2021-03-30 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "406",
+    "text": "If a residential rental provider receives an amount of bond from a renter, the residential rental provider must, within 10 business days after the amount of bond is received, give the amount of bond to the Authority together with the completed bond lodgment form.",
+    "version_label": "098"
+   },
+   "status": "certified",
+   "unit": "business_days",
+   "value": "10"
+  }
+ },
+ "version": 5
+}

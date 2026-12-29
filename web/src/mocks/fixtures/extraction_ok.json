@@ -1,0 +1,121 @@
+{
+  "document_id": "00000000-0000-4000-8000-000000000001",
+  "fields": {
+    "rent_amount": {
+      "name": "rent_amount",
+      "value": "2686.67",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "2686.67",
+        "2686.67",
+        "2686.67"
+      ],
+      "agreement": 1.0,
+      "found_in_text": true,
+      "bbox": {
+        "page": 1,
+        "x0": 0.1597,
+        "y0": 0.2542,
+        "x1": 0.2353,
+        "y1": 0.266
+      }
+    },
+    "rent_period": {
+      "name": "rent_period",
+      "value": "calendar_month",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "calendar_month",
+        "calendar_month",
+        "calendar_month"
+      ],
+      "agreement": 1.0,
+      "found_in_text": null,
+      "bbox": null
+    },
+    "bond_amount": {
+      "name": "bond_amount",
+      "value": "3500.00",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "3500.00",
+        "3500.00",
+        "3500.00"
+      ],
+      "agreement": 1.0,
+      "found_in_text": true,
+      "bbox": {
+        "page": 1,
+        "x0": 0.1597,
+        "y0": 0.2803,
+        "x1": 0.2353,
+        "y1": 0.2922
+      }
+    },
+    "agreement_date": {
+      "name": "agreement_date",
+      "value": "2024-03-01",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "2024-03-01",
+        "2024-03-01",
+        "2024-03-01"
+      ],
+      "agreement": 1.0,
+      "found_in_text": true,
+      "bbox": {
+        "page": 1,
+        "x0": 0.2437,
+        "y0": 0.1235,
+        "x1": 0.3277,
+        "y1": 0.1354
+      }
+    },
+    "start_date": {
+      "name": "start_date",
+      "value": "2024-03-15",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "2024-03-15",
+        "2024-03-15",
+        "2024-03-15"
+      ],
+      "agreement": 1.0,
+      "found_in_text": true,
+      "bbox": {
+        "page": 1,
+        "x0": 0.395,
+        "y0": 0.228,
+        "x1": 0.479,
+        "y1": 0.2399
+      }
+    },
+    "end_date": {
+      "name": "end_date",
+      "value": "2025-03-14",
+      "confidence": 0.97,
+      "source": "model",
+      "samples": [
+        "2025-03-14",
+        "2025-03-14",
+        "2025-03-14"
+      ],
+      "agreement": 1.0,
+      "found_in_text": true,
+      "bbox": {
+        "page": 1,
+        "x0": 0.5714,
+        "y0": 0.228,
+        "x1": 0.6555,
+        "y1": 0.2399
+      }
+    }
+  },
+  "model_id": "stub-vlm@fixture",
+  "prompt_version": "extract_v1"
+}

@@ -1,0 +1,10 @@
+{
+ "hypothesis": "The bond cannot be more than 1 month's rent.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33;",
+ "probabilities": {
+  "contradiction": 0.003323,
+  "entailment": 0.458355,
+  "neutral": 0.538322
+ }
+}

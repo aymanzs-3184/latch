@@ -1,0 +1,19 @@
+# TEST PACK: exercises engine mechanics only. Values are illustrative, NOT legal advice.
+id: vic.rent_increase.frequency
+version: 1
+effective_from: 2021-03-29
+effective_to: null
+act_version: 98
+temporal_anchor: notice_date
+inputs:
+  required: [start_date, increase_effective_date]
+constants:
+  min_months_between: { value: "12", status: PENDING_LEGAL_REVIEW }
+compute:
+  earliest_increase: "add_months(start_date, min_months_between)"
+compute_note: Test pack. Calendar months from the start date, clamped to month end.
+breach_when: "increase_effective_date < earliest_increase"
+severity: high
+params: [increase_effective_date, earliest_increase]
+citation: { act_id: rta1997vic, section_id: "44", status: PENDING_LEGAL_REVIEW }
+enabled: false

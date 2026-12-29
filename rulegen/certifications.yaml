@@ -1,0 +1,66 @@
+# rulegen/certifications.yaml — a person's sign-off on a rule version (D19, rulegen/certify.py).
+#
+# How to sign off a rule version:
+#   1. Open its evidence file (rulegen/out/evidence/<rule>.v<N>.json) and read every quote,
+#      the `enabled_blocked_by` list, and the cited provision as it stood on `effective_from`.
+#   2. Confirm each value against the law. If one is wrong, do NOT sign: fix the generator.
+#   3. Add an entry below, then run `python -m rulegen compile` (offline, free).
+#
+# A sign-off applies only while the pack reads exactly the `values` you confirmed; if a later
+# run reads anything else, the rule goes back to pending. It waives inconclusive checks, a
+# structural-change flag and flagged neighbouring sections (record why in `note`); it never
+# waives a failed check. The report tells users the value was checked by the Latch team, not
+# a lawyer.
+#
+# Entry shape:
+#   - rule_id: vic.rent_increase.notice_period
+#     effective_from: 2025-11-25          # the version's effective_from, from its rule file
+#     values: { min_notice_days: "90" }   # exactly as the rule file writes them
+#     certified_by: "Full Name (role)"
+#     certified_on: 2026-10-07
+#     note: >-
+#       What you read, and any known limit (e.g. a period or case the rule does not model).
+
+certifications:
+  - rule_id: vic.rent_increase.notice_period
+    effective_from: 2025-11-25
+    values: { min_notice_days: "90" }
+    certified_by: "Tom Macauley (Latch team)"
+    certified_on: 2026-10-07
+    note: >-
+      Read s 44(1) RTA (v111): "at least 90 days notice in the prescribed form of a proposed
+      rent increase". Known limits, not modelled: whether Form 5 (the prescribed form) was
+      used; fixed-term limits in s 44(4). s 34A (extra bond on 5+ year leases) is not about
+      the notice period.
+  - rule_id: vic.rent_increase.frequency
+    effective_from: 2021-03-29
+    values: { min_months_between: "12" }
+    certified_by: "Tom Macauley (Latch team)"
+    certified_on: 2026-10-07
+    note: >-
+      Read s 44(4A) RTA (v098): "must not increase the rent ... at intervals of less than 12
+      months". Known limits, not modelled: fixed-term limits in s 44(4); rebates under
+      s 44(4B) are not increases. The COVID-19 freeze (s 539) ended before this version.
+      s 34A (extra bond on 5+ year leases) is not about rent-increase frequency.
+  - rule_id: vic.bond.lodgement
+    effective_from: 2021-03-29
+    values: { lodge_within_business_days: "10" }
+    certified_by: "Tom Macauley (Latch team)"
+    certified_on: 2026-10-08
+    note: >-
+      Read s 406(1) RTA (v098): "must, within 10 business days after the amount of bond is
+      received, give the amount of bond to the Authority". Known limit: needs the RTBA receipt
+      date from the renter, otherwise INSUFFICIENT_DATA. Flagged neighbours s 423E/I/J/K/O are
+      about bond transfers between agreements, not first lodgement.
+  - rule_id: vic.bond.maximum
+    effective_from: 2021-03-29
+    values: { rent_threshold: "900.00", cap_months: "1" }
+    certified_by: "Tom Macauley (Latch team)"
+    certified_on: 2026-10-08
+    note: >-
+      Read s 31(1)(a) and s 31(3) RTA (v098) with reg 17 RT Regulations 2021: bond capped at one
+      month's rent unless weekly rent exceeds the prescribed amount of $900. Known limits, not
+      modelled: a VCAT order under s 33 setting a higher maximum (the structural flag); extra
+      bond after a rent increase under s 34A; monthly rent taken as weekly x 52 / 12 (CAV's
+      method). Flagged neighbours (s 213A, 34B, 405, 405A, 409, 411, 423F/J/K/M, 428) are about
+      arrears, claims, lodgement and transfers, not the maximum.

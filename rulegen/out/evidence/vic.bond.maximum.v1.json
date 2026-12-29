@@ -1,0 +1,1084 @@
+{
+ "act_version": 55,
+ "boundary": {
+  "act_id": "rta1997vic",
+  "version_label": "055",
+  "version_no": 55
+ },
+ "certification": null,
+ "check_grid": {
+  "V1": "passed",
+  "V10": "passed",
+  "V11": "passed",
+  "V12": "passed",
+  "V13": "not_applicable",
+  "V14": "passed",
+  "V2": "passed",
+  "V3": "passed",
+  "V4": "passed",
+  "V5": "passed",
+  "V6": "not_applicable",
+  "V7": "passed",
+  "V8": "passed",
+  "V9": "not_applicable"
+ },
+ "checks": [
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s31 v055",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V2",
+   "detail": "found in rta1997vic s31 v055",
+   "name": "quote is verbatim in the cited version",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V3",
+   "detail": "350.00 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V3",
+   "detail": "1 is stated in the quote",
+   "name": "value appears inside its quote",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V4",
+   "detail": "3/3 agree",
+   "name": "route A samples agree with each other",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 350.00 (google/gemma3-12b-latch)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V5",
+   "detail": "both routes read 1 (google/gemma3-12b-latch)",
+   "name": "route A agrees with route B (a different model family)",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V6",
+   "detail": "historical version; guidance describes only the law now",
+   "name": "the current value agrees with official guidance",
+   "outcome": "not_applicable",
+   "param": "cap_months"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s31 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V7",
+   "detail": "rta1997vic s31 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+   "name": "our parsed text matches AustLII's copy",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V8",
+   "detail": "start 2011-01-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "end 2011-09-01 is a commencement",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V8",
+   "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+   "name": "dates are real commencement dates",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=1.00 for 'The limit on the bond does not apply if the weekly rent is more than $350.' (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V10",
+   "detail": "P(entailment)=0.99 for \"The bond cannot be more than 1 month's rent.\" (cross-encoder/nli-deberta-v3-base)",
+   "name": "an entailment model agrees the quote supports the value",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V9",
+   "detail": "first version; text changed with no value change at 2011-09-01",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "not_applicable",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V9",
+   "detail": "first version; text changed with no value change at 2011-09-01",
+   "name": "a value changes only where its quoted text changes",
+   "outcome": "not_applicable",
+   "param": "cap_months"
+  },
+  {
+   "check": "V1",
+   "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+   "name": "the pack parses, validates and loads in prod",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.maximum: 3 versions, sorted, disjoint",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.maximum v1: monotonic in bond_amount (first breach at 1537.33)",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.maximum v2: monotonic in bond_amount (first breach at 1537.33)",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.maximum v3: monotonic in bond_amount (first breach at 3920.67)",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V11",
+   "detail": "vic.bond.maximum: a missing required input never breaches",
+   "name": "formal properties of the compiled pack",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V12",
+   "detail": "vic.bond.maximum: 27 cases agree",
+   "name": "generated boundary cases agree with the engine",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.maximum v1 cap_months 1->2 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "cap_months"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.maximum v1 rent_threshold 350.00->351.00 caught by V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": "rent_threshold"
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.maximum v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V14",
+   "detail": "vic.bond.maximum v1 effective_to 2019-04-03->2019-04-04 caught by V8, V1",
+   "name": "every mutation is caught by at least one check",
+   "outcome": "passed",
+   "param": null
+  },
+  {
+   "check": "V13",
+   "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+   "name": "re-running gives a byte-identical pack",
+   "outcome": "not_applicable",
+   "param": null
+  }
+ ],
+ "effective_from": "2011-01-01",
+ "effective_to": "2019-04-03",
+ "enabled": true,
+ "enabled_blocked_by": [],
+ "generated_by": "rulegen@3fa12358ec5f; prompt=route_a_v1; extract=gpt-5.5-2026-04-23",
+ "intervals_covered": [
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "055",
+    "version_no": 55
+   },
+   "dates": [
+    "2011-01-01",
+    "2011-06-01",
+    "2011-06-08"
+   ],
+   "end": "2011-09-01",
+   "interval_id": "vic.bond.maximum@2011-01-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2011-01-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text_sha": "be2aa0ca04d013a597a8813f0b6ead49fccc0c1bd578404557a3bd00c1fa214c",
+     "version_label": "055",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text_sha": "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a",
+     "version_label": "055",
+     "via": [
+      "ref:rta1997vic/33"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "33",
+     "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97",
+     "version_label": "055",
+     "via": [
+      "ref:rta1997vic/31"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  },
+  {
+   "boundary": {
+    "act_id": "rta1997vic",
+    "version_label": "057",
+    "version_no": 57
+   },
+   "dates": [
+    "2011-09-01",
+    "2011-09-05",
+    "2011-12-01",
+    "2012-01-01",
+    "2012-03-31",
+    "2012-05-11",
+    "2012-06-28",
+    "2012-07-01",
+    "2012-09-01",
+    "2012-09-19",
+    "2012-10-01",
+    "2012-11-14",
+    "2012-12-01",
+    "2013-01-17",
+    "2013-02-01",
+    "2013-03-14",
+    "2013-03-31",
+    "2013-05-01",
+    "2013-07-01",
+    "2013-08-01",
+    "2013-08-21",
+    "2013-10-23",
+    "2013-12-01",
+    "2014-02-10",
+    "2014-05-19",
+    "2014-07-01",
+    "2014-09-01",
+    "2014-09-10",
+    "2014-09-17",
+    "2014-10-01",
+    "2014-10-15",
+    "2015-01-20",
+    "2015-06-15",
+    "2015-07-01",
+    "2015-08-01",
+    "2016-05-01",
+    "2016-06-01",
+    "2016-09-30",
+    "2016-10-20",
+    "2017-04-26",
+    "2017-08-30",
+    "2017-11-25",
+    "2017-12-15",
+    "2018-05-22",
+    "2019-02-01",
+    "2019-03-01"
+   ],
+   "end": "2019-04-03",
+   "interval_id": "vic.bond.maximum@2011-09-01",
+   "missing_seeds": [],
+   "renumbered": {},
+   "start": "2011-09-01",
+   "targets": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "31",
+     "text_sha": "531e0b0ae88e31a6dd2603135a1f667859b574ae1948697dce5c296fdf13cfd3",
+     "version_label": "057",
+     "via": [
+      "seed"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text_sha": "1eb91992c5044dab20709f08d7ed7b432f2f8106e5ddee8d2355fd4306308e8a",
+     "version_label": "057",
+     "via": [
+      "ref:rta1997vic/33"
+     ]
+    },
+    {
+     "act_id": "rta1997vic",
+     "section_id": "33",
+     "text_sha": "63606188fa2b0b18b9c086d4e30eae57551c8f107262e123262b2fd1ae727c97",
+     "version_label": "057",
+     "via": [
+      "ref:rta1997vic/31"
+     ]
+    }
+   ],
+   "unexpected_candidates": []
+  }
+ ],
+ "notes": "The weekly-rent threshold is printed as $350, with a further reference to a greater prescribed amount. The section also contains a Tribunal-order mechanism and a landlord-principal-place-of-residence exemption not captured by the one-line description.; Section 31 states a $350 weekly rent threshold, but also allows a greater prescribed amount. It also contains a landlord-principal-place-of-residence exception and Tribunal order mechanism not captured in the one-line rule description.; Section 31 states the printed weekly rent amount as $350, but also refers to a greater prescribed amount. The supplied text also includes Tribunal-order and former-principal-place-of-residence qualifications not captured in the one-line description.",
+ "resolutions": {
+  "displaced_periods": [],
+  "neighbours_acknowledged": {
+   "rta1997vic/213A": "VCAT may order unpaid rent paid from the bond in arrears proceedings; using the bond, not its maximum",
+   "rta1997vic/34A": "additional bond after a rent increase on a 5+ year standard-form fixed term; a later top-up, not the cap on the bond demanded at the start",
+   "rta1997vic/34B": "renter may apply to VCAT to vary a s 34A additional bond; procedure, not the cap",
+   "rta1997vic/405": "bond lodgment form; how a bond is lodged (vic.bond.lodgement), not how much may be demanded",
+   "rta1997vic/405A": "renter may pay the bond directly to the Authority (from v114); how a bond is paid, not how much",
+   "rta1997vic/409": "renter may notify the Authority if no receipt arrives; lodgement, not the maximum",
+   "rta1997vic/411": "claims for repayment of a bond; the end of the tenancy, not the maximum",
+   "rta1997vic/423F": "renter may apply for transfer of an existing bond (bond transfer, from v112); not the maximum",
+   "rta1997vic/423J": "second rental provider's copy of the transferred-bond form; bond transfer, not the maximum",
+   "rta1997vic/423K": "second rental provider gives the transferred-bond form to the Authority; bond transfer, not the maximum",
+   "rta1997vic/423M": "return of a transferred bond if the second agreement is invalid; bond transfer, not the maximum",
+   "rta1997vic/428": "renter may not treat the bond as rent; using the bond, not its maximum"
+  },
+  "resolved_by": "claude-opus-5-5 (AI analysis of the statutory text, 2026-10-17; not reviewed by a person or a lawyer)",
+  "split_at": [
+   "2019-04-03"
+  ],
+  "structural": [
+   {
+    "act_id": "rta1997vic",
+    "contains": "unless an order is in force under section 33",
+    "principle": "onus; Project Blue Sky (s 31(1)(a) and (b) read with ss 32-33)",
+    "quote": "rta1997vic s31 v055",
+    "reason": "A higher maximum applies only if VCAT has made an order under s 33 on the rental provider's application (s 32). Whether an order exists cannot be read from the lease; the rental provider relies on it and is the one who would hold it. The rule applies the one-month cap, which is the law absent an order.",
+    "section_id": "31",
+    "treatment": "exception_outside_lease"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "were the landlord's principal place of residence",
+    "principle": "onus; IOLA s 35(a)",
+    "quote": "rta1997vic s31 v055",
+    "reason": "s 31(2) (pre-2021) disapplies the cap only for a former principal residence of the landlord, and only if the agreement itself states that fact and the landlord's intention to resume occupancy. It is the landlord's exception to establish, the six lease fields cannot show it, and the protective purpose of s 31 favours applying the cap unless it is made out.",
+    "section_id": "31",
+    "treatment": "exception_outside_lease"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "if a greater amount is prescribed for the purposes of this section, that greater amount",
+    "principle": "hierarchy; Project Blue Sky (s 31(3)(a) and (b) read with the Regulations)",
+    "quote": "rta1997vic s31 v055",
+    "reason": "s 31(3)(b) substitutes a prescribed amount for $350 only where one is prescribed. No amount was prescribed for s 31 by the Residential Tenancies Regulations 2008 (checked in every version: the DOCX versions 004-014 and the text of the PDF-only version 003 in force from 2010-08-17), so $350 is the operative threshold to 2019-04-03. From 2019-04-03 reg 9 of the 2019 Regulations prescribes an amount for one class of lease only (next resolution); from 2021-03-29 reg 17 of the 2021 Regulations prescribes $900, which the rule reads.",
+    "section_id": "31",
+    "treatment": "modelled"
+   },
+   {
+    "act_id": "rta1997vic",
+    "contains": "the Tribunal may make an order determining the maximum amount of bond payable",
+    "principle": "onus",
+    "quote": "rta1997vic s33 v055",
+    "reason": "s 33 is the power behind the s 31(1) exception: an order on the rental provider's application, a fact outside the lease.",
+    "section_id": "33",
+    "treatment": "exception_outside_lease"
+   }
+  ]
+ },
+ "route_a": {
+  "agreement": {
+   "cap_months": 3,
+   "rent_threshold": 3
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "prompt_version": "route_a_v1",
+  "samples": [
+   {
+    "interval_id": "2011-01-01_to_2011-09-01",
+    "notes": "The weekly-rent threshold is printed as $350, with a further reference to a greater prescribed amount. The section also contains a Tribunal-order mechanism and a landlord-principal-place-of-residence exemption not captured by the one-line description.",
+    "params": [
+     {
+      "defined_by_reference": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "$350",
+       "version_label": "055"
+      },
+      "unit": "AUD_per_week",
+      "value": "350.00"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "cap_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "one month",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "1"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.maximum",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+      "version_label": "055"
+     }
+    ]
+   },
+   {
+    "interval_id": "2011-01-01 to 2011-09-01 (end exclusive)",
+    "notes": "Section 31 states a $350 weekly rent threshold, but also allows a greater prescribed amount. It also contains a landlord-principal-place-of-residence exception and Tribunal order mechanism not captured in the one-line rule description.",
+    "params": [
+     {
+      "defined_by_reference": "if a greater amount is prescribed for the purposes of this section, that greater amount",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "$350",
+       "version_label": "055"
+      },
+      "unit": "AUD_per_week",
+      "value": "350.00"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "cap_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "one month",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "1"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.maximum",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "33",
+      "text": "On an application under section 32, the Tribunal may make an order determining the maximum amount of bond payable if it considers that it is reasonable to increase the bond having regard to-\n(a) the character, condition or quality of the goods, furniture or fittings let or provided under the tenancy agreement or proposed tenancy agreement; and\n(b) the character and condition of the rented premises",
+      "version_label": "055"
+     }
+    ]
+   },
+   {
+    "interval_id": "2011-01-01 to 2011-09-01 (end exclusive)",
+    "notes": "Section 31 states the printed weekly rent amount as $350, but also refers to a greater prescribed amount. The supplied text also includes Tribunal-order and former-principal-place-of-residence qualifications not captured in the one-line description.",
+    "params": [
+     {
+      "defined_by_reference": "if a greater amount is prescribed for the purposes of this section, that greater amount",
+      "name": "rent_threshold",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "$350",
+       "version_label": "055"
+      },
+      "unit": "AUD_per_week",
+      "value": "350.00"
+     },
+     {
+      "defined_by_reference": null,
+      "name": "cap_months",
+      "quote": {
+       "act_id": "rta1997vic",
+       "section_id": "31",
+       "text": "the amount of rent payable under the tenancy agreement for one month",
+       "version_label": "055"
+      },
+      "unit": "months",
+      "value": "1"
+     }
+    ],
+    "rule_applies": true,
+    "rule_id": "vic.bond.maximum",
+    "structural_change": true,
+    "structural_quotes": [
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "unless an order is in force under section 33",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "if a greater amount is prescribed for the purposes of this section, that greater amount",
+      "version_label": "055"
+     },
+     {
+      "act_id": "rta1997vic",
+      "section_id": "33",
+      "text": "the Tribunal may make an order determining the maximum amount of bond payable if it considers that it is reasonable to increase the bond",
+      "version_label": "055"
+     }
+    ]
+   }
+  ]
+ },
+ "route_b": {
+  "model": "google/gemma3-12b-latch",
+  "prompt_version": "route_b_v1",
+  "reading": {
+   "interval_id": "vic.bond.maximum@2011-01-01",
+   "notes": "rent_threshold: span did not align exactly; value discarded; cap_months: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "rent_threshold",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under a tenancy agreement for 1 week exceeds-\n(a) $350",
+      "version_label": "055"
+     },
+     "unit": "AUD_per_week",
+     "value": "350.00"
+    },
+    {
+     "defined_by_reference": null,
+     "name": "cap_months",
+     "quote": {
+      "act_id": "rta1997vic",
+      "section_id": "31",
+      "text": "the amount of rent payable under the tenancy agreement for one month",
+      "version_label": "055"
+     },
+     "unit": "months",
+     "value": "1"
+    }
+   ],
+   "rule_applies": true,
+   "rule_id": "vic.bond.maximum",
+   "structural_change": true,
+   "structural_quotes": [
+    {
+     "act_id": "rta1997vic",
+     "section_id": "32",
+     "text": "apply to the Tribunal for an order determining the maximum amount of the bond",
+     "version_label": "055"
+    }
+   ]
+  }
+ },
+ "route_c": [],
+ "rule_id": "vic.bond.maximum",
+ "structural_change": true,
+ "structural_quotes": [
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "(a) the amount of rent payable under the tenancy agreement for one month, unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "(b) if a greater amount is prescribed for the purposes of this section, that greater amount.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "unless an order is in force under section 33; or\n(b) the maximum amount of the bond determined under an order in force under section 33.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "33",
+   "text": "On an application under section 32, the Tribunal may make an order determining the maximum amount of bond payable if it considers that it is reasonable to increase the bond having regard to-\n(a) the character, condition or quality of the goods, furniture or fittings let or provided under the tenancy agreement or proposed tenancy agreement; and\n(b) the character and condition of the rented premises",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "unless an order is in force under section 33",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "(2) Subsection (1) does not apply to a tenancy agreement-\n(a) relating to premises that, immediately before the tenancy agreement was entered into, were the landlord's principal place of residence; and\n(b) that states that fact; and\n(c) that states that the landlord intends to resume occupancy of the premises on the termination of the tenancy agreement.",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "31",
+   "text": "if a greater amount is prescribed for the purposes of this section, that greater amount",
+   "version_label": "055"
+  },
+  {
+   "act_id": "rta1997vic",
+   "section_id": "33",
+   "text": "the Tribunal may make an order determining the maximum amount of bond payable if it considers that it is reasonable to increase the bond",
+   "version_label": "055"
+  }
+ ],
+ "values": {
+  "cap_months": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s31 v055",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V3",
+     "detail": "1 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 1 (google/gemma3-12b-latch)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "cap_months"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s31 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2011-01-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2011-09-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=0.99 for \"The bond cannot be more than 1 month's rent.\" (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V9",
+     "detail": "first version; text changed with no value change at 2011-09-01",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "not_applicable",
+     "param": "cap_months"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum: 3 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v1: monotonic in bond_amount (first breach at 1537.33)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v2: monotonic in bond_amount (first breach at 1537.33)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v3: monotonic in bond_amount (first breach at 3920.67)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.bond.maximum: 27 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 cap_months 1->2 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "cap_months"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 effective_to 2019-04-03->2019-04-04 caught by V8, V1",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": null,
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "one month",
+    "version_label": "055"
+   },
+   "status": "machine_verified",
+   "unit": "months",
+   "value": "1"
+  },
+  "rent_threshold": {
+   "checks": [
+    {
+     "check": "V2",
+     "detail": "found in rta1997vic s31 v055",
+     "name": "quote is verbatim in the cited version",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V3",
+     "detail": "350.00 is stated in the quote",
+     "name": "value appears inside its quote",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V4",
+     "detail": "3/3 agree",
+     "name": "route A samples agree with each other",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V5",
+     "detail": "both routes read 350.00 (google/gemma3-12b-latch)",
+     "name": "route A agrees with route B (a different model family)",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V6",
+     "detail": "historical version; guidance describes only the law now",
+     "name": "the current value agrees with official guidance",
+     "outcome": "not_applicable",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V7",
+     "detail": "rta1997vic s31 v055 body found in an independent raw-XML read of the authorised DOCX (v055.docx; no AustLII copy)",
+     "name": "our parsed text matches AustLII's copy",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V8",
+     "detail": "start 2011-01-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "end 2011-09-01 is a commencement",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V8",
+     "detail": "boundary rta1997vic v055 commenced 2011-01-01",
+     "name": "dates are real commencement dates",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V10",
+     "detail": "P(entailment)=1.00 for 'The limit on the bond does not apply if the weekly rent is more than $350.' (cross-encoder/nli-deberta-v3-base)",
+     "name": "an entailment model agrees the quote supports the value",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V9",
+     "detail": "first version; text changed with no value change at 2011-09-01",
+     "name": "a value changes only where its quoted text changes",
+     "outcome": "not_applicable",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V1",
+     "detail": "the pack loads with env=prod (schema, expressions, versions, evidence shas)",
+     "name": "the pack parses, validates and loads in prod",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum: 3 versions, sorted, disjoint",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v1: monotonic in bond_amount (first breach at 1537.33)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v2: monotonic in bond_amount (first breach at 1537.33)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum v3: monotonic in bond_amount (first breach at 3920.67)",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V11",
+     "detail": "vic.bond.maximum: a missing required input never breaches",
+     "name": "formal properties of the compiled pack",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V12",
+     "detail": "vic.bond.maximum: 27 cases agree",
+     "name": "generated boundary cases agree with the engine",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 rent_threshold 350.00->351.00 caught by V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": "rent_threshold"
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 effective_from 2011-01-01->2011-01-02 caught by V8, V12",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V14",
+     "detail": "vic.bond.maximum v1 effective_to 2019-04-03->2019-04-04 caught by V8, V1",
+     "name": "every mutation is caught by at least one check",
+     "outcome": "passed",
+     "param": null
+    },
+    {
+     "check": "V13",
+     "detail": "checked over the whole pack at the end of every run (report.md); a file cannot attest to its own reproducibility",
+     "name": "re-running gives a byte-identical pack",
+     "outcome": "not_applicable",
+     "param": null
+    }
+   ],
+   "defined_by_reference": "if a greater amount is prescribed for the purposes of this section, that greater amount.",
+   "quote": {
+    "act_id": "rta1997vic",
+    "section_id": "31",
+    "text": "$350",
+    "version_label": "055"
+   },
+   "status": "machine_verified",
+   "unit": "AUD_per_week",
+   "value": "350.00"
+  }
+ },
+ "version": 1
+}

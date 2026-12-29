@@ -1,0 +1,64 @@
+{
+ "key": "d9f7c4650b3ed794cb287e7ec5daf775e14d6bad844a80a450d8f4ed604ebff2",
+ "model": "gpt-5",
+ "prompt_sha256": "40f881ddf9468f5391d9c4a07792d4aea1326c1736faa3ebcd4ed1e025ee0329",
+ "prompt_version": "route_b_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.rent_increase.term_frequency@2021-03-29",
+   "notes": "min_months_between: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "min_months_between",
+     "quote": null,
+     "unit": "months",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.rent_increase.term_frequency",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "min_months_between",
+    "start": -1,
+    "status": "misaligned"
+   }
+  ],
+  "model": "gpt-5",
+  "prompt_version": "route_b_v1"
+ },
+ "recorded_at": "2026-10-21",
+ "request": {
+  "interval_id": "vic.rent_increase.term_frequency@2021-03-29",
+  "rule_id": "vic.rent_increase.term_frequency",
+  "sections": [
+   [
+    "rta1997vic s44 v098",
+    "ed53eb6f77233532c07fb8708597d84414b1756f33fcc87169c2ab88207b27dd"
+   ],
+   [
+    "rta1997vic s45 v098",
+    "3a76e37e212c979bbac5a3529f96382152b61ddb0bbb15feddc573fa0855b35b"
+   ],
+   [
+    "rtr2021vic s21 v001",
+    "5c5d78e98684f2d40572b0db7069076215c8092c9ecbfb23a259abd5e16db1e2"
+   ]
+  ]
+ },
+ "spans": [
+  {
+   "end": 880,
+   "extraction_class": "min_months_between",
+   "extraction_text": "more than once in any 12-month period",
+   "start": 871,
+   "value": "12"
+  }
+ ]
+}

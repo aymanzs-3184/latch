@@ -1,0 +1,10 @@
+{
+ "hypothesis": "A renter cannot be asked to pay rent more than 1 month in advance.",
+ "model": "cross-encoder/nli-deberta-v3-base",
+ "premise": "(1) A residential rental provider must not solicit or otherwise invite a renter to pay rent under a residential rental agreement more than 1 month in advance.",
+ "probabilities": {
+  "contradiction": 0.000134,
+  "entailment": 0.995643,
+  "neutral": 0.004223
+ }
+}

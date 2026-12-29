@@ -1,0 +1,47 @@
+{
+ "key": "ed85bbef3bc1fb6fd951b54257fd5d622c53ade22654a659b0c295518d6eed6e",
+ "model": "google/gemini-2.5-pro",
+ "prompt_sha256": "8a2928b26faa78e89f0e057a45b7f6aac08278e2db2f3eb8ccf8a014f9d325dd",
+ "prompt_version": "secondary_v1",
+ "reading": {
+  "extraction": {
+   "interval_id": "vic.bond.lodgement@current",
+   "notes": "lodge_within_business_days: span did not align exactly; value discarded",
+   "params": [
+    {
+     "defined_by_reference": null,
+     "name": "lodge_within_business_days",
+     "quote": null,
+     "unit": "business_days",
+     "value": null
+    }
+   ],
+   "rule_applies": false,
+   "rule_id": "vic.bond.lodgement",
+   "structural_change": false,
+   "structural_quotes": []
+  },
+  "grounding": [
+   {
+    "end": -1,
+    "label": "?",
+    "param": "lodge_within_business_days",
+    "start": -1,
+    "status": "misaligned"
+   }
+  ],
+  "model": "google/gemini-2.5-pro",
+  "prompt_version": "secondary_v1"
+ },
+ "recorded_at": "2026-10-05",
+ "request": {
+  "interval_id": "vic.bond.lodgement@current",
+  "rule_id": "vic.bond.lodgement",
+  "sections": [
+   [
+    "justice_connect_bond spage v2026-10-05",
+    "7ab73cac059d1d7fd033585246b48e47d8834bad1ccca2e83e05ae06a85a79e6"
+   ]
+  ]
+ }
+}
