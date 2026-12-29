@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Data that must never be committed (CLAUDE.md §Git)
+corpus/out/
+# Built from data/legal/raw by `python -m corpus.forms` (Government Printer copyright; see
+# corpus/templates/TEMPLATES.md): rebuilt locally, never committed.
+corpus/templates/*.docx
+eval_out/
+.cache/
+*.onnx
+*.pt
+*.safetensors
+*.bin
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+web/playwright-report/
+web/test-results/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# GitLab CI caches (.gitlab-ci.yml)
+.uv-cache/
+.pnpm-store/
+
+# rulegen generated caches (rebuilt by `python -m rulegen discover` / `all`; ~100 MB)
+rulegen/out/sections/
+rulegen/out/targets/
+rulegen/out/extract/
+rulegen/out/report.md
+
+# test docs
+tests/external-syntetic-test-documents
